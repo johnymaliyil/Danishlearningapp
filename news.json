@@ -1,16 +1,133 @@
 {
- "updated": "2026-11-28T13:01+00:00",
+ "updated": "2026-11-28T22:09+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/varetaegtsfaengslet-knivtrussel-mod-fynsk-familie",
+   "date": "2026-11-28T20:57:41+00:00",
+   "da": {
+    "title": "Varetægtsfængslet for knivtrussel mod fynsk familie",
+    "desc": ""
+   },
+   "en": {
+    "title": "Remanded in custody for threatening a family on Funen with a knife",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/cykling/norsk-hold-droemmer-om-jonas-vingegaard-og-mads-pedersen?focusId=12936266#liveblog-embed",
+   "date": "2026-11-28T19:54:01+00:00",
+   "da": {
+    "title": "Årets mindste overraskelse: Pogacar og Vollering kåret til verdens bedste cykelryttere",
+    "desc": ""
+   },
+   "en": {
+    "title": "The least surprising news of the year: Pogacar and Vollering named the world's best cyclists",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/seneste-sport/mercedes-snupper-de-forreste-startpladser-i-qatar",
+   "date": "2026-11-28T19:23:38+00:00",
+   "da": {
+    "title": "Mercedes snupper de to forreste startpladser i Qatar",
+    "desc": ""
+   },
+   "en": {
+    "title": "Mercedes grabs the two front starting positions in Qatar",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/19-saaret-ved-demonstration-i-albanien",
+   "date": "2026-11-28T17:54:47+00:00",
+   "da": {
+    "title": "19 såret ved demonstration i Albanien",
+    "desc": ""
+   },
+   "en": {
+    "title": "19 injured in demonstration in Albania",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12934540#liveblog-embed",
+   "date": "2026-11-28T16:54:25+00:00",
+   "da": {
+    "title": "Manchester Uniteds krise fortsætter efter ydmygelse på hjemmebane",
+    "desc": ""
+   },
+   "en": {
+    "title": "Manchester United's crisis continues after a humiliating defeat at home",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/saab-faar-milliardordre-fra-ukraine",
+   "date": "2026-11-28T16:50:14+00:00",
+   "da": {
+    "title": "Saab får milliardordre fra Ukraine",
+    "desc": ""
+   },
+   "en": {
+    "title": "Saab receives a billion-dollar order from Ukraine",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/flere-end-1-100-migranter-ankommet-til-graeske-oeer",
+   "date": "2026-11-28T16:20:38+00:00",
+   "da": {
+    "title": "Flere end 1.100 migranter ankommet til græske øer",
+    "desc": ""
+   },
+   "en": {
+    "title": "More than 1,100 migrants have arrived on Greek islands",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/musik-fra-gta-topper-hitlister",
+   "date": "2026-11-28T13:55:49+00:00",
+   "da": {
+    "title": "Musik fra GTA topper hitlister",
+    "desc": ""
+   },
+   "en": {
+    "title": "Music from GTA tops the charts",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/3-2-millioner-husstande-faar-kriseraad-direkte-i-postkassen",
+   "date": "2026-11-28T13:22:21+00:00",
+   "da": {
+    "title": "3,2 millioner husstande får kriseråd direkte i postkassen",
+    "desc": ""
+   },
+   "en": {
+    "title": "3.2 million households receive crisis advice directly in their mailbox",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/mindst-syv-boern-draebt-i-eksplosion-naer-skole-i-afghanistan",
    "date": "2026-11-28T10:55:59+00:00",
    "da": {
-    "title": "Mindst syv børn dræbt i eksplosion nær skole i Afghanistan",
+    "title": "Mindst ti børn dræbt i eksplosion nær skole i Afghanistan",
     "desc": ""
    },
    "en": {
-    "title": "At least seven children killed in explosion near school in Afghanistan",
+    "title": "At least ten children killed in an explosion near a school in Afghanistan",
     "desc": ""
    }
   },
@@ -76,123 +193,6 @@
    },
    "en": {
     "title": "15-year-old dies after traffic accident on Tuesday",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/otte-migranter-doede-i-forsoeget-paa-naa-europa",
-   "date": "2026-11-27T16:21:09+00:00",
-   "da": {
-    "title": "Otte migranter døde i forsøget på at nå Europa",
-    "desc": ""
-   },
-   "en": {
-    "title": "Eight migrants died trying to reach Europe",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/styrelse-foelger-sikkerhedsbrud-hos-teleudbyder-flere-organisationer-ventes-ramt",
-   "date": "2026-11-27T16:13:30+00:00",
-   "da": {
-    "title": "Styrelse følger sikkerhedsbrud hos teleudbyder - flere organisationer ventes ramt",
-    "desc": ""
-   },
-   "en": {
-    "title": "The Agency is monitoring a security breach at a telecommunications provider – several organizations are expected to be affected",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/politikreds-skruer-bissen-paa-overfor-ltf",
-   "date": "2026-11-27T14:50:20+00:00",
-   "da": {
-    "title": "Politikreds skruer bissen på overfor LTF",
-    "desc": ""
-   },
-   "en": {
-    "title": "Police department cracks down on LTF",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/unge-maend-idoemmes-flere-aars-faengsel-i-narkosag",
-   "date": "2026-11-27T13:46:58+00:00",
-   "da": {
-    "title": "To unge mænd idømmes flere års fængsel i narkosag",
-    "desc": ""
-   },
-   "en": {
-    "title": "Two young men sentenced to several years in prison in a drug case",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/faerre-danskere-lever-med-kol",
-   "date": "2026-11-27T13:34:56+00:00",
-   "da": {
-    "title": "Færre danskere lever med KOL",
-    "desc": ""
-   },
-   "en": {
-    "title": "Fewer Danes live with COPD",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/styrelse-advarer-dyreejere-om-haartabsmiddel",
-   "date": "2026-11-27T13:34:09+00:00",
-   "da": {
-    "title": "Styrelse advarer dyreejere om hårtabsmiddel",
-    "desc": ""
-   },
-   "en": {
-    "title": "Agency warns pet owners about hair loss product",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/fn-advarer-sult-og-hungersnoed-truer-16-omraader-i-verden",
-   "date": "2026-11-27T13:33:18+00:00",
-   "da": {
-    "title": "FN advarer: Sult og hungersnød truer 16 områder i verden",
-    "desc": ""
-   },
-   "en": {
-    "title": "UN warns: Hunger and famine threaten 16 areas of the world",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/18-aarig-faengslet-skud-mod-tidligere-boksers-kolonihave",
-   "date": "2026-11-27T12:47:29+00:00",
-   "da": {
-    "title": "18-årig fængslet for skud mod tidligere boksers kolonihave",
-    "desc": ""
-   },
-   "en": {
-    "title": "18-year-old imprisoned for shooting at former boxer's allotment garden",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/landsret-stadfaester-dom-mod-27-aarig-drab",
-   "date": "2026-11-27T12:26:27+00:00",
-   "da": {
-    "title": "Landsret stadfæster dom mod 27-årig for drab",
-    "desc": ""
-   },
-   "en": {
-    "title": "High Court upholds conviction of 27-year-old for murder",
     "desc": ""
    }
   }
