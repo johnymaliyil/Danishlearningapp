@@ -1,6 +1,71 @@
 {
- "updated": "2026-11-28T22:09+00:00",
+ "updated": "2026-11-29T13:26+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/saa-har-kongefamilien-taendt-foerste-lys-i-adventskransen",
+   "date": "2026-11-29T13:21:01+00:00",
+   "da": {
+    "title": "Så har kongefamilien tændt første lys i adventskransen",
+    "desc": ""
+   },
+   "en": {
+    "title": "The royal family has lit the first candle on the Advent wreath",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/6-000-er-nu-doede-af-ebola-i-dr-congo",
+   "date": "2026-11-29T12:24:07+00:00",
+   "da": {
+    "title": "6.000 er nu døde af ebola i DR Congo",
+    "desc": ""
+   },
+   "en": {
+    "title": "6,000 have now died of Ebola in the Democratic Republic of the Congo",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/sigtede-i-sag-om-pokemon-roeveri-er-blevet-loesladt",
+   "date": "2026-11-29T11:34:24+00:00",
+   "da": {
+    "title": "To sigtede i sag om Pokémon-røveri er blevet løsladt",
+    "desc": ""
+   },
+   "en": {
+    "title": "Two defendants in the Pokémon robbery case have been released",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/boksning/mikkel-kessler-goer-comeback-i-bokseringen-efter-13-aar?focusId=12937897#liveblog-embed",
+   "date": "2026-11-28T23:33:18+00:00",
+   "da": {
+    "title": "Mikkel Kessler vinder enstemmigt i spektakulært comeback",
+    "desc": ""
+   },
+   "en": {
+    "title": "Mikkel Kessler wins unanimously in a spectacular comeback",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/politiet-advarer-om-glatte-veje-i-det-syd-og-soenderjyske",
+   "date": "2026-11-28T23:21:53+00:00",
+   "da": {
+    "title": "Politiet advarer om glatte veje i det syd- og sønderjyske",
+    "desc": ""
+   },
+   "en": {
+    "title": "Police warn of slippery roads in Southern and South Jutland",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/varetaegtsfaengslet-knivtrussel-mod-fynsk-familie",
@@ -128,71 +193,6 @@
    },
    "en": {
     "title": "At least ten children killed in an explosion near a school in Afghanistan",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/30-000-kunder-hos-elnetselskab-kan-vaere-ramt-af-datalaek",
-   "date": "2026-11-28T09:57:29+00:00",
-   "da": {
-    "title": "30.000 kunder hos elnetselskab kan være ramt af datalæk",
-    "desc": "Datalækket er en del af et større sikkerhedsbrud hos en sms-leverandør."
-   },
-   "en": {
-    "title": "30,000 customers of an electricity grid company may have been affected by a data breach",
-    "desc": "The data breach is part of a larger security breach at an SMS provider."
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/styrt-med-militaerhelikopter-har-draebt-otte-i-peru",
-   "date": "2026-11-28T04:11:16+00:00",
-   "da": {
-    "title": "Styrt med militærhelikopter har dræbt otte i Peru",
-    "desc": ""
-   },
-   "en": {
-    "title": "Military helicopter crash kills eight in Peru",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/politiet-anholder-person-efter-uroligheder-mellem-ishockeyfans",
-   "date": "2026-11-28T02:35:39+00:00",
-   "da": {
-    "title": "Politiet anholder person efter uroligheder mellem ishockeyfans",
-    "desc": ""
-   },
-   "en": {
-    "title": "Police arrest person following disturbances among ice hockey fans",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/usa-angriber-fartoej-i-omanbugten",
-   "date": "2026-11-27T18:31:08+00:00",
-   "da": {
-    "title": "USA angriber fartøj i Omanbugten",
-    "desc": ""
-   },
-   "en": {
-    "title": "The United States attacks a vessel in the Gulf of Oman",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/15-aarig-doed-efter-trafikulykke-i-tirsdags",
-   "date": "2026-11-27T17:38:23+00:00",
-   "da": {
-    "title": "15-årig død efter trafikulykke i tirsdags",
-    "desc": ""
-   },
-   "en": {
-    "title": "15-year-old dies after traffic accident on Tuesday",
     "desc": ""
    }
   }
