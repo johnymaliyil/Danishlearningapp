@@ -1,6 +1,123 @@
 {
- "updated": "2026-11-29T13:26+00:00",
+ "updated": "2026-11-29T22:10+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold?focusId=12946301#liveblog-embed",
+   "date": "2026-11-29T20:51:25+00:00",
+   "da": {
+    "title": "Aalborg kørt over af Fredericia",
+    "desc": ""
+   },
+   "en": {
+    "title": "Aalborg beaten by Fredericia",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/advarer-om-glatte-veje-i-hele-nordjylland",
+   "date": "2026-11-29T20:08:26+00:00",
+   "da": {
+    "title": "Advarer om glatte veje i hele Nordjylland",
+    "desc": ""
+   },
+   "en": {
+    "title": "Warning of slippery roads throughout North Jutland",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12945715#liveblog-embed",
+   "date": "2026-11-29T18:51:46+00:00",
+   "da": {
+    "title": "AGF kroner perfekt uge med ny storsejr",
+    "desc": ""
+   },
+   "en": {
+    "title": "AGF crowns a perfect week with another big win",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/seneste-sport/antonelli-tager-sin-tiende-sejr-foran-uheldig-holdkammerat",
+   "date": "2026-11-29T17:35:15+00:00",
+   "da": {
+    "title": "Antonelli tager sin tiende sejr foran uheldig holdkammerat",
+    "desc": ""
+   },
+   "en": {
+    "title": "Antonelli takes his tenth victory ahead of his unlucky teammate",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12944254#liveblog-embed",
+   "date": "2026-11-29T16:54:35+00:00",
+   "da": {
+    "title": "Hvo inter vover: Chancefattig topkamp ender i nulløsning",
+    "desc": ""
+   },
+   "en": {
+    "title": "No one dares: A top-of-the-table clash with few chances ends in a goalless draw",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/schweiz-stemmer-ja-til-lempelse-af-vaabeneksport",
+   "date": "2026-11-29T16:38:04+00:00",
+   "da": {
+    "title": "Schweiz stemmer ja til lempelse af våbeneksport",
+    "desc": ""
+   },
+   "en": {
+    "title": "Switzerland votes in favor of easing arms exports",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12943067#liveblog-embed",
+   "date": "2026-11-29T16:08:50+00:00",
+   "da": {
+    "title": "Thomas Franks problemer i Premier League-comeback fortsætter",
+    "desc": ""
+   },
+   "en": {
+    "title": "Thomas Frank's problems in his Premier League comeback continue",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/betydelige-uenigheder-mellem-eisenkot-og-netanyahu",
+   "date": "2026-11-29T14:22:00+00:00",
+   "da": {
+    "title": "'Betydelige uenigheder' mellem Eisenkot og Netanyahu",
+    "desc": ""
+   },
+   "en": {
+    "title": "'Significant disagreements' between Eisenkot and Netanyahu",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/en-kvart-million-har-skrevet-under-paa-populaer-netflix-serie-boer-fjernes",
+   "date": "2026-11-29T13:44:51+00:00",
+   "da": {
+    "title": "En kvart million har skrevet under på, at populær Netflix-serie bør fjernes",
+    "desc": ""
+   },
+   "en": {
+    "title": "A quarter of a million people have signed a petition stating that the popular Netflix series should be removed",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/saa-har-kongefamilien-taendt-foerste-lys-i-adventskransen",
@@ -76,123 +193,6 @@
    },
    "en": {
     "title": "Remanded in custody for threatening a family on Funen with a knife",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/sporten/cykling/norsk-hold-droemmer-om-jonas-vingegaard-og-mads-pedersen?focusId=12936266#liveblog-embed",
-   "date": "2026-11-28T19:54:01+00:00",
-   "da": {
-    "title": "Årets mindste overraskelse: Pogacar og Vollering kåret til verdens bedste cykelryttere",
-    "desc": ""
-   },
-   "en": {
-    "title": "The least surprising news of the year: Pogacar and Vollering named the world's best cyclists",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/sporten/seneste-sport/mercedes-snupper-de-forreste-startpladser-i-qatar",
-   "date": "2026-11-28T19:23:38+00:00",
-   "da": {
-    "title": "Mercedes snupper de to forreste startpladser i Qatar",
-    "desc": ""
-   },
-   "en": {
-    "title": "Mercedes grabs the two front starting positions in Qatar",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/19-saaret-ved-demonstration-i-albanien",
-   "date": "2026-11-28T17:54:47+00:00",
-   "da": {
-    "title": "19 såret ved demonstration i Albanien",
-    "desc": ""
-   },
-   "en": {
-    "title": "19 injured in demonstration in Albania",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12934540#liveblog-embed",
-   "date": "2026-11-28T16:54:25+00:00",
-   "da": {
-    "title": "Manchester Uniteds krise fortsætter efter ydmygelse på hjemmebane",
-    "desc": ""
-   },
-   "en": {
-    "title": "Manchester United's crisis continues after a humiliating defeat at home",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/saab-faar-milliardordre-fra-ukraine",
-   "date": "2026-11-28T16:50:14+00:00",
-   "da": {
-    "title": "Saab får milliardordre fra Ukraine",
-    "desc": ""
-   },
-   "en": {
-    "title": "Saab receives a billion-dollar order from Ukraine",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/flere-end-1-100-migranter-ankommet-til-graeske-oeer",
-   "date": "2026-11-28T16:20:38+00:00",
-   "da": {
-    "title": "Flere end 1.100 migranter ankommet til græske øer",
-    "desc": ""
-   },
-   "en": {
-    "title": "More than 1,100 migrants have arrived on Greek islands",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/musik-fra-gta-topper-hitlister",
-   "date": "2026-11-28T13:55:49+00:00",
-   "da": {
-    "title": "Musik fra GTA topper hitlister",
-    "desc": ""
-   },
-   "en": {
-    "title": "Music from GTA tops the charts",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/3-2-millioner-husstande-faar-kriseraad-direkte-i-postkassen",
-   "date": "2026-11-28T13:22:21+00:00",
-   "da": {
-    "title": "3,2 millioner husstande får kriseråd direkte i postkassen",
-    "desc": ""
-   },
-   "en": {
-    "title": "3.2 million households receive crisis advice directly in their mailbox",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/mindst-syv-boern-draebt-i-eksplosion-naer-skole-i-afghanistan",
-   "date": "2026-11-28T10:55:59+00:00",
-   "da": {
-    "title": "Mindst ti børn dræbt i eksplosion nær skole i Afghanistan",
-    "desc": ""
-   },
-   "en": {
-    "title": "At least ten children killed in an explosion near a school in Afghanistan",
     "desc": ""
    }
   }
