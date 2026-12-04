@@ -4,7 +4,7 @@
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
   const app = $("#app");
-  const APP_VERSION = "168"; // keep in step with ?v= in index.html and VERSION in sw.js
+  const APP_VERSION = "169"; // keep in step with ?v= in index.html and VERSION in sw.js
   // Feedback is e-mailed via FormSubmit (formsubmit.co). After activation the address can be
   // replaced by the random alias FormSubmit sends. Leave empty to hide the feedback form.
   const FEEDBACK_TO = "johnyaj.sap@gmail.com";
@@ -451,7 +451,8 @@
     [/^\/speaking\/sim(?:\/(\w+))?$/, speakingSim],
     [/^\/speaking\/mono\/([\w-]+)$/, speakingMono],
     [/^\/speaking\/dialog\/([\w-]+)$/, speakingDialog],
-    [/^\/speaking\/picture\/([\w-]+)$/, speakingPicture],
+    [/^\/speaking\/picture\/([\w-]+)(?:\/(\d))?$/, speakingPicture],
+    [/^\/speaking\/billede\/([\w-]+)\/(\d)$/, pictureStudy],
     [/^\/speaking\/topic\/([\w-]+)$/, speakingTopic],
     [/^\/words$/, wordsGame],
     [/^\/games$/, gamesHub],
@@ -1890,6 +1891,79 @@
   }
 
   // ---------- Speaking ----------
+  // ----- 🖼️ Every oral picture on its own: gallery items and a study page per picture -----
+  // PD2: SPEAKING_PICTURE (img or emoji scene, sample answers in PD2.ORAL_SAMPLES). PD3: SPEAKING_TOPIC (file, alt, questions with answers).
+  function oralPictures() {
+    const out = [];
+    (EX().SPEAKING_PICTURE || []).forEach(t => t.pictures.forEach((pc, i) => out.push({ kind: "picture", t, i, src: pc.img, scene: pc.scene, alt: pc.alt || "", words: pc.words || [], title: t.title, set: t.set, real: t.real })));
+    const best = {};
+    (EX().SPEAKING_TOPIC || []).forEach(t => { const k = t.title.toLowerCase() + "|" + (t.year || ""); if (!best[k] || t.pictures.length > best[k].pictures.length) best[k] = t; });
+    Object.values(best).sort((a, b) => (a.set || 99) - (b.set || 99) || a.title.localeCompare(b.title, "da"))
+      .forEach(t => t.pictures.forEach((pc, i) => out.push({ kind: "topic", t, i, src: pc.file || pc.img, alt: pc.alt || "", words: pc.words || [], title: t.title, set: t.set, real: t.real !== false })));
+    return out;
+  }
+  const picKey = x => `${x.t.id}:${x.i}`;
+  function pictureStudy(id, idx) {
+    idx = +idx;
+    const all = oralPictures(), n = all.findIndex(x => x.t.id === id && x.i === idx);
+    if (n < 0) { location.hash = "#/speaking"; return; }
+    const x = all[n], t = x.t;
+    S.picLearned = S.picLearned || {};
+    const SA = (PD2.ORAL_SAMPLES || {})[t.id], SE = (PD2.ORAL_SAMPLES_EN || {})[t.id] || {};
+    const en = v => v ? `<div class="small muted" lang="en" style="margin-top:3px">🇬🇧 ${esc(v)}</div>` : "";
+    const say = v => `<button class="btn ghost sm" data-ps="${esc(v)}" aria-label="Lyt">🔊</button>`;
+    const img = x.src ? `<figure class="photo" style="margin:0"><img src="${esc(x.src)}" alt="${esc(x.alt || x.title)}"></figure>`
+      : `<div class="picture" role="img" aria-label="${esc(x.title)}">${esc(x.scene || "").replace(/\n/g, "<br>")}</div>`;
+    // 1) description: PD2 sample, or the PD3 picture text
+    const desc = x.kind === "picture" ? (SA && SA.d && SA.d[x.i]) : x.alt;
+    const descEn = x.kind === "picture" ? (SE.d || [])[x.i] : "";
+    // 2) examiner questions with answers
+    let qa = [];
+    if (x.kind === "picture") qa = t.interview.map((q, i) => ({ q, a: SA && SA.q && SA.q[i], en: (SE.q || [])[i] }));
+    else {
+      ["A", "B"].forEach(l => { const f = t.first && t.first[l]; if (f && f.q) { qa.push({ q: f.q, a: f.answer }); if (f.follow) qa.push({ q: f.follow, a: f.followAnswer }); } });
+      if (t.second && t.second.q) { qa.push({ q: t.second.q, a: t.second.answer }); if (t.second.follow) qa.push({ q: t.second.follow, a: t.second.followAnswer }); }
+    }
+    // 3) discussion (PD2)
+    const talk = x.kind === "picture" ? (t.talk || []).map((l, i) => ({ who: l.who === "partner" ? "👤 Partner" : "🧑‍🏫 Eksaminator", say: l.say, a: SA && SA.t && SA.t[i], en: (SE.t || [])[i] })) : [];
+    const phr = (PD2.SENTENCE_BANK || []).find(c => c.oral);
+    const prev = all[n - 1], next = all[n + 1], learned = !!S.picLearned[picKey(x)];
+    const practice = x.kind === "picture" ? `#/speaking/picture/${t.id}/${x.i}` : `#/speaking/topic/${t.id}`;
+    app.innerHTML = `<a class="back" href="#/speaking">← Tale · alle billeder</a>
+      <h1 style="margin-bottom:4px">🖼️ ${esc(x.title)} <span class="tag">Billede ${x.i + 1} af ${t.pictures.length}</span>${x.set ? ` <span class="tag real">Sæt ${x.set}</span>` : ""}</h1>
+      <p class="small muted" style="margin-top:0">Billede ${n + 1} af ${all.length} i alt</p>
+      <div class="ps-grid">
+        <div class="card">${img}
+          ${x.words.length ? `<p style="margin:10px 0 4px"><b>💡 Ord til billedet</b></p><div class="chips no-tr" data-keep>${x.words.map(w => `<span class="chip">${esc(w)}</span>`).join("")}</div>` : ""}
+          <div class="row" style="margin-top:12px">
+            <button class="btn ${learned ? "ok-btn" : "ghost"}" id="psLearn">${learned ? "✓ Jeg kan det" : "☐ Marker som lært"}</button>
+            <a class="btn speak" href="${practice}">🎙️ Øv med dette billede</a>
+          </div>
+        </div>
+        <div class="stack">
+          <details class="card ps-sec" open><summary><h2 style="display:inline;margin:0">1. 🖼️ Beskriv billedet</h2></summary>
+            ${desc ? `<div class="why no-tr" data-keep style="margin-top:8px">${esc(desc)} ${say(desc)}${en(descEn)}</div>` : `<p class="muted small">Brug sætningerne nedenfor til at beskrive billedet.</p>`}
+          </details>
+          ${qa.length ? `<details class="card ps-sec"><summary><h2 style="display:inline;margin:0">2. ❓ Eksaminator spørger</h2> <span class="small muted">(${qa.length})</span></summary>
+            <ol class="ps-list">${qa.map(o => `<li><b class="no-tr" data-keep>🧑‍🏫 ${esc(o.q)}</b>${o.a ? `<div class="no-tr" data-keep style="margin-top:4px">🙂 ${esc(o.a)} ${say(o.a)}</div>${en(o.en)}` : ""}</li>`).join("")}</ol></details>` : ""}
+          ${talk.length ? `<details class="card ps-sec"><summary><h2 style="display:inline;margin:0">3. 💬 Samtale</h2> <span class="small muted">(${talk.length})</span></summary>
+            <ol class="ps-list">${talk.map(o => `<li><b class="no-tr" data-keep>${o.who}: ${esc(o.say)}</b>${o.a ? `<div class="no-tr" data-keep style="margin-top:4px">🙂 ${esc(o.a)} ${say(o.a)}</div>${en(o.en)}` : ""}</li>`).join("")}</ol></details>` : ""}
+          ${phr ? `<details class="card ps-sec"><summary><h2 style="display:inline;margin:0">🧩 Sætninger til alle billeder</h2></summary>
+            <ul class="small no-tr" data-keep style="margin:8px 0 0;padding-left:18px">${phr.items.map(([da, e]) => `<li>${esc(da)} <span class="muted" lang="en">– ${esc(e)}</span></li>`).join("")}</ul></details>` : ""}
+        </div>
+      </div>
+      <div class="row" style="justify-content:space-between;margin-top:16px">
+        ${prev ? `<a class="btn ghost" href="#/speaking/billede/${prev.t.id}/${prev.i}">← Forrige billede</a>` : "<span></span>"}
+        ${next ? `<a class="btn read" href="#/speaking/billede/${next.t.id}/${next.i}">Næste billede →</a>` : ""}
+      </div>`;
+    $$("[data-ps]").forEach(b => b.onclick = () => speak(b.dataset.ps, null, 0.85));
+    $("#psLearn").onclick = () => {
+      const k = picKey(x);
+      if (S.picLearned[k]) delete S.picLearned[k]; else S.picLearned[k] = 1;
+      save(); pictureStudy(id, idx);
+    };
+  }
+
   function speakingList() {
     const mono = EX().SPEAKING_MONO, dia = EX().SPEAKING_DIALOG, pics = EX().SPEAKING_PICTURE || [];
     const done = id => S.speaking.done[id] ? '<span class="score-badge full">✓</span>' : "";
@@ -1918,38 +1992,48 @@
         <p class="small muted">Som til prøven: Du får to billeder om et emne, beskriver kort situationerne og svarer på to obligatoriske spørgsmål med opfølgende spørgsmål (ca. 4½ minut). Emner fra tidligere PD3-prøver om arbejde – med modelsvar.</p>
         <div class="grid grid-2">${topicList}</div>` : "";
     const examFormat = pics.length > 0;
+    // Tabs: presentation · pictures · role play – each on its own
+    const tab = ["mono", "pics", "dia"].includes(pref("dk-tale-tab", "pics")) ? pref("dk-tale-tab", "pics") : "pics";
+    const P = oralPictures();
+    S.picLearned = S.picLearned || {};
+    const nLearned = P.filter(x => S.picLearned[picKey(x)]).length;
+    const onlyNew = pref("dk-pic-filter", "all") === "new";
+    const gallery = P.filter(x => !onlyNew || !S.picLearned[picKey(x)]).map(x => `<a class="pic-card" href="#/speaking/billede/${x.t.id}/${x.i}">
+        <span class="pic-thumb">${x.src ? `<img src="${esc(x.src)}" alt="" loading="lazy">` : `<span class="pic-scene">${esc((x.scene || "").split("\n")[0])}</span>`}</span>
+        <span class="pic-meta"><b>${esc(x.title)}</b><span class="small muted">Billede ${x.i + 1}${x.set ? ` · Sæt ${x.set}` : ""}</span></span>
+        ${S.picLearned[picKey(x)] ? `<span class="pic-ok">✓</span>` : ""}</a>`).join("");
+    const tabBtn = (k, label) => `<button class="chip ${tab === k ? "on" : ""}" data-taletab="${k}">${label}</button>`;
+    const monoSec = `<p class="small muted">${examFormat ? "Som til prøven: Præsenter et emne i ca. 1½ minut ud fra dine egne stikord. Derefter stiller eksaminator opfølgende spørgsmål (ca. 3½ minut)." : "Forbered dig, tal om emnet, og svar på opfølgende spørgsmål."}</p>
+        <div class="grid grid-2">${monoList}</div>`;
+    const picSec = `<div class="row" style="align-items:center;justify-content:space-between;margin-bottom:8px">
+          <p class="small muted" style="margin:0">Hvert billede for sig: se billedet, læs beskrivelsen, spørgsmålene og samtalen, og marker det som lært. <b>${nLearned} af ${P.length}</b> lært.</p>
+          <span class="chips"><button class="chip ${onlyNew ? "" : "on"}" data-picf="all">Alle</button><button class="chip ${onlyNew ? "on" : ""}" data-picf="new">Ikke lært endnu</button></span></div>
+        <div class="pic-gallery">${gallery || `<p class="muted">🎉 Du har lært alle billederne!</p>`}</div>
+        ${pics.length ? `<details class="card" style="margin-top:18px"><summary><b>🎬 Hele opgaver – som til prøven</b> <span class="small muted">(${pics.length} emner med to billeder, spørgsmål og samtale)</span></summary>
+          <div class="grid grid-2" style="margin-top:10px">${picList}</div></details>` : ""}
+        ${topicSection ? `<details class="card" style="margin-top:12px"><summary><b>🎬 Hele opgaver – som til prøven</b></summary>${topicSection}</details>` : ""}`;
+    const diaSec = `<p class="small muted">Eksaminator siger en replik. Du svarer. I skal blive enige.</p><div class="grid grid-2">${diaList}</div>`;
     app.innerHTML = `
       <h1>🗣️ Tale <span class="tag">${META().name} · ${META().cefr}</span></h1>
-      ${pics.length ? `<a class="task speak" href="#/speaking/sim" style="display:block;margin:10px 0 18px">
-        <span class="emoji">🎬</span><h2>Mundtlig prøvesimulering</h2>
-        <p class="muted" style="margin:0">Begge delprøver lige efter hinanden: præsentation med spørgsmål og billede med samtale.</p></a>` : ""}
-      <a class="task speak" href="#/games/repeat" style="display:block;margin:0 0 18px">
-        <span class="emoji">🗣️</span><h2>Sig det efter – udtaletræning</h2>
-        <p class="muted" style="margin:0">Hør en sætning, sig den højt, og se hvilke ord appen forstod.</p></a>
-      <p class="muted">Øv dig i at tale frit. Appen kan læse spørgsmål op på dansk, optage dig og skrive det, du siger, så du kan høre og læse det bagefter.
-      Live-tekst virker bedst i Chrome eller Edge.</p>
+      <div class="grid grid-2" style="margin:10px 0 16px">
+        ${pics.length ? `<a class="task speak" href="#/speaking/sim"><span class="emoji">🎬</span><h2>Mundtlig prøvesimulering</h2>
+          <p class="muted small" style="margin:0">Begge delprøver lige efter hinanden.</p></a>` : ""}
+        <a class="task speak" href="#/games/repeat"><span class="emoji">🗣️</span><h2>Sig det efter</h2>
+          <p class="muted small" style="margin:0">Hør en sætning, sig den højt, og se hvad appen forstod.</p></a>
+      </div>
+      <div class="chips tale-tabs">${tabBtn("mono", "🎤 Præsentation")}${tabBtn("pics", `🖼️ Billeder (${P.length})`)}${dia.length ? tabBtn("dia", "💬 Rollespil") : ""}</div>
+      <div class="card" style="margin-top:12px">
+        <h2 style="margin-top:0">${tab === "mono" ? (examFormat ? "Delprøve 1 · Præsentation og interview" : "Præsentation og samtale") : tab === "pics" ? (examFormat ? "Delprøve 2 · Billeder" : "Billeder") : "Rollespil"}</h2>
+        ${tab === "mono" ? monoSec : tab === "pics" ? picSec : diaSec}
+      </div>
       <div class="card" style="margin-top:16px;text-align:center">
         <h2>🎲 Træk et emne</h2>
         <div class="wheel" id="wheel">Klar?</div>
         <button class="btn speak" id="spin">Træk et tilfældigt emne</button>
       </div>
-      ${examFormat ? `
-        <h2 style="margin-top:24px">Delprøve 1 · Præsentation og interview</h2>
-        <p class="small muted">Som til prøven: Præsenter et emne i ca. 1½ minut ud fra dine egne stikord. Derefter stiller eksaminator opfølgende spørgsmål (ca. 3½ minut).</p>
-        <div class="grid grid-2">${monoList}</div>
-        <h2 style="margin-top:24px">Delprøve 2 · Billede og samtale</h2>
-        <p class="small muted">Som til prøven: Se på billedet i ½ minut, beskriv det, og svar på spørgsmål (ca. 3 minutter). Derefter en samtale med en anden prøvedeltager (ca. 4 minutter).</p>
-        <div class="grid grid-2">${picList}</div>${topicSection}
-        <h2 style="margin-top:24px">Ekstra · Rollespil</h2>
-        <p class="small muted">Eksaminator siger en replik. Du svarer. I skal blive enige.</p>
-        <div class="grid grid-2">${diaList}</div>` : `
-        <h2 style="margin-top:24px">Monolog + samtale</h2>
-        <p class="small muted">Forbered dig, tal om emnet, og svar på opfølgende spørgsmål.</p>
-        <div class="grid grid-2">${monoList}</div>${topicSection}
-        <h2 style="margin-top:24px">Dialog</h2>
-        <p class="small muted">Eksaminator siger en replik. Du svarer. I skal blive enige.</p>
-        <div class="grid grid-2">${diaList}</div>`}
-      <p class="small muted" style="margin-top:20px">I alt har du øvet ${S.speaking.sessions} gange og talt i ${Math.round(S.speaking.seconds / 60)} minutter.</p>`;
+      <p class="muted small" style="margin-top:14px">Appen kan læse spørgsmål op på dansk, optage dig og skrive det, du siger. Live-tekst virker bedst i Chrome eller Edge. I alt har du øvet ${S.speaking.sessions} gange og talt i ${Math.round(S.speaking.seconds / 60)} minutter.</p>`;
+    $$("[data-taletab]").forEach(b => b.onclick = () => { setPref("dk-tale-tab", b.dataset.taletab); speakingList(); });
+    $$("[data-picf]").forEach(b => b.onclick = () => { setPref("dk-pic-filter", b.dataset.picf); speakingList(); });
     $("#spin").onclick = () => {
       const wheel = $("#wheel"), btn = $("#spin");
       btn.disabled = true; wheel.classList.add("spin");
@@ -2210,7 +2294,7 @@
   }
 
   // Delprøve 2: look at a picture (½ min), describe it, answer questions, then talk with a partner.
-  function speakingPicture(id) {
+  function speakingPicture(id, startPic) {
     const p = findItem("SPEAKING_PICTURE", id);
     if (!p) return speakingList();
     const steps = ["Se billedet", "Beskriv", "Spørgsmål", "Samtale", "Feedback"];
@@ -2359,7 +2443,7 @@
       $(".stage").appendChild(oralRubric(2));
       simNext("pic", p.id);
     }
-    choose();
+    if (startPic !== undefined && p.pictures[+startPic]) { pic = p.pictures[+startPic]; look(); } else choose();
   }
 
   // ---------- PD3 mundtlig delprøve 2: samtale om et emne ud fra to billeder (rigtige prøveemner) ----------
