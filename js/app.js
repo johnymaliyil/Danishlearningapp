@@ -4,7 +4,7 @@
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
   const app = $("#app");
-  const APP_VERSION = "165"; // keep in step with ?v= in index.html and VERSION in sw.js
+  const APP_VERSION = "166"; // keep in step with ?v= in index.html and VERSION in sw.js
   // Feedback is e-mailed via FormSubmit (formsubmit.co). After activation the address can be
   // replaced by the random alias FormSubmit sends. Leave empty to hide the feedback form.
   const FEEDBACK_TO = "johnyaj.sap@gmail.com";
@@ -2215,6 +2215,20 @@
     if (!p) return speakingList();
     const steps = ["Se billedet", "Beskriv", "Spørgsmål", "Samtale", "Feedback"];
     let pic = null, talked = 0, qi = 0, ti = 0, rec = null, t0 = 0, audioUrl = null;
+    // 💡 Sample answers (PD2.ORAL_SAMPLES[id] = { d: [per picture], q: [per question], t: [per discussion line] })
+    const SA = PD2.ORAL_SAMPLES && PD2.ORAL_SAMPLES[p.id];
+    const exBtn = txt => txt ? `<div style="max-width:560px;margin:10px auto 0;text-align:center"><button class="btn ghost sm" id="exBtn">💡 Se et eksempel</button>
+        <div id="exBox" hidden class="why no-tr" data-keep style="text-align:left;margin-top:8px">${esc(txt)} <button class="btn ghost sm" id="exSay" aria-label="Lyt">🔊</button></div></div>` : "";
+    const exWire = txt => { const b = $("#exBtn"); if (!b) return; b.onclick = () => { const x = $("#exBox"); x.hidden = !x.hidden; b.textContent = x.hidden ? "💡 Se et eksempel" : "🙈 Skjul eksemplet"; }; $("#exSay").onclick = () => speak(txt, null, 0.85); };
+    function wholeSample() {
+      if (!SA) return;
+      const who = l => l.who === "partner" ? "👤 Partner" : "🧑‍🏫 Eksaminator";
+      openEnPop(`💡 Eksempel – ${p.title}`, `<div class="no-tr" data-keep>
+        <h4>1. Beskriv billedet</h4>${p.pictures.map((_, i) => SA.d && SA.d[i] ? `<p><b>Billede ${i + 1}:</b> ${esc(SA.d[i])}</p>` : "").join("")}
+        <h4>2. Eksaminator spørger</h4>${p.interview.map((q, i) => `<p><b>🧑‍🏫 ${esc(q)}</b><br>🙂 ${esc((SA.q || [])[i] || "")}</p>`).join("")}
+        <h4>3. Samtale</h4>${p.talk.map((l, i) => `<p><b>${who(l)}: ${esc(l.say)}</b><br>🙂 ${esc((SA.t || [])[i] || "")}</p>`).join("")}</div>`, true);
+    }
+    const oralPhrases = () => { const c = (PD2.SENTENCE_BANK || []).find(x => x.oral); return c ? `<details class="info" style="margin-top:14px"><summary>🧩 Sætninger til alle billeder</summary><ul class="small no-tr" data-keep style="margin:8px 0 0;padding-left:18px">${c.items.map(([da, en]) => `<li>${esc(da)} <span class="muted" lang="en">– ${esc(en)}</span></li>`).join("")}</ul></details>` : ""; };
 
     function shell(inner, stepIdx) {
       app.innerHTML = `
@@ -2228,10 +2242,13 @@
           <div class="card">
             <h3>💬 Nyttige vendinger</h3>
             <div class="chips">${p.phrases.map(x => `<span class="chip">${esc(x)}</span>`).join("")}</div>
+            ${SA ? `<button class="btn ghost sm" id="wholeEx" style="margin-top:12px">📄 Hele eksempelsamtalen</button>` : ""}
+            ${oralPhrases()}
             ${pic ? `<details class="info" style="margin-top:14px"><summary>💡 Ord du kan bruge om billedet</summary><div class="chips">${pic.words.map(w => `<span class="chip">${esc(w)}</span>`).join("")}</div></details>` : ""}
           </div>
         </div>`;
       if (innerWidth < 900) $("#pl").style.gridTemplateColumns = "1fr";
+      const we = $("#wholeEx"); if (we) we.onclick = wholeSample;
     }
     const picture = () => pic.img
       ? `<figure class="photo"><img src="${esc(pic.img)}" alt="${esc(pic.alt || "Billede til opgaven")}"><figcaption>${esc(pic.credit || "")}</figcaption></figure>`
@@ -2278,7 +2295,9 @@
         <span class="phase">Beskriv billedet</span>
         ${picture()}
         <div class="bubble">🧑‍🏫 ${esc(q)}</div>
+        ${exBtn(SA && SA.d && SA.d[p.pictures.indexOf(pic)])}
         ${answerBox}`, 1);
+      exWire(SA && SA.d && SA.d[p.pictures.indexOf(pic)]);
       speak(q);
       micControls(() => { qi = 0; interview(); }, "Videre til spørgsmål →");
     }
@@ -2290,7 +2309,9 @@
         <div class="dots" style="margin:12px 0">${p.interview.map((_, i) => `<i class="${i <= qi ? "on" : ""}"></i>`).join("")}</div>
         <div class="bubble">🧑‍🏫 ${esc(q)}</div>
         <div class="row" style="justify-content:center;margin-top:10px"><button class="btn ghost sm" id="say">🔊 Hør igen</button></div>
+        ${exBtn(SA && SA.q && SA.q[qi])}
         ${answerBox}`, 2);
+      exWire(SA && SA.q && SA.q[qi]);
       speak(q);
       $("#say").onclick = () => speak(q);
       micControls(() => { if (qi < p.interview.length - 1) { qi++; interview(); } else { ti = 0; talk(); } },
@@ -2305,7 +2326,9 @@
         <div class="dots" style="margin:12px 0">${p.talk.map((_, i) => `<i class="${i <= ti ? "on" : ""}"></i>`).join("")}</div>
         <div class="bubble"><span class="small muted">${who}</span><br>${esc(line.say)}</div>
         <div class="row" style="justify-content:center;margin-top:10px"><button class="btn ghost sm" id="say">🔊 Hør igen</button></div>
+        ${exBtn(SA && SA.t && SA.t[ti])}
         ${answerBox}`, 3);
+      exWire(SA && SA.t && SA.t[ti]);
       speak(line.say);
       $("#say").onclick = () => speak(line.say);
       micControls(() => { if (ti < p.talk.length - 1) { ti++; talk(); } else feedback(); },
@@ -2324,9 +2347,11 @@
         </ul>
         <div class="row" style="justify-content:center;margin-top:16px">
           <button class="btn speak" id="again">Øv igen</button>
+          ${SA ? `<button class="btn ghost" id="wholeEx2">📄 Se hele eksemplet</button>` : ""}
           <a class="btn ghost" href="#/speaking">Nyt emne</a>
         </div>`, 4);
       finishSpeaking(p.id, talked, true);
+      if ($("#wholeEx2")) $("#wholeEx2").onclick = wholeSample;
       $("#again").onclick = () => speakingPicture(id);
       $(".stage").appendChild(oralRubric(2));
       simNext("pic", p.id);
