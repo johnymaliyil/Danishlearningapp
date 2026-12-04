@@ -105,4 +105,54 @@
         "I think it is best together with others, because then you can talk and help each other.",
         "We agree that the most important thing is to practise every day."]
   };
+  PD2.SPEAKING_PICTURE.push({
+    id: "pd2-r3", title: "Loppemarked og genbrug", real: false, year: 2026,
+    pictures: [
+      { img: "images/pd2-2022-n/nyt-eller-brugt-2.jpg", credit: "Illustration: Niels Roland (fra Prøve i Dansk 2)", alt: "En kvinde med en barnevogn kigger på en brugt kjole på et loppemarked; hendes datter står ved siden af, en sælger står ved et bord med tøj og sko, og andre kigger på brugte ting", words: ["loppemarked", "brugt tøj", "kjole", "billigt", "sælger"] },
+      { scene: "👨‍👩‍👧 🧺 🧸\n📚 🪑 💰\nEn familie sælger gamle ting fra deres egen bod på et loppemarked: legetøj, bøger, tøj og en stol.", words: ["bod", "sælge", "gamle ting", "legetøj", "tjene penge"] }
+    ],
+    interview: [
+      "Vil du godt beskrive billedet med kvinden og kjolen?",
+      "Vil du godt beskrive billedet med familien?",
+      "Har du været på et loppemarked? Hvad købte du?",
+      "Køber du brugte ting? Hvorfor/hvorfor ikke?",
+      "Hvad gør du med de ting, du ikke bruger mere?"
+    ],
+    talk: [
+      { who: "mediator", say: "Er det bedst at købe nyt eller brugt? Tal sammen og prøv at blive enige." },
+      { who: "partner", say: "Jeg synes, det er bedst at købe brugt, fordi det er billigt. Hvad synes du?" },
+      { who: "partner", say: "Det er også godt for miljøet at købe brugt. Er du enig?" },
+      { who: "partner", say: "Men nogle ting skal man købe nyt, fx sko eller en cykelhjelm. Hvad tænker du?" },
+      { who: "mediator", say: "Hvad vil I købe brugt, og hvad vil I købe nyt? Bliv enige." }
+    ],
+    phrases: ["På billedet kan jeg se …", "Det ser ud til, at …", "Det gode ved at købe brugt er, at …", "Jeg har købt … på et loppemarked", "Det er godt for miljøet", "Er du enig?"]
+  });
+  PD2.ORAL_SAMPLES["pd2-r3"] = {
+    d: ["På billedet kan jeg se en kvinde på et loppemarked. Hun har en barnevogn, og hun kigger på en brugt kjole. Hendes datter står ved siden af. Der er et bord med tøj og sko. Det ser ud til, at hun gerne vil købe kjolen.",
+        "På billedet kan jeg se en familie, der sælger gamle ting på et loppemarked. De har en bod med legetøj, bøger, tøj og en stol. Jeg tror, at de vil rydde op derhjemme og tjene lidt penge."],
+    q: ["En kvinde kigger på en brugt kjole på et loppemarked. Hendes datter er med.",
+        "En familie sælger gamle ting fra en bod på et loppemarked.",
+        "Ja, jeg har været på et loppemarked. Jeg købte en jakke og nogle bøger. Det var meget billigt.",
+        "Ja, jeg køber brugt tøj og møbler, fordi det er billigt og godt for miljøet.",
+        "Jeg sælger dem på nettet eller giver dem til en genbrugsbutik."],
+    t: ["Jeg synes, det er bedst at købe brugt, fordi det er billigt.",
+        "Det synes jeg også. Så smider vi ikke så mange ting ud.",
+        "Jeg er enig med dig. Sko og en cykelhjelm skal være nye, fordi de skal være sikre.",
+        "Jeg synes, man kan købe tøj, møbler og bøger brugt.",
+        "Vi er enige om, at vi køber tøj og møbler brugt, men sko og hjelm nye."]
+  };
+  PD2.ORAL_SAMPLES_EN["pd2-r3"] = {
+    d: ["In the picture I can see a woman at a flea market. She has a pram, and she is looking at a used dress. Her daughter is standing next to her. There is a table with clothes and shoes. It looks like she wants to buy the dress.",
+        "In the picture I can see a family selling old things at a flea market. They have a stall with toys, books, clothes and a chair. I think they want to clear out their home and earn a little money."],
+    q: ["A woman is looking at a used dress at a flea market. Her daughter is with her.",
+        "A family is selling old things from a stall at a flea market.",
+        "Yes, I have been to a flea market. I bought a jacket and some books. It was very cheap.",
+        "Yes, I buy used clothes and furniture, because it is cheap and good for the environment.",
+        "I sell them online or give them to a second-hand shop."],
+    t: ["I think it is best to buy used, because it is cheap.",
+        "I think so too. Then we do not throw so many things away.",
+        "I agree with you. Shoes and a bike helmet should be new, because they must be safe.",
+        "I think you can buy clothes, furniture and books used.",
+        "We agree that we buy clothes and furniture used, but shoes and helmet new."]
+  };
 })();
