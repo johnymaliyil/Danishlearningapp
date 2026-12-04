@@ -1,6 +1,188 @@
 {
- "updated": "2026-12-03T03:51+00:00",
+ "updated": "2026-12-04T05:15+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/kim-jong-un-er-hjemme-igen-efter-historisk-statsbesoeg-i-kina",
+   "date": "2026-12-03T22:31:58+00:00",
+   "da": {
+    "title": "Kim Jong-un er hjemme igen efter historisk statsbesøg i Kina",
+    "desc": ""
+   },
+   "en": {
+    "title": "Kim Jong-un is back home after a historic state visit to China",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12971311#liveblog-embed",
+   "date": "2026-12-03T21:17:56+00:00",
+   "da": {
+    "title": "Bizar afslutning på Lyngbys ydmygelse af lokalrivaler",
+    "desc": ""
+   },
+   "en": {
+    "title": "Bizarre ending to Lyngby's humiliation of local rivals",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/haandbold/em/danmark-aabner-em-spanien-venter-bag-foerste-laage?focusId=12971052#liveblog-embed",
+   "date": "2026-12-03T20:28:05+00:00",
+   "da": {
+    "title": "Heindahl fik drømmen om comeback opfyldt",
+    "desc": "Stregspilleren har massevis af landskampe under bæltet. Alligevel var kampen mod Spanien en af de mere specielle."
+   },
+   "en": {
+    "title": "Heindahl's dream of a comeback came true",
+    "desc": "The line player has plenty of international caps under his belt. Nevertheless, the match against Spain was one of the more special ones."
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/haandbold/em/danmarks-em-lejr-ramt-af-sygdom?focusId=12970604#liveblog-embed",
+   "date": "2026-12-03T19:35:14+00:00",
+   "da": {
+    "title": "Danmark ydmyger Spanien i formodet gruppefinale",
+    "desc": ""
+   },
+   "en": {
+    "title": "Denmark humiliates Spain in what was expected to be the group final",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/varsel-om-taage-og-rimtaage-over-dele-af-landet",
+   "date": "2026-12-03T18:49:47+00:00",
+   "da": {
+    "title": "Varsel om tåge og rimtåge over dele af landet",
+    "desc": ""
+   },
+   "en": {
+    "title": "Warning of fog and freezing fog over parts of the country",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/fem-anholdt-og-stort-lager-af-ulovligt-fyrvaerkeri-beslaglagt",
+   "date": "2026-12-03T18:48:10+00:00",
+   "da": {
+    "title": "Fem anholdt og stort lager af ulovligt fyrværkeri beslaglagt",
+    "desc": ""
+   },
+   "en": {
+    "title": "Five arrested and a large stockpile of illegal fireworks seized",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/sas-kommende-ejer-vil-skifte-navn",
+   "date": "2026-12-03T17:31:54+00:00",
+   "da": {
+    "title": "SAS' kommende ejer vil skifte navn",
+    "desc": ""
+   },
+   "en": {
+    "title": "SAS's future owner will change its name",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/dansk-svoemmer-ender-langt-fra-medaljerne-i-vm-finale",
+   "date": "2026-12-03T13:47:01+00:00",
+   "da": {
+    "title": "Dansk svømmer ender langt fra medaljerne i VM-finale",
+    "desc": ""
+   },
+   "en": {
+    "title": "Danish swimmer finishes far from the medals in the World Championship final",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/microsoft-danmark-ansaetter-ny-chef",
+   "date": "2026-12-03T11:27:36+00:00",
+   "da": {
+    "title": "Microsoft Danmark ansætter ny chef",
+    "desc": ""
+   },
+   "en": {
+    "title": "Microsoft Denmark hires new CEO",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/brand-i-vaskehal-paa-avedoere-holme",
+   "date": "2026-12-03T11:05:55+00:00",
+   "da": {
+    "title": "Brand i vaskehal på Avedøre Holme",
+    "desc": ""
+   },
+   "en": {
+    "title": "Fire in car wash at Avedøre Holme",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/utilstraekkeligt-indeklima-bringer-dm-i-svoemning-i-fare",
+   "date": "2026-12-03T10:17:59+00:00",
+   "da": {
+    "title": "Utilstrækkeligt indeklima bringer DM i svømning i fare",
+    "desc": ""
+   },
+   "en": {
+    "title": "Inadequate indoor climate puts the Danish Swimming Championships at risk",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/dansk-aktieindeks-saetter-rekord",
+   "date": "2026-12-03T08:28:58+00:00",
+   "da": {
+    "title": "Dansk aktieindeks sætter rekord",
+    "desc": ""
+   },
+   "en": {
+    "title": "Danish stock index sets a record",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/podimo-investerer-i-chat-funktion",
+   "date": "2026-12-03T08:27:06+00:00",
+   "da": {
+    "title": "Podimo investerer i chat-funktion",
+    "desc": ""
+   },
+   "en": {
+    "title": "Podimo invests in chat feature",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/dansk-svoemmer-scorer-vm-finaleplads-paa-yderste-mandat",
+   "date": "2026-12-03T06:51:38+00:00",
+   "da": {
+    "title": "Dansk svømmer scorer VM-finaleplads på yderste mandat",
+    "desc": ""
+   },
+   "en": {
+    "title": "Danish swimmer qualifies for World Championship final by the skin of his teeth",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/domstol-i-usa-tillader-alligevel-henrettelse-af-manden-bag-fort-hood-massakren",
@@ -11,188 +193,6 @@
    },
    "en": {
     "title": "U.S. court still allows the execution of the man behind the Fort Hood massacre",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold?focusId=12964119#liveblog-embed",
-   "date": "2026-12-02T21:38:23+00:00",
-   "da": {
-    "title": "Aalborg sikrer sig akkurat vigtig Champions League-sejr i vikartræners debut",
-    "desc": ""
-   },
-   "en": {
-    "title": "Aalborg secures a crucial Champions League victory in the interim coach's debut",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12964064#liveblog-embed",
-   "date": "2026-12-02T21:31:18+00:00",
-   "da": {
-    "title": "Thomas Frank stadig uden Premier League-sejr efter absurd kollaps",
-    "desc": ""
-   },
-   "en": {
-    "title": "Thomas Frank still without a Premier League win after an absurd collapse",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12963374#liveblog-embed",
-   "date": "2026-12-02T20:27:46+00:00",
-   "da": {
-    "title": "FC Midtjylland udnytter usikker FCK-keeper og tager først stik",
-    "desc": ""
-   },
-   "en": {
-    "title": "FC Midtjylland takes advantage of an uncertain FCK goalkeeper and scores first.",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/nobelkomiteens-leder-vaeltet-paa-grund-af-tilknytning-til-kontroversielt-selskab",
-   "date": "2026-12-02T19:56:43+00:00",
-   "da": {
-    "title": "Nobelkomitéens leder væltet på grund af tilknytning til kontroversielt selskab",
-    "desc": ""
-   },
-   "en": {
-    "title": "Head of the Nobel Committee ousted due to ties to a controversial organization",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/tv-2-faar-tilladelse-til-anke-dom-om-plejehjemsdokumentar",
-   "date": "2026-12-02T18:50:21+00:00",
-   "da": {
-    "title": "TV 2 får tilladelse til at anke dom om plejehjemsdokumentar",
-    "desc": ""
-   },
-   "en": {
-    "title": "TV 2 is granted permission to appeal the ruling on the nursing home documentary",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/700-kunder-uden-stroem-i-nordjylland",
-   "date": "2026-12-02T18:19:26+00:00",
-   "da": {
-    "title": "700 kunder uden strøm i Nordjylland",
-    "desc": ""
-   },
-   "en": {
-    "title": "700 customers without power in North Jutland",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/efter-100-aar-lukker-og-slukker-nordjysk-avis",
-   "date": "2026-12-02T18:04:03+00:00",
-   "da": {
-    "title": "Efter 100 år lukker og slukker nordjysk avis",
-    "desc": ""
-   },
-   "en": {
-    "title": "After 100 years, Nordjysk Avis is closing down",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/nato-dropper-topmoede-foerste-gang-siden-ukraine-krigen-startede",
-   "date": "2026-12-02T17:47:02+00:00",
-   "da": {
-    "title": "Nato dropper topmøde, for første gang siden Ukraine-krigen startede",
-    "desc": ""
-   },
-   "en": {
-    "title": "NATO cancels summit for the first time since the start of the war in Ukraine",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/stigning-i-antallet-med-covid-19-eller-influenza",
-   "date": "2026-12-02T17:16:57+00:00",
-   "da": {
-    "title": "Stigning i antallet med covid-19 eller influenza",
-    "desc": ""
-   },
-   "en": {
-    "title": "Increase in the number of cases of COVID-19 or influenza",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/centerleder-i-lemvig-kommune-brugte-45-gange-kommunens-penge-paa-sig-selv",
-   "date": "2026-12-02T16:16:23+00:00",
-   "da": {
-    "title": "Centerleder i Lemvig Kommune brugte 45 gange kommunens penge på sig selv",
-    "desc": ""
-   },
-   "en": {
-    "title": "Center manager in Lemvig Municipality spent the municipality's money on himself 45 times",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12960562#liveblog-embed",
-   "date": "2026-12-02T15:20:50+00:00",
-   "da": {
-    "title": "DBU nedsætter arbejdsgruppe, der skal løfte dommerstanden",
-    "desc": ""
-   },
-   "en": {
-    "title": "The Danish Football Association (DBU) is establishing a working group to improve the quality of referees",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12960361#liveblog-embed",
-   "date": "2026-12-02T14:23:52+00:00",
-   "da": {
-    "title": "Pokalsensationen Brabrand leverer ny overraskelse mod AGF",
-    "desc": ""
-   },
-   "en": {
-    "title": "Cup sensation Brabrand delivers another surprise against AGF",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/manglende-klokker-ved-jernbaneoverskaering-var-ikke-skyld-i-doedsulykke-konkluderer-bilinspektoer",
-   "date": "2026-12-02T14:03:52+00:00",
-   "da": {
-    "title": "Manglende klokker ved jernbaneoverskæring var ikke skyld i dødsulykke, konkluderer bilinspektør",
-    "desc": ""
-   },
-   "en": {
-    "title": "The absence of bells at the level crossing was not the cause of the fatal accident, concludes the vehicle inspector.",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/frankrig-og-holland-enige-om-nyt-forsvarssamarbejde",
-   "date": "2026-12-02T13:22:02+00:00",
-   "da": {
-    "title": "Frankrig og Holland enige om nyt forsvarssamarbejde",
-    "desc": ""
-   },
-   "en": {
-    "title": "France and the Netherlands agree on new defense cooperation",
     "desc": ""
    }
   }
