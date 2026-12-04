@@ -55,4 +55,54 @@
         "I think it should be voluntary. Then you help because you want to.",
         "We agree that the most important thing is to visit them, so they are not lonely."]
   };
+  PD2.SPEAKING_PICTURE.push({
+    id: "pd2-r2", title: "At lære noget nyt: sprogskole og køreskole (fra prøven)", real: false, year: 2026,
+    pictures: [
+      { img: "images/pd2-2022-m/at-laere-dansk-2.jpg", credit: "Illustration: Niels Roland (fra Prøve i Dansk 2)", alt: "Voksne kursister fra mange lande sidder ved borde på en sprogskole og arbejder sammen med bøger og computer, mens læreren står og smiler", words: ["sprogskole", "kursister", "læreren", "lære dansk", "arbejde sammen"] },
+      { scene: "🚗 👨‍🏫 🧑\n🛣️ 🚦 🅻\nEn ung mand kører bil med en kørelærer fra en køreskole. Læreren sidder ved siden af og hjælper.", words: ["køreskole", "kørelærer", "køretime", "kørekort", "nervøs"] }
+    ],
+    interview: [
+      "Vil du godt beskrive billedet fra sprogskolen?",
+      "Vil du godt beskrive billedet fra køreskolen?",
+      "Hvordan lærer du dansk? Hvad er svært?",
+      "Har du kørekort? Hvordan lærte du at køre bil?",
+      "Hvorfor er det vigtigt at have kørekort i Danmark?"
+    ],
+    talk: [
+      { who: "mediator", say: "Hvad er den bedste måde at lære noget nyt på? Tal sammen og prøv at blive enige." },
+      { who: "partner", say: "Jeg synes, det er bedst at have en god lærer, som kan forklare tingene. Hvad synes du?" },
+      { who: "partner", say: "Man skal også øve sig hver dag, ellers glemmer man det. Er du enig?" },
+      { who: "partner", say: "Er det bedre at lære alene på nettet eller sammen med andre? Hvad tænker du?" },
+      { who: "mediator", say: "Hvad er det vigtigste, når man skal lære noget nyt? Bliv enige om én ting." }
+    ],
+    phrases: ["På billedet kan jeg se …", "Det ser ud til, at …", "Det er svært at …, fordi …", "Jeg lærte at … ved at …", "Det vigtigste er at …", "Er du enig?"]
+  });
+  PD2.ORAL_SAMPLES["pd2-r2"] = {
+    d: ["På billedet kan jeg se en klasse på en sprogskole. Kursisterne kommer fra mange lande. De sidder ved borde og arbejder sammen med bøger og en computer. Læreren står og smiler. Det ser ud til, at de har det godt.",
+        "På billedet kan jeg se en ung mand, der kører bil. Han har en køretime. Kørelæreren sidder ved siden af og hjælper ham. Jeg tror, at manden er lidt nervøs, men han vil gerne have kørekort."],
+    q: ["Kursister fra mange lande lærer dansk på en sprogskole. De arbejder sammen.",
+        "En ung mand har en køretime med en kørelærer.",
+        "Jeg går på sprogskole to dage om ugen. Det er svært at tale hurtigt og forstå danskerne.",
+        "Ja, jeg har kørekort. Jeg gik på køreskole og havde mange køretimer. Teorien var svær på dansk.",
+        "Det er vigtigt, fordi man kan køre på arbejde og handle ind. På landet er der ikke så mange busser."],
+    t: ["Jeg synes, det er bedst med en god lærer, som kan forklare tingene.",
+        "Det synes jeg også. Hvis man ikke øver sig, glemmer man det hurtigt.",
+        "Jeg er enig med dig. Man kan øve sig lidt hver dag, fx ti minutter.",
+        "Jeg synes, det er bedst sammen med andre, for så kan man tale og hjælpe hinanden.",
+        "Vi er enige om, at det vigtigste er at øve sig hver dag."]
+  };
+  PD2.ORAL_SAMPLES_EN["pd2-r2"] = {
+    d: ["In the picture I can see a class at a language school. The students come from many countries. They are sitting at tables and working together with books and a computer. The teacher is standing and smiling. It looks like they are having a good time.",
+        "In the picture I can see a young man driving a car. He has a driving lesson. The driving instructor is sitting next to him and helping him. I think the man is a bit nervous, but he really wants a driving licence."],
+    q: ["Students from many countries are learning Danish at a language school. They are working together.",
+        "A young man has a driving lesson with a driving instructor.",
+        "I go to language school two days a week. It is difficult to speak fast and understand the Danes.",
+        "Yes, I have a driving licence. I went to driving school and had many lessons. The theory was difficult in Danish.",
+        "It is important, because you can drive to work and go shopping. In the countryside there are not so many buses."],
+    t: ["I think it is best with a good teacher who can explain things.",
+        "I think so too. If you do not practise, you forget it quickly.",
+        "I agree with you. You can practise a little every day, for example ten minutes.",
+        "I think it is best together with others, because then you can talk and help each other.",
+        "We agree that the most important thing is to practise every day."]
+  };
 })();
