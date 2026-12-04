@@ -4,7 +4,7 @@
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
   const app = $("#app");
-  const APP_VERSION = "167"; // keep in step with ?v= in index.html and VERSION in sw.js
+  const APP_VERSION = "168"; // keep in step with ?v= in index.html and VERSION in sw.js
   // Feedback is e-mailed via FormSubmit (formsubmit.co). After activation the address can be
   // replaced by the random alias FormSubmit sends. Leave empty to hide the feedback form.
   const FEEDBACK_TO = "johnyaj.sap@gmail.com";
@@ -2217,16 +2217,19 @@
     let pic = null, talked = 0, qi = 0, ti = 0, rec = null, t0 = 0, audioUrl = null;
     // 💡 Sample answers (PD2.ORAL_SAMPLES[id] = { d: [per picture], q: [per question], t: [per discussion line] })
     const SA = PD2.ORAL_SAMPLES && PD2.ORAL_SAMPLES[p.id];
-    const exBtn = txt => txt ? `<div style="max-width:560px;margin:10px auto 0;text-align:center"><button class="btn ghost sm" id="exBtn">💡 Se et eksempel</button>
-        <div id="exBox" hidden class="why no-tr" data-keep style="text-align:left;margin-top:8px">${esc(txt)} <button class="btn ghost sm" id="exSay" aria-label="Lyt">🔊</button></div></div>` : "";
+    const SE = (PD2.ORAL_SAMPLES_EN && PD2.ORAL_SAMPLES_EN[p.id]) || {};
+    const enOf = (k, i) => (SE[k] || [])[i] || "";
+    const enLine = t => t ? `<span class="small muted" lang="en" style="display:block;margin-top:4px">🇬🇧 ${esc(t)}</span>` : "";
+    const exBtn = (txt, en) => txt ? `<div style="max-width:560px;margin:10px auto 0;text-align:center"><button class="btn ghost sm" id="exBtn">💡 Se et eksempel</button>
+        <div id="exBox" hidden class="why no-tr" data-keep style="text-align:left;margin-top:8px">${esc(txt)} <button class="btn ghost sm" id="exSay" aria-label="Lyt">🔊</button>${enLine(en)}</div></div>` : "";
     const exWire = txt => { const b = $("#exBtn"); if (!b) return; b.onclick = () => { const x = $("#exBox"); x.hidden = !x.hidden; b.textContent = x.hidden ? "💡 Se et eksempel" : "🙈 Skjul eksemplet"; }; $("#exSay").onclick = () => speak(txt, null, 0.85); };
     function wholeSample() {
       if (!SA) return;
       const who = l => l.who === "partner" ? "👤 Partner" : "🧑‍🏫 Eksaminator";
       openEnPop(`💡 Eksempel – ${p.title}`, `<div class="no-tr" data-keep>
-        <h4>1. Beskriv billedet</h4>${p.pictures.map((_, i) => SA.d && SA.d[i] ? `<p><b>Billede ${i + 1}:</b> ${esc(SA.d[i])}</p>` : "").join("")}
-        <h4>2. Eksaminator spørger</h4>${p.interview.map((q, i) => `<p><b>🧑‍🏫 ${esc(q)}</b><br>🙂 ${esc((SA.q || [])[i] || "")}</p>`).join("")}
-        <h4>3. Samtale</h4>${p.talk.map((l, i) => `<p><b>${who(l)}: ${esc(l.say)}</b><br>🙂 ${esc((SA.t || [])[i] || "")}</p>`).join("")}</div>`, true);
+        <h4>1. Beskriv billedet</h4>${p.pictures.map((_, i) => SA.d && SA.d[i] ? `<p><b>Billede ${i + 1}:</b> ${esc(SA.d[i])}${enLine(enOf("d", i))}</p>` : "").join("")}
+        <h4>2. Eksaminator spørger</h4>${p.interview.map((q, i) => `<p><b>🧑‍🏫 ${esc(q)}</b><br>🙂 ${esc((SA.q || [])[i] || "")}${enLine(enOf("q", i))}</p>`).join("")}
+        <h4>3. Samtale</h4>${p.talk.map((l, i) => `<p><b>${who(l)}: ${esc(l.say)}</b><br>🙂 ${esc((SA.t || [])[i] || "")}${enLine(enOf("t", i))}</p>`).join("")}</div>`, true);
     }
     const oralPhrases = () => { const c = (PD2.SENTENCE_BANK || []).find(x => x.oral); return c ? `<details class="info" style="margin-top:14px"><summary>🧩 Sætninger til alle billeder</summary><ul class="small no-tr" data-keep style="margin:8px 0 0;padding-left:18px">${c.items.map(([da, en]) => `<li>${esc(da)} <span class="muted" lang="en">– ${esc(en)}</span></li>`).join("")}</ul></details>` : ""; };
 
@@ -2295,7 +2298,7 @@
         <span class="phase">Beskriv billedet</span>
         ${picture()}
         <div class="bubble">🧑‍🏫 ${esc(q)}</div>
-        ${exBtn(SA && SA.d && SA.d[p.pictures.indexOf(pic)])}
+        ${exBtn(SA && SA.d && SA.d[p.pictures.indexOf(pic)], enOf("d", p.pictures.indexOf(pic)))}
         ${answerBox}`, 1);
       exWire(SA && SA.d && SA.d[p.pictures.indexOf(pic)]);
       speak(q);
@@ -2309,7 +2312,7 @@
         <div class="dots" style="margin:12px 0">${p.interview.map((_, i) => `<i class="${i <= qi ? "on" : ""}"></i>`).join("")}</div>
         <div class="bubble">🧑‍🏫 ${esc(q)}</div>
         <div class="row" style="justify-content:center;margin-top:10px"><button class="btn ghost sm" id="say">🔊 Hør igen</button></div>
-        ${exBtn(SA && SA.q && SA.q[qi])}
+        ${exBtn(SA && SA.q && SA.q[qi], enOf("q", qi))}
         ${answerBox}`, 2);
       exWire(SA && SA.q && SA.q[qi]);
       speak(q);
@@ -2326,7 +2329,7 @@
         <div class="dots" style="margin:12px 0">${p.talk.map((_, i) => `<i class="${i <= ti ? "on" : ""}"></i>`).join("")}</div>
         <div class="bubble"><span class="small muted">${who}</span><br>${esc(line.say)}</div>
         <div class="row" style="justify-content:center;margin-top:10px"><button class="btn ghost sm" id="say">🔊 Hør igen</button></div>
-        ${exBtn(SA && SA.t && SA.t[ti])}
+        ${exBtn(SA && SA.t && SA.t[ti], enOf("t", ti))}
         ${answerBox}`, 3);
       exWire(SA && SA.t && SA.t[ti]);
       speak(line.say);

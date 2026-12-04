@@ -2,7 +2,7 @@
 // Strategy: network first for the app's own files (so updates show up as soon
 // as you are online), falling back to the cached copy when offline.
 // Google Fonts are cached on first use.
-const VERSION = "v167";
+const VERSION = "v168";
 const APP_CACHE = `danskklar-app-${VERSION}`;
 
 const APP_FILES = [
@@ -65,6 +65,7 @@ const APP_FILES = [
   "js/tpl-guide.js",
   "js/saetninger.js",
   "js/oral-samples-pd2.js",
+  "js/oral-samples-pd2-en.js",
   "js/laesetraener.js",
   "js/model-translations.js",
   "js/task-translations.js",
