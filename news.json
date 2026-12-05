@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-05T13:22+00:00",
+ "updated": "2026-12-05T22:19+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/tog-holder-stille-flere-steder-i-jylland",
+   "date": "2026-12-05T20:59:02+00:00",
+   "da": {
+    "title": "Togtrafikken genoptages i Jylland efter politiarbejde",
+    "desc": ""
+   },
+   "en": {
+    "title": "Train services resume in Jutland following police operations",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/droner-geder-og-finskytter-indsat-finde-undsluppet-tiger-i-indien",
+   "date": "2026-12-05T17:09:15+00:00",
+   "da": {
+    "title": "Droner, geder og finskytter indsat for at finde undsluppet tiger i Indien",
+    "desc": ""
+   },
+   "en": {
+    "title": "Drones, goats and snipers deployed to find escaped tiger in India",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/tysker-mistaenkes-langvarig-kidnapning-af-barn",
+   "date": "2026-12-05T15:35:30+00:00",
+   "da": {
+    "title": "Tysker mistænkes for langvarig kidnapning af barn",
+    "desc": ""
+   },
+   "en": {
+    "title": "German national suspected of prolonged kidnapping of a child",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/midlertidige-botilbud-skal-loese-problem-med-ulovlige-ventelister",
@@ -155,45 +194,6 @@
    "en": {
     "title": "Trump's former National Security Adviser sentenced to six months in prison",
     "desc": "John Bolton has shared over 1,000 pages of personal notes with his family. A ruling has now been handed down."
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/putin-deltager-ikke-i-g20-topmoede-i-usa",
-   "date": "2026-12-04T19:09:39+00:00",
-   "da": {
-    "title": "Putin deltager ikke i G20-topmøde i USA",
-    "desc": ""
-   },
-   "en": {
-    "title": "Putin will not attend the G20 summit in the United States",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/jysk-tilbagekalder-asbestholdig-pyntenisse",
-   "date": "2026-12-04T15:29:10+00:00",
-   "da": {
-    "title": "Jysk tilbagekalder asbestholdig pyntenisse",
-    "desc": ""
-   },
-   "en": {
-    "title": "Jysk recalls asbestos-containing decorative gnome",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/politiet-skal-saette-boeder-haandholdt-mobil-under-koersel-paa-pause",
-   "date": "2026-12-04T14:53:04+00:00",
-   "da": {
-    "title": "Politiet skal sætte bøder for håndholdt mobil under kørsel på pause",
-    "desc": ""
-   },
-   "en": {
-    "title": "The police must suspend fines for using a handheld cell phone while driving",
-    "desc": ""
    }
   }
  ]
