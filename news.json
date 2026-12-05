@@ -1,6 +1,175 @@
 {
- "updated": "2026-12-04T19:06+00:00",
+ "updated": "2026-12-05T13:22+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/midlertidige-botilbud-skal-loese-problem-med-ulovlige-ventelister",
+   "date": "2026-12-05T09:31:03+00:00",
+   "da": {
+    "title": "Midlertidige botilbud skal løse problem med ulovlige ventelister",
+    "desc": ""
+   },
+   "en": {
+    "title": "Temporary housing options must resolve the problem of illegal waiting lists",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/brand-i-kinesisk-motorvejstunnel-har-kostet-26-mennesker-livet",
+   "date": "2026-12-05T08:03:30+00:00",
+   "da": {
+    "title": "Brand i kinesisk motorvejstunnel har kostet 26 mennesker livet",
+    "desc": ""
+   },
+   "en": {
+    "title": "Fire in Chinese highway tunnel claims 26 lives",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/serbisk-borger-udlevere-til-danmark-sigtet-drab-i-marts",
+   "date": "2026-12-05T07:08:52+00:00",
+   "da": {
+    "title": "Serbisk borger udleveret til Danmark - sigtet for drab i marts",
+    "desc": ""
+   },
+   "en": {
+    "title": "Serbian citizen extradited to Denmark – charged with murder in March",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/narko-bliver-smuglet-i-post-og-pakker",
+   "date": "2026-12-05T06:53:00+00:00",
+   "da": {
+    "title": "Narko bliver smuglet i post og pakker",
+    "desc": ""
+   },
+   "en": {
+    "title": "Drugs are smuggled in mail and packages",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/udlaendinge-er-taget-som-gidsler-i-pakistan",
+   "date": "2026-12-05T06:43:43+00:00",
+   "da": {
+    "title": "Udlændinge er taget som gidsler i Pakistan",
+    "desc": ""
+   },
+   "en": {
+    "title": "Foreigners taken hostage in Pakistan",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/elprisen-falder-efter-flere-dages-hoejdespringere",
+   "date": "2026-12-05T05:34:37+00:00",
+   "da": {
+    "title": "Elprisen falder efter flere dages højdespringere",
+    "desc": ""
+   },
+   "en": {
+    "title": "Electricity prices fall after several days of sharp rises",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/usa-s-fn-ambassadoer-bliver-ny-pressesekretaer-i-det-hvide-hus",
+   "date": "2026-12-05T04:33:29+00:00",
+   "da": {
+    "title": "USA's FN-ambassadør bliver ny pressesekretær i Det Hvide Hus",
+    "desc": "Donald Trump har været uden fast pressesekretær siden midten af oktober."
+   },
+   "en": {
+    "title": "The U.S. Ambassador to the United Nations becomes the new White House Press Secretary",
+    "desc": "Donald Trump has been without a permanent press secretary since mid-October."
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/amerikansk-pilot-reddet-efter-nedstyrtning-af-kampfly-naer-hormuzstraedet",
+   "date": "2026-12-05T04:28:48+00:00",
+   "da": {
+    "title": "Amerikansk pilot reddet efter nedstyrtning af kampfly nær Hormuzstrædet",
+    "desc": ""
+   },
+   "en": {
+    "title": "U.S. pilot rescued after fighter jet crash near the Strait of Hormuz",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/trump-benaader-afdoede-billie-holiday-narkodom",
+   "date": "2026-12-04T21:18:06+00:00",
+   "da": {
+    "title": "Trump benåder afdøde Billie Holiday for narkodom",
+    "desc": ""
+   },
+   "en": {
+    "title": "Trump pardons the late Billie Holiday for her drug conviction",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/mindst-23-mennesker-omkommet-i-forlis-ud-tunesien",
+   "date": "2026-12-04T20:32:48+00:00",
+   "da": {
+    "title": "Mindst 23 mennesker omkommet i forlis ud for Tunesien",
+    "desc": ""
+   },
+   "en": {
+    "title": "At least 23 people killed in shipwreck off the coast of Tunisia",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/hoejesteret-afviser-udskyde-henrettelsen-af-manden-bag-fort-hood-massakren",
+   "date": "2026-12-04T19:50:38+00:00",
+   "da": {
+    "title": "Højesteret afviser at udskyde henrettelsen af manden bag Fort Hood-massakren",
+    "desc": ""
+   },
+   "en": {
+    "title": "The Supreme Court refuses to postpone the execution of the man behind the Fort Hood massacre",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/trumps-tidligere-nationale-sikkerhedsraadgiver-idoemt-seks-maaneders-faengsel",
+   "date": "2026-12-04T19:33:56+00:00",
+   "da": {
+    "title": "Trumps tidligere nationale sikkerhedsrådgiver idømt seks måneders fængsel",
+    "desc": "John Bolton har delt over 1.000 sider med personlige noter med sin familie. Nu er der faldet dom."
+   },
+   "en": {
+    "title": "Trump's former National Security Adviser sentenced to six months in prison",
+    "desc": "John Bolton has shared over 1,000 pages of personal notes with his family. A ruling has now been handed down."
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/putin-deltager-ikke-i-g20-topmoede-i-usa",
+   "date": "2026-12-04T19:09:39+00:00",
+   "da": {
+    "title": "Putin deltager ikke i G20-topmøde i USA",
+    "desc": ""
+   },
+   "en": {
+    "title": "Putin will not attend the G20 summit in the United States",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/jysk-tilbagekalder-asbestholdig-pyntenisse",
@@ -24,175 +193,6 @@
    },
    "en": {
     "title": "The police must suspend fines for using a handheld cell phone while driving",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/ekspertgruppes-anbefalinger-om-nye-bilafgifter-udskudt",
-   "date": "2026-12-04T14:47:11+00:00",
-   "da": {
-    "title": "Ekspertgruppes anbefalinger om nye bilafgifter udskudt",
-    "desc": ""
-   },
-   "en": {
-    "title": "Expert group's recommendations on new car taxes postponed",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/amerikansk-kongetal-falder",
-   "date": "2026-12-04T13:58:36+00:00",
-   "da": {
-    "title": "Amerikansk kongetal falder",
-    "desc": ""
-   },
-   "en": {
-    "title": "U.S. king salmon numbers are declining",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/tre-personer-varetaegtsfaengslet-efter-fund-af-stoffer-flere-millioner",
-   "date": "2026-12-04T12:43:07+00:00",
-   "da": {
-    "title": "Tre personer varetægtsfængslet efter fund af stoffer for flere millioner",
-    "desc": ""
-   },
-   "en": {
-    "title": "Three people remanded in custody after drugs worth several million were found",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/sundhedsstyrelsen-advarer-om-farligt-stof-i-ecstasypiller",
-   "date": "2026-12-04T11:58:00+00:00",
-   "da": {
-    "title": "Sundhedsstyrelsen advarer om farligt stof i ecstasypiller",
-    "desc": ""
-   },
-   "en": {
-    "title": "The Danish Health Authority warns of dangerous substances in ecstasy pills",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/vi-er-helt-vilde-med-gaa-til-koncert",
-   "date": "2026-12-04T09:35:45+00:00",
-   "da": {
-    "title": "Vi er helt vilde med at gå til koncert",
-    "desc": ""
-   },
-   "en": {
-    "title": "We absolutely love going to concerts.",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/aeldre-dame-forsoegt-svindlet-til-koebe-guld-seks-millioner-kroner",
-   "date": "2026-12-04T09:09:39+00:00",
-   "da": {
-    "title": "Ældre kvinde forsøgt svindlet til at købe guld for seks millioner kroner",
-    "desc": ""
-   },
-   "en": {
-    "title": "Elderly woman targeted in scam to buy gold for six million kroner",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/fem-personer-mister-livet-i-haendelse-paa-russisk-atomforskningscenter",
-   "date": "2026-12-04T08:57:02+00:00",
-   "da": {
-    "title": "Fem personer mister livet i hændelse på russisk atomforskningscenter",
-    "desc": ""
-   },
-   "en": {
-    "title": "Five people lose their lives in an incident at a Russian nuclear research center",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/flere-soeger-om-ret-til-arne-pension-efter-regeringsloefte-om-hoejere-ydelse",
-   "date": "2026-12-04T08:44:44+00:00",
-   "da": {
-    "title": "Flere søger om ret til Arne-pension efter regeringsløfte om højere ydelse",
-    "desc": ""
-   },
-   "en": {
-    "title": "More people are applying for the right to an Arne pension following the government's promise of higher benefits",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/flex-trafik-ogsaa-ramt-af-datalaek",
-   "date": "2026-12-04T08:43:44+00:00",
-   "da": {
-    "title": "Flex-trafik også ramt af datalæk",
-    "desc": ""
-   },
-   "en": {
-    "title": "Flex traffic also affected by data breach",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/nyt-stx-gymnasium-aabner-i-koebenhavn",
-   "date": "2026-12-04T07:23:09+00:00",
-   "da": {
-    "title": "Nyt stx-gymnasium åbner i København",
-    "desc": ""
-   },
-   "en": {
-    "title": "New STX upper secondary school opens in Copenhagen",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/15-mister-livet-i-indien-efter-alkoholindtag",
-   "date": "2026-12-04T06:41:41+00:00",
-   "da": {
-    "title": "15 mister livet i Indien efter alkoholindtag",
-    "desc": ""
-   },
-   "en": {
-    "title": "15 people lose their lives in India after consuming alcohol",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/gls-kunders-mobilnumre-laekket",
-   "date": "2026-12-04T06:07:02+00:00",
-   "da": {
-    "title": "GLS-kunders mobilnumre lækket",
-    "desc": ""
-   },
-   "en": {
-    "title": "GLS customers' mobile numbers leaked",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/fn-chef-beder-israel-aabne-noedhjaelp-til-gaza-efter-kraftig-regn",
-   "date": "2026-12-04T05:47:40+00:00",
-   "da": {
-    "title": "FN-chef beder Israel åbne for nødhjælp til Gaza efter kraftig regn",
-    "desc": ""
-   },
-   "en": {
-    "title": "UN chief asks Israel to open up for emergency aid to Gaza after heavy rains",
     "desc": ""
    }
   }
