@@ -1,6 +1,110 @@
 {
- "updated": "2026-12-06T13:31+00:00",
+ "updated": "2026-12-06T22:23+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/usa-skoed-eget-f-16-kampfly-ned-naer-hormuzstraedet-ifoelge-foreloebig-undersoegelse",
+   "date": "2026-12-06T21:10:02+00:00",
+   "da": {
+    "title": "USA angreb eget F-16-kampfly, der styrtede ned nær Hormuzstrædet, ifølge foreløbig undersøgelse",
+    "desc": ""
+   },
+   "en": {
+    "title": "The United States attacked its own F-16 fighter jet, which crashed near the Strait of Hormuz, according to a preliminary investigation.",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12994266#liveblog-embed",
+   "date": "2026-12-06T20:36:02+00:00",
+   "da": {
+    "title": "FCK-cheftræner kalder sit røde kort 'utilgiveligt' og kritiserer dommerpræstationen",
+    "desc": ""
+   },
+   "en": {
+    "title": "FCK head coach calls his red card \"inexcusable\" and criticizes the referee's performance",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/who-efter-oeget-vold-ebola-smitte-er-paa-vej-ud-af-kontrol-i-dr-congo",
+   "date": "2026-12-06T19:48:19+00:00",
+   "da": {
+    "title": "WHO efter øget vold: Ebola-smitte er på vej ud af kontrol i DR Congo",
+    "desc": ""
+   },
+   "en": {
+    "title": "WHO, following increased violence: The Ebola outbreak is getting out of control in the Democratic Republic of the Congo",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12993782#liveblog-embed",
+   "date": "2026-12-06T19:13:51+00:00",
+   "da": {
+    "title": "FCK-chef får rødt kort efter vildt VAR-drama i Horsens",
+    "desc": ""
+   },
+   "en": {
+    "title": "FCK manager receives red card after wild VAR drama in Horsens",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/droner-og-helikoptere-skal-beskytte-franske-oesters-mod-tyverier",
+   "date": "2026-12-06T18:40:35+00:00",
+   "da": {
+    "title": "Droner og helikoptere skal beskytte franske østers mod tyverier",
+    "desc": ""
+   },
+   "en": {
+    "title": "Drones and helicopters are to protect French oysters from theft",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/fodbold/landsholdet/hvordan-bliver-danmarks-vej-til-em?focusId=12993423#liveblog-embed",
+   "date": "2026-12-06T18:21:00+00:00",
+   "da": {
+    "title": "Lynanalyse: Bøvlet vej til EM for Danmark",
+    "desc": ""
+   },
+   "en": {
+    "title": "Quick analysis: Denmark's bumpy road to the European Championship",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12992121#liveblog-embed",
+   "date": "2026-12-06T16:57:58+00:00",
+   "da": {
+    "title": "Brøndby redder et point i vital kamp om top-seks",
+    "desc": ""
+   },
+   "en": {
+    "title": "Brøndby salvages a point in a crucial match for a top-six spot",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/over-800-migranter-ankom-loerdag-til-storbritannien-i-smaa-baade",
+   "date": "2026-12-06T14:11:42+00:00",
+   "da": {
+    "title": "Over 800 migranter ankom lørdag til Storbritannien i små både",
+    "desc": ""
+   },
+   "en": {
+    "title": "Over 800 migrants arrived in the UK on Saturday in small boats",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/fund-af-1-3-kilo-amfetamin-foerer-til-varetaegtsfaengsling",
@@ -9,7 +113,10 @@
     "title": "Fund af 1,3 kilo amfetamin fører til varetægtsfængsling",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Discovery of 1.3 kilograms of amphetamine leads to pretrial detention",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -19,7 +126,10 @@
     "title": "3,2 milliarder i kontanter vurderes som værdiløse",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "$3.2 billion in cash deemed worthless",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -29,7 +139,10 @@
     "title": "Mand truet med kniv i pirattaxa efter julefrokost",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Man threatened with a knife in an unlicensed taxi after a Christmas party",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -39,7 +152,10 @@
     "title": "København ser ud til at blive en gågade rigere",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Copenhagen looks set to gain another pedestrian street",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -49,7 +165,10 @@
     "title": "Mand dræbt i hajangreb i Australien",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Man killed in shark attack in Australia",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -59,7 +178,10 @@
     "title": "Bilist sigtes for at stikke af fra hjælpeløs mand",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Motorist charged with fleeing the scene after hitting a helpless man",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -69,106 +191,8 @@
     "title": "Israel har udført målrettet angreb mod Hamas-leder",
     "desc": ""
    },
-   "en": null
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/digital-svindel-faar-selskaber-til-tilbyde-ny-forsikring",
-   "date": "2026-12-06T06:35:56+00:00",
-   "da": {
-    "title": "Digital svindel får selskaber til at tilbyde ny forsikring",
-    "desc": ""
-   },
-   "en": null
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/tog-holder-stille-flere-steder-i-jylland",
-   "date": "2026-12-05T20:59:02+00:00",
-   "da": {
-    "title": "Togtrafikken genoptages i Jylland efter politiarbejde",
-    "desc": ""
-   },
    "en": {
-    "title": "Train services resume in Jutland following police operations",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/droner-geder-og-finskytter-indsat-finde-undsluppet-tiger-i-indien",
-   "date": "2026-12-05T17:09:15+00:00",
-   "da": {
-    "title": "Droner, geder og finskytter indsat for at finde undsluppet tiger i Indien",
-    "desc": ""
-   },
-   "en": {
-    "title": "Drones, goats and snipers deployed to find escaped tiger in India",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/tysker-mistaenkes-langvarig-kidnapning-af-barn",
-   "date": "2026-12-05T15:35:30+00:00",
-   "da": {
-    "title": "Tysker mistænkes for langvarig kidnapning af barn",
-    "desc": ""
-   },
-   "en": {
-    "title": "German national suspected of prolonged kidnapping of a child",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/midlertidige-botilbud-skal-loese-problem-med-ulovlige-ventelister",
-   "date": "2026-12-05T09:31:03+00:00",
-   "da": {
-    "title": "Midlertidige botilbud skal løse problem med ulovlige ventelister",
-    "desc": ""
-   },
-   "en": {
-    "title": "Temporary housing options must resolve the problem of illegal waiting lists",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/brand-i-kinesisk-motorvejstunnel-har-kostet-26-mennesker-livet",
-   "date": "2026-12-05T08:03:30+00:00",
-   "da": {
-    "title": "Brand i kinesisk motorvejstunnel har kostet 26 mennesker livet",
-    "desc": ""
-   },
-   "en": {
-    "title": "Fire in Chinese highway tunnel claims 26 lives",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/serbisk-borger-udlevere-til-danmark-sigtet-drab-i-marts",
-   "date": "2026-12-05T07:08:52+00:00",
-   "da": {
-    "title": "Serbisk borger udleveret til Danmark - sigtet for drab i marts",
-    "desc": ""
-   },
-   "en": {
-    "title": "Serbian citizen extradited to Denmark – charged with murder in March",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/narko-bliver-smuglet-i-post-og-pakker",
-   "date": "2026-12-05T06:53:00+00:00",
-   "da": {
-    "title": "Narko bliver smuglet i post og pakker",
-    "desc": ""
-   },
-   "en": {
-    "title": "Drugs are smuggled in mail and packages",
+    "title": "Israel has carried out targeted attacks against Hamas leaders",
     "desc": ""
    }
   }
