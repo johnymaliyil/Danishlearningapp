@@ -1,6 +1,97 @@
 {
- "updated": "2026-12-06T22:23+00:00",
+ "updated": "2026-12-07T15:25+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/tre-anholdt-i-sverige-mistaenkt-terrorfinansiering",
+   "date": "2026-12-07T15:13:59+00:00",
+   "da": {
+    "title": "Tre anholdt i Sverige mistænkt for terrorfinansiering",
+    "desc": ""
+   },
+   "en": {
+    "title": "Three arrested in Sweden on suspicion of terrorist financing",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/mand-traengte-i-weekenden-ind-i-den-svenske-udenrigsministers-hjem",
+   "date": "2026-12-07T10:32:46+00:00",
+   "da": {
+    "title": "Mand trængte i weekenden ind i den svenske udenrigsministers hjem",
+    "desc": ""
+   },
+   "en": {
+    "title": "A man broke into the Swedish Foreign Minister's home over the weekend",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/musiker-kevin-godley-er-doed",
+   "date": "2026-12-07T08:32:52+00:00",
+   "da": {
+    "title": "Musiker Kevin Godley er død",
+    "desc": ""
+   },
+   "en": {
+    "title": "Musician Kevin Godley has passed away",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/ikea-uddeler-julebonus-efter-godt-regnskabsaar",
+   "date": "2026-12-07T06:56:28+00:00",
+   "da": {
+    "title": "Ikea uddeler julebonus efter godt regnskabsår",
+    "desc": ""
+   },
+   "en": {
+    "title": "Ikea distributes Christmas bonuses following a successful financial year",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/usa-draeber-personer-i-angreb-mod-formodet-narkobaad",
+   "date": "2026-12-07T04:43:26+00:00",
+   "da": {
+    "title": "USA dræber to personer i angreb mod formodet narkobåd",
+    "desc": ""
+   },
+   "en": {
+    "title": "The United States kills two people in an attack on a suspected drug boat",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/amerikanske-boerser-aabner-handel-23-timer-i-doegnet",
+   "date": "2026-12-07T03:45:51+00:00",
+   "da": {
+    "title": "Amerikanske børser åbner for handel 23 timer i døgnet",
+    "desc": ""
+   },
+   "en": {
+    "title": "U.S. stock exchanges open for trading 23 hours a day",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/genforeningsvenligt-parti-bliver-stoerst-ved-valg-i-nordcypern",
+   "date": "2026-12-07T00:25:11+00:00",
+   "da": {
+    "title": "Genforeningsvenligt parti bliver størst ved valg i Nordcypern",
+    "desc": ""
+   },
+   "en": {
+    "title": "Reunification-friendly party becomes the largest in elections in Northern Cyprus",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/usa-skoed-eget-f-16-kampfly-ned-naer-hormuzstraedet-ifoelge-foreloebig-undersoegelse",
@@ -102,97 +193,6 @@
    },
    "en": {
     "title": "Over 800 migrants arrived in the UK on Saturday in small boats",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/fund-af-1-3-kilo-amfetamin-foerer-til-varetaegtsfaengsling",
-   "date": "2026-12-06T12:47:25+00:00",
-   "da": {
-    "title": "Fund af 1,3 kilo amfetamin fører til varetægtsfængsling",
-    "desc": ""
-   },
-   "en": {
-    "title": "Discovery of 1.3 kilograms of amphetamine leads to pretrial detention",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/3-2-milliarder-i-kontanter-vurderes-som-vaerdiloese",
-   "date": "2026-12-06T11:40:32+00:00",
-   "da": {
-    "title": "3,2 milliarder i kontanter vurderes som værdiløse",
-    "desc": ""
-   },
-   "en": {
-    "title": "$3.2 billion in cash deemed worthless",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/mand-truet-med-kniv-i-pirattaxa-efter-julefrokost",
-   "date": "2026-12-06T10:56:54+00:00",
-   "da": {
-    "title": "Mand truet med kniv i pirattaxa efter julefrokost",
-    "desc": ""
-   },
-   "en": {
-    "title": "Man threatened with a knife in an unlicensed taxi after a Christmas party",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/koebenhavn-ser-ud-til-blive-en-gaagade-rigere",
-   "date": "2026-12-06T10:19:45+00:00",
-   "da": {
-    "title": "København ser ud til at blive en gågade rigere",
-    "desc": ""
-   },
-   "en": {
-    "title": "Copenhagen looks set to gain another pedestrian street",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/mand-draebt-i-hajangreb-i-australien",
-   "date": "2026-12-06T09:25:37+00:00",
-   "da": {
-    "title": "Mand dræbt i hajangreb i Australien",
-    "desc": ""
-   },
-   "en": {
-    "title": "Man killed in shark attack in Australia",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/bilist-sigtes-stikke-af-fra-hjaelpeloes-mand",
-   "date": "2026-12-06T09:13:27+00:00",
-   "da": {
-    "title": "Bilist sigtes for at stikke af fra hjælpeløs mand",
-    "desc": ""
-   },
-   "en": {
-    "title": "Motorist charged with fleeing the scene after hitting a helpless man",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/israel-har-udfoert-maalrettet-angreb-mod-hamas-leder",
-   "date": "2026-12-06T08:19:12+00:00",
-   "da": {
-    "title": "Israel har udført målrettet angreb mod Hamas-leder",
-    "desc": ""
-   },
-   "en": {
-    "title": "Israel has carried out targeted attacks against Hamas leaders",
     "desc": ""
    }
   }
