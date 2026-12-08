@@ -1,6 +1,149 @@
 {
- "updated": "2026-12-07T15:25+00:00",
+ "updated": "2026-12-08T15:31+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/14-anholdt-i-frankrig-i-sag-om-paedofilt-streamingnetvaerk",
+   "date": "2026-12-08T15:05:57+00:00",
+   "da": {
+    "title": "14 anholdt i Frankrig i sag om pædofilt streamingnetværk",
+    "desc": ""
+   },
+   "en": {
+    "title": "14 arrested in France in connection with a pedophile streaming network",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/seneste-sport/etiopisk-loeber-er-blevet-fundet-doed-i-sit-hjem",
+   "date": "2026-12-08T12:45:00+00:00",
+   "da": {
+    "title": "Etiopisk løber er blevet fundet død i sit hjem",
+    "desc": ""
+   },
+   "en": {
+    "title": "Ethiopian runner found dead in her home",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/xi-jinping-vil-mere-samarbejde-med-eu",
+   "date": "2026-12-08T11:30:44+00:00",
+   "da": {
+    "title": "Xi Jinping vil mere samarbejde med EU",
+    "desc": ""
+   },
+   "en": {
+    "title": "Xi Jinping wants more cooperation with the EU",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/boersens-hjemmeside-lagt-ned-i-cyberangreb",
+   "date": "2026-12-08T10:54:47+00:00",
+   "da": {
+    "title": "Børsens hjemmeside lagt ned i cyberangreb",
+    "desc": ""
+   },
+   "en": {
+    "title": "Stock exchange website taken down by cyberattack",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/new-york-times-sagsoeger-elon-musks-chatbot",
+   "date": "2026-12-08T09:04:05+00:00",
+   "da": {
+    "title": "New York Times sagsøger Elon Musks chatbot",
+    "desc": ""
+   },
+   "en": {
+    "title": "The New York Times sues Elon Musk's chatbot",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13000199#liveblog-embed",
+   "date": "2026-12-08T06:57:46+00:00",
+   "da": {
+    "title": "Britisk medie har Danmark som verdens ottende bedste hold før VM",
+    "desc": ""
+   },
+   "en": {
+    "title": "British media rank Denmark as the eighth-best team in the world ahead of the World Cup",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/storbritanniens-forbud-mod-sociale-medier-unge-traeder-i-kraft-i-maj",
+   "date": "2026-12-07T23:40:57+00:00",
+   "da": {
+    "title": "Storbritanniens forbud mod sociale medier for unge træder i kraft i maj",
+    "desc": ""
+   },
+   "en": {
+    "title": "The UK's ban on social media for young people comes into effect in May",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/nigeria-erklaeret-fri-ebola",
+   "date": "2026-12-07T19:56:33+00:00",
+   "da": {
+    "title": "Nigeria erklæret fri for ebola",
+    "desc": ""
+   },
+   "en": {
+    "title": "Nigeria declared Ebola-free",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/svensk-minister-var-hjemme-med-sine-boern-da-mand-forsoegte-bryde-ind",
+   "date": "2026-12-07T17:35:12+00:00",
+   "da": {
+    "title": "Svensk minister var hjemme med sine børn, da mand forsøgte at bryde ind",
+    "desc": ""
+   },
+   "en": {
+    "title": "Swedish minister was at home with her children when a man tried to break in",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/smurte-affoering-paa-faergens-gulv-og-vaegge",
+   "date": "2026-12-07T16:45:00+00:00",
+   "da": {
+    "title": "Smurte afføring på færgens gulv og vægge",
+    "desc": "Politiet efterlyser vidner til hærværk begået på færgen mellem Fanø og Esbjerg, natten til søndag."
+   },
+   "en": {
+    "title": "Smearing feces on the ferry's floor and walls",
+    "desc": "Police are appealing for witnesses to vandalism committed on the ferry between Fanø and Esbjerg on Sunday night."
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/kolding-faar-groent-lys-til-nye-uddannelser-til-ingenioer",
+   "date": "2026-12-07T15:23:23+00:00",
+   "da": {
+    "title": "Kolding får grønt lys til to nye uddannelser til ingeniør",
+    "desc": ""
+   },
+   "en": {
+    "title": "Kolding gets the green light for two new engineering programs",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/tre-anholdt-i-sverige-mistaenkt-terrorfinansiering",
@@ -50,149 +193,6 @@
    },
    "en": {
     "title": "Ikea distributes Christmas bonuses following a successful financial year",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/usa-draeber-personer-i-angreb-mod-formodet-narkobaad",
-   "date": "2026-12-07T04:43:26+00:00",
-   "da": {
-    "title": "USA dræber to personer i angreb mod formodet narkobåd",
-    "desc": ""
-   },
-   "en": {
-    "title": "The United States kills two people in an attack on a suspected drug boat",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/amerikanske-boerser-aabner-handel-23-timer-i-doegnet",
-   "date": "2026-12-07T03:45:51+00:00",
-   "da": {
-    "title": "Amerikanske børser åbner for handel 23 timer i døgnet",
-    "desc": ""
-   },
-   "en": {
-    "title": "U.S. stock exchanges open for trading 23 hours a day",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/genforeningsvenligt-parti-bliver-stoerst-ved-valg-i-nordcypern",
-   "date": "2026-12-07T00:25:11+00:00",
-   "da": {
-    "title": "Genforeningsvenligt parti bliver størst ved valg i Nordcypern",
-    "desc": ""
-   },
-   "en": {
-    "title": "Reunification-friendly party becomes the largest in elections in Northern Cyprus",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/usa-skoed-eget-f-16-kampfly-ned-naer-hormuzstraedet-ifoelge-foreloebig-undersoegelse",
-   "date": "2026-12-06T21:10:02+00:00",
-   "da": {
-    "title": "USA angreb eget F-16-kampfly, der styrtede ned nær Hormuzstrædet, ifølge foreløbig undersøgelse",
-    "desc": ""
-   },
-   "en": {
-    "title": "The United States attacked its own F-16 fighter jet, which crashed near the Strait of Hormuz, according to a preliminary investigation.",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12994266#liveblog-embed",
-   "date": "2026-12-06T20:36:02+00:00",
-   "da": {
-    "title": "FCK-cheftræner kalder sit røde kort 'utilgiveligt' og kritiserer dommerpræstationen",
-    "desc": ""
-   },
-   "en": {
-    "title": "FCK head coach calls his red card \"inexcusable\" and criticizes the referee's performance",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/who-efter-oeget-vold-ebola-smitte-er-paa-vej-ud-af-kontrol-i-dr-congo",
-   "date": "2026-12-06T19:48:19+00:00",
-   "da": {
-    "title": "WHO efter øget vold: Ebola-smitte er på vej ud af kontrol i DR Congo",
-    "desc": ""
-   },
-   "en": {
-    "title": "WHO, following increased violence: The Ebola outbreak is getting out of control in the Democratic Republic of the Congo",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12993782#liveblog-embed",
-   "date": "2026-12-06T19:13:51+00:00",
-   "da": {
-    "title": "FCK-chef får rødt kort efter vildt VAR-drama i Horsens",
-    "desc": ""
-   },
-   "en": {
-    "title": "FCK manager receives red card after wild VAR drama in Horsens",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/droner-og-helikoptere-skal-beskytte-franske-oesters-mod-tyverier",
-   "date": "2026-12-06T18:40:35+00:00",
-   "da": {
-    "title": "Droner og helikoptere skal beskytte franske østers mod tyverier",
-    "desc": ""
-   },
-   "en": {
-    "title": "Drones and helicopters are to protect French oysters from theft",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/sporten/fodbold/landsholdet/hvordan-bliver-danmarks-vej-til-em?focusId=12993423#liveblog-embed",
-   "date": "2026-12-06T18:21:00+00:00",
-   "da": {
-    "title": "Lynanalyse: Bøvlet vej til EM for Danmark",
-    "desc": ""
-   },
-   "en": {
-    "title": "Quick analysis: Denmark's bumpy road to the European Championship",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12992121#liveblog-embed",
-   "date": "2026-12-06T16:57:58+00:00",
-   "da": {
-    "title": "Brøndby redder et point i vital kamp om top-seks",
-    "desc": ""
-   },
-   "en": {
-    "title": "Brøndby salvages a point in a crucial match for a top-six spot",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/over-800-migranter-ankom-loerdag-til-storbritannien-i-smaa-baade",
-   "date": "2026-12-06T14:11:42+00:00",
-   "da": {
-    "title": "Over 800 migranter ankom lørdag til Storbritannien i små både",
-    "desc": ""
-   },
-   "en": {
-    "title": "Over 800 migrants arrived in the UK on Saturday in small boats",
     "desc": ""
    }
   }
