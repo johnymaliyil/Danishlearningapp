@@ -1,6 +1,136 @@
 {
- "updated": "2026-12-12T19:41+00:00",
+ "updated": "2026-12-13T19:07+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13039060#liveblog-embed",
+   "date": "2026-12-13T18:52:44+00:00",
+   "da": {
+    "title": "Klasseforskel: Midtjylland tæver FCK igen",
+    "desc": ""
+   },
+   "en": {
+    "title": "Class difference: Midtjylland beats FCK again",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/brand-i-nedlagt-virksomhed-ved-nykoebing-sjaelland",
+   "date": "2026-12-13T18:51:16+00:00",
+   "da": {
+    "title": "Brand i nedlagt virksomhed ved Nykøbing Sjælland",
+    "desc": ""
+   },
+   "en": {
+    "title": "Fire at closed business in Nykøbing Sjælland",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13038782#liveblog-embed",
+   "date": "2026-12-13T18:08:59+00:00",
+   "da": {
+    "title": "20-årig sikrer sig topscorer-titel i Norge efter at være blevet frasorteret i FCK",
+    "desc": ""
+   },
+   "en": {
+    "title": "20-year-old secures top scorer title in Norway after being dropped by F.C. Copenhagen",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13036650#liveblog-embed",
+   "date": "2026-12-13T15:58:28+00:00",
+   "da": {
+    "title": "Brabrands pokaleventyr slutter med stort nederlag mod AGF",
+    "desc": ""
+   },
+   "en": {
+    "title": "Brabrand's cup adventure ends with a heavy defeat against AGF",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/efterforsker-mulig-sabotage-mod-ny-togrute-mellem-holland-og-tyskland",
+   "date": "2026-12-13T14:38:23+00:00",
+   "da": {
+    "title": "Efterforsker mulig sabotage mod ny togrute mellem Holland og Tyskland",
+    "desc": ""
+   },
+   "en": {
+    "title": "Investigation into possible sabotage of new train route between the Netherlands and Germany",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/zelenskyj-norge-vil-tale-ukraines-sag-til-g20-topmoede",
+   "date": "2026-12-13T14:01:44+00:00",
+   "da": {
+    "title": "Zelenskyj: Norge vil tale Ukraines sag til G20-topmøde",
+    "desc": ""
+   },
+   "en": {
+    "title": "Zelensky: Norway will speak for Ukraine at the G20 summit",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/paven-udpeger-syv-nye-kardinaler-til-februar",
+   "date": "2026-12-13T12:22:45+00:00",
+   "da": {
+    "title": "Paven udpeger syv nye kardinaler til februar",
+    "desc": ""
+   },
+   "en": {
+    "title": "The Pope appoints seven new cardinals for February",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/taxa-koert-ind-i-fitnesscenter-i-aarhus",
+   "date": "2026-12-13T09:20:43+00:00",
+   "da": {
+    "title": "Taxa kørt ind i fitnesscenter i Aarhus",
+    "desc": ""
+   },
+   "en": {
+    "title": "Taxi crashes into gym in Aarhus",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/vestjyder-faar-flere-direkte-tog-til-hovedstaden",
+   "date": "2026-12-13T09:19:59+00:00",
+   "da": {
+    "title": "Vestjyder får flere direkte tog til hovedstaden",
+    "desc": "En ny køreplan fordobler antallet af direkte tog mellem Struer og København"
+   },
+   "en": {
+    "title": "Residents of Western Jutland to have more direct trains to the capital",
+    "desc": "A new timetable doubles the number of direct trains between Struer and Copenhagen"
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/republikanerne-snupper-de-sidste-mandater-i-repraesentanternes-hus",
+   "date": "2026-12-13T03:31:23+00:00",
+   "da": {
+    "title": "Republikanerne snupper de sidste to mandater i Repræsentanternes Hus",
+    "desc": ""
+   },
+   "en": {
+    "title": "Republicans clinch the last two seats in the House of Representatives",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/rykket-ud-til-mistaenkelig-genstand-i-hundested",
@@ -63,136 +193,6 @@
    },
    "en": {
     "title": "Norwegian line player returns home before facing Denmark",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/usa-godkender-novo-rivals-vaegttabspille",
-   "date": "2026-12-12T05:35:26+00:00",
-   "da": {
-    "title": "USA godkender Novo-rivals vægttabspille",
-    "desc": ""
-   },
-   "en": {
-    "title": "The U.S. approves Novo's rival's weight-loss pill",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/verdens-aeldste-nulevende-person-er-doed",
-   "date": "2026-12-11T20:15:09+00:00",
-   "da": {
-    "title": "Verdens ældste person er død",
-    "desc": ""
-   },
-   "en": {
-    "title": "The world's oldest person has died",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/plaster-paa-saaret-paa-vej-til-pendlere-ramt-af-togbusser",
-   "date": "2026-12-11T17:52:48+00:00",
-   "da": {
-    "title": "Plaster på såret på vej til pendlere ramt af togbusser",
-    "desc": ""
-   },
-   "en": {
-    "title": "A band-aid for commuters affected by replacement bus services",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/politikreds-saetter-jagten-ind-paa-pirattaxaer",
-   "date": "2026-12-11T14:20:36+00:00",
-   "da": {
-    "title": "Politikreds sætter jagten ind på pirattaxaer",
-    "desc": ""
-   },
-   "en": {
-    "title": "Police department launches crackdown on unlicensed taxis",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/fire-draebt-i-eksplosion-i-ukraines-hovedstad-kyiv",
-   "date": "2026-12-11T14:01:54+00:00",
-   "da": {
-    "title": "Fire dræbt i eksplosion i Ukraines hovedstad Kyiv",
-    "desc": ""
-   },
-   "en": {
-    "title": "Four killed in explosion in Ukraine's capital, Kyiv",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/midtjysk-laerer-er-faengslet-voldtaegt-af-elev",
-   "date": "2026-12-11T13:57:26+00:00",
-   "da": {
-    "title": "Midtjysk lærer er fængslet for voldtægt af elev",
-    "desc": ""
-   },
-   "en": {
-    "title": "Central Jutland teacher imprisoned for raping a student",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/iran-fortsaetter-med-lukke-dele-af-samfundet-ned",
-   "date": "2026-12-11T13:35:02+00:00",
-   "da": {
-    "title": "Iran fortsætter med at lukke dele af samfundet ned",
-    "desc": ""
-   },
-   "en": {
-    "title": "Iran continues to shut down parts of society",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/kohberg-tilbagekalder-rugbroed",
-   "date": "2026-12-11T12:05:59+00:00",
-   "da": {
-    "title": "Kohberg tilbagekalder rugbrød",
-    "desc": ""
-   },
-   "en": {
-    "title": "Kohberg recalls rye bread",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/27-aarig-anholdt-i-sag-om-trusler-mod-politi",
-   "date": "2026-12-11T11:39:25+00:00",
-   "da": {
-    "title": "27-årig varetægtsfængslet i sag om trusler mod politi",
-    "desc": ""
-   },
-   "en": {
-    "title": "27-year-old remanded in custody in case involving threats against the police",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/skolebus-koerte-i-groeften",
-   "date": "2026-12-11T07:21:45+00:00",
-   "da": {
-    "title": "Skolebus kørte i grøften",
-    "desc": ""
-   },
-   "en": {
-    "title": "School bus drove into the ditch",
     "desc": ""
    }
   }
