@@ -1,6 +1,84 @@
 {
- "updated": "2026-12-14T20:55+00:00",
+ "updated": "2026-12-16T00:24+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/nvidia-har-mistet-halvdelen-af-vaerdien-efter-topchefs-sidespring",
+   "date": "2026-12-15T23:57:48+00:00",
+   "da": {
+    "title": "Nvidia har mistet halvdelen af værdien efter topchefs sidespring",
+    "desc": ""
+   },
+   "en": {
+    "title": "Nvidia has lost half of its value following its CEO's affair",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/amerikansk-tidligere-missionaer-idoemmes-33-aars-faengsel-overgreb-mod-boern",
+   "date": "2026-12-15T17:41:38+00:00",
+   "da": {
+    "title": "Amerikansk tidligere missionær idømmes 33 års fængsel for overgreb mod børn",
+    "desc": ""
+   },
+   "en": {
+    "title": "Former American missionary sentenced to 33 years in prison for child abuse",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/onsdag-faar-vi-den-billigste-stroem-i-en-maaned",
+   "date": "2026-12-15T15:02:39+00:00",
+   "da": {
+    "title": "Onsdag får vi den billigste strøm i en måned",
+    "desc": ""
+   },
+   "en": {
+    "title": "On Wednesday, we'll get the cheapest electricity in a month.",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/der-er-fejl-paa-afgangsskaerme-paa-stationer-landet-over",
+   "date": "2026-12-15T10:13:59+00:00",
+   "da": {
+    "title": "Afgangsskærme på stationer landet over virker igen",
+    "desc": ""
+   },
+   "en": {
+    "title": "Departure screens at stations across the country are working again",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/odense-spiller-straffes-adskillige-knytnaeveslag-mod-spiller-i-forsvarsloes-position",
+   "date": "2026-12-15T10:10:24+00:00",
+   "da": {
+    "title": "Odense-spiller straffes for adskillige knytnæveslag mod spiller i forsvarsløs position",
+    "desc": ""
+   },
+   "en": {
+    "title": "Odense player penalized for several punches against a player in a defenseless position",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/statens-it-er-ramt-af-it-problemer",
+   "date": "2026-12-15T09:35:55+00:00",
+   "da": {
+    "title": "Statens It var ramt af netværksproblemer",
+    "desc": ""
+   },
+   "en": {
+    "title": "The state's IT systems were affected by network issues.",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/amazonas-hoevding-kendt-global-kamp-regnskoven-er-doed",
@@ -115,84 +193,6 @@
    },
    "en": {
     "title": "Evacuation of the Danish Film School following a fire",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/seks-anholdt-ved-julemarked-i-koebenhavn",
-   "date": "2026-12-14T11:48:03+00:00",
-   "da": {
-    "title": "Seks anholdt ved julemarked i København",
-    "desc": ""
-   },
-   "en": {
-    "title": "Six arrested at Christmas market in Copenhagen",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/19-aarig-kendt-skyldig-vaabenbesiddelse-og-medvirken-til-drabsforsoeg",
-   "date": "2026-12-14T11:23:24+00:00",
-   "da": {
-    "title": "19-årig kendt skyldig for våbenbesiddelse og medvirken til drabsforsøg",
-    "desc": ""
-   },
-   "en": {
-    "title": "19-year-old found guilty of possession of a firearm and complicity in attempted murder",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/stroemafbrydelse-paa-hele-sejeroe",
-   "date": "2026-12-14T10:41:15+00:00",
-   "da": {
-    "title": "Strømafbrydelse på hele Sejerø",
-    "desc": ""
-   },
-   "en": {
-    "title": "Power outage on the entire island of Sejerø",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/farlig-eskalering-siger-kuwait-om-iransk-droneangreb",
-   "date": "2026-12-14T08:44:38+00:00",
-   "da": {
-    "title": "'Farlig eskalering' siger Kuwait om iransk droneangreb",
-    "desc": ""
-   },
-   "en": {
-    "title": "'Dangerous escalation,' Kuwait says of Iranian drone attack",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/knap-en-fjerdedel-af-borgerene-i-danmark-vil-i-2070-vaere-indvandrere-eller-efterkommere",
-   "date": "2026-12-14T07:29:33+00:00",
-   "da": {
-    "title": "Knap en fjerdedel af borgerne i Danmark vil i 2070 være indvandrere eller efterkommere",
-    "desc": ""
-   },
-   "en": {
-    "title": "In 2070, just under a quarter of Denmark's citizens will be immigrants or descendants of immigrants.",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/naesten-sikkert-rusland-stod-bag-cyberangreb",
-   "date": "2026-12-14T07:28:31+00:00",
-   "da": {
-    "title": "'Næsten sikkert', at Rusland stod bag cyberangreb",
-    "desc": ""
-   },
-   "en": {
-    "title": "'Almost certain' that Russia was behind the cyberattacks",
     "desc": ""
    }
   }
