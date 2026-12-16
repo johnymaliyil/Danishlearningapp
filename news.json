@@ -1,6 +1,188 @@
 {
- "updated": "2026-12-16T00:24+00:00",
+ "updated": "2026-12-16T15:26+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/person-alvorligt-forbraendt-efter-laekage-paa-fjernvarmeroer-i-oslo",
+   "date": "2026-12-16T15:21:27+00:00",
+   "da": {
+    "title": "Person alvorligt forbrændt efter lækage på fjernvarmerør i Oslo",
+    "desc": ""
+   },
+   "en": {
+    "title": "Person seriously burned after leak from district heating pipe in Oslo",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/borgmester-lovede-billigere-busbilletter-i-aarhus-nu-er-de-her",
+   "date": "2026-12-16T15:13:33+00:00",
+   "da": {
+    "title": "Borgmester lovede billigere busbilletter i Aarhus - nu er de her",
+    "desc": ""
+   },
+   "en": {
+    "title": "The mayor promised cheaper bus tickets in Aarhus – now they're here.",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/stroemmen-er-gaaet-flere-steder-i-hovedstadsomraadet",
+   "date": "2026-12-16T15:12:58+00:00",
+   "da": {
+    "title": "Strømmen er gået flere steder i hovedstadsområdet",
+    "desc": ""
+   },
+   "en": {
+    "title": "There have been power outages in several places in the metropolitan area.",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/politiet-finder-stjaalne-nvidia-chips-over-1-4-milliarder-kroner",
+   "date": "2026-12-16T15:00:03+00:00",
+   "da": {
+    "title": "Politiet finder stjålne Nvidia-chips for over 1,4 milliarder kroner",
+    "desc": ""
+   },
+   "en": {
+    "title": "Police recover stolen Nvidia chips worth over DKK 1.4 billion",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/35-aarig-idoemmes-forvaring-seksuelt-motiveret-drab-paa-79-aarig",
+   "date": "2026-12-16T14:27:25+00:00",
+   "da": {
+    "title": "35-årig idømmes forvaring for seksuelt motiveret drab på 79-årig",
+    "desc": ""
+   },
+   "en": {
+    "title": "35-year-old sentenced to indefinite detention for sexually motivated murder of 79-year-old",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/influenzatilfaelde-stiger-og-er-nu-paa-et-hoejt-niveau",
+   "date": "2026-12-16T13:31:37+00:00",
+   "da": {
+    "title": "Influenzatilfælde stiger og er nu på et højt niveau",
+    "desc": ""
+   },
+   "en": {
+    "title": "Flu cases are on the rise and are now at a high level",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/marilyn-manson-spiller-alligevel-ikke-paa-copenhell",
+   "date": "2026-12-16T13:18:28+00:00",
+   "da": {
+    "title": "Marilyn Manson spiller alligevel ikke på Copenhell",
+    "desc": ""
+   },
+   "en": {
+    "title": "Marilyn Manson won't be playing at Copenhell after all",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/danish-crown-tilbagekalder-en-raekke-oksekoedsprodukter",
+   "date": "2026-12-16T11:52:22+00:00",
+   "da": {
+    "title": "Danish Crown tilbagekalder en række oksekødsprodukter",
+    "desc": ""
+   },
+   "en": {
+    "title": "Danish Crown recalls a number of beef products",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/seneste-sport/laudrup-dufour-frygter-sin-sports-fremtid",
+   "date": "2026-12-16T11:50:18+00:00",
+   "da": {
+    "title": "Laudrup-Dufour frygter for sin sports fremtid",
+    "desc": ""
+   },
+   "en": {
+    "title": "Laudrup-Dufour fears for the future of her sport",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/kommuner-under-konstant-cyberangreb-nu-skal-faelles-it-indsats-styrke-sikkerheden",
+   "date": "2026-12-16T11:44:14+00:00",
+   "da": {
+    "title": "Kommuner under konstant cyberangreb: Nu skal fælles it-indsats styrke sikkerheden",
+    "desc": "Kommunerne er hver dag mål for cyberangreb. Nu går kommuner sammen om at styrke sikkerheden og beskytte de digitale systemer, som borgerne er afhængige af."
+   },
+   "en": {
+    "title": "Municipalities under constant cyberattack: Now, joint IT efforts must strengthen security",
+    "desc": "Municipalities are targeted by cyberattacks every day. Municipalities are now joining forces to strengthen security and protect the digital systems on which citizens depend."
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/koebenhavnske-fugle-skal-bekaempe-larven-fra-helvede",
+   "date": "2026-12-16T11:39:16+00:00",
+   "da": {
+    "title": "Københavnske fugle skal bekæmpe 'larven fra helvede'",
+    "desc": ""
+   },
+   "en": {
+    "title": "Copenhagen birds must fight the \"caterpillar from hell\"",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/35-aarig-doemt-drab",
+   "date": "2026-12-16T09:46:30+00:00",
+   "da": {
+    "title": "35-årig dømt for drab",
+    "desc": ""
+   },
+   "en": {
+    "title": "35-year-old convicted of murder",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/ni-maend-anholdt-i-stor-narkoaktion",
+   "date": "2026-12-16T08:25:19+00:00",
+   "da": {
+    "title": "Ni mænd anholdt i stor narkoaktion",
+    "desc": ""
+   },
+   "en": {
+    "title": "Nine men arrested in major drug operation",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/seneste-sport/ishockeystjerner-blandt-finalisterne-til-aarets-sportsnavn",
+   "date": "2026-12-16T06:29:03+00:00",
+   "da": {
+    "title": "To ishockeystjerner blandt finalisterne til Årets Sportsnavn",
+    "desc": ""
+   },
+   "en": {
+    "title": "Two ice hockey stars among the finalists for Sports Personality of the Year",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/nvidia-har-mistet-halvdelen-af-vaerdien-efter-topchefs-sidespring",
@@ -11,188 +193,6 @@
    },
    "en": {
     "title": "Nvidia has lost half of its value following its CEO's affair",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/amerikansk-tidligere-missionaer-idoemmes-33-aars-faengsel-overgreb-mod-boern",
-   "date": "2026-12-15T17:41:38+00:00",
-   "da": {
-    "title": "Amerikansk tidligere missionær idømmes 33 års fængsel for overgreb mod børn",
-    "desc": ""
-   },
-   "en": {
-    "title": "Former American missionary sentenced to 33 years in prison for child abuse",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/onsdag-faar-vi-den-billigste-stroem-i-en-maaned",
-   "date": "2026-12-15T15:02:39+00:00",
-   "da": {
-    "title": "Onsdag får vi den billigste strøm i en måned",
-    "desc": ""
-   },
-   "en": {
-    "title": "On Wednesday, we'll get the cheapest electricity in a month.",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/der-er-fejl-paa-afgangsskaerme-paa-stationer-landet-over",
-   "date": "2026-12-15T10:13:59+00:00",
-   "da": {
-    "title": "Afgangsskærme på stationer landet over virker igen",
-    "desc": ""
-   },
-   "en": {
-    "title": "Departure screens at stations across the country are working again",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/odense-spiller-straffes-adskillige-knytnaeveslag-mod-spiller-i-forsvarsloes-position",
-   "date": "2026-12-15T10:10:24+00:00",
-   "da": {
-    "title": "Odense-spiller straffes for adskillige knytnæveslag mod spiller i forsvarsløs position",
-    "desc": ""
-   },
-   "en": {
-    "title": "Odense player penalized for several punches against a player in a defenseless position",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/statens-it-er-ramt-af-it-problemer",
-   "date": "2026-12-15T09:35:55+00:00",
-   "da": {
-    "title": "Statens It var ramt af netværksproblemer",
-    "desc": ""
-   },
-   "en": {
-    "title": "The state's IT systems were affected by network issues.",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/amazonas-hoevding-kendt-global-kamp-regnskoven-er-doed",
-   "date": "2026-12-14T20:04:54+00:00",
-   "da": {
-    "title": "Amazonas-høvding kendt for global kamp for regnskoven er død",
-    "desc": ""
-   },
-   "en": {
-    "title": "Amazonian chief known for his global fight for the rainforest has died",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/svensk-minister-vil-forbyde-toerklaeder-piger-under-14-aar",
-   "date": "2026-12-14T19:33:16+00:00",
-   "da": {
-    "title": "Svensk minister vil forbyde tørklæder for piger under 14 år",
-    "desc": ""
-   },
-   "en": {
-    "title": "Swedish minister wants to ban headscarves for girls under 14 years of age",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/strudsfugl-loes-i-vendsyssel",
-   "date": "2026-12-14T18:17:50+00:00",
-   "da": {
-    "title": "Strudsefugl løs i Vendsyssel",
-    "desc": ""
-   },
-   "en": {
-    "title": "Ostrich on the loose in Vendsyssel",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/syv-anholdt-i-sag-om-salg-af-amfetamin",
-   "date": "2026-12-14T16:07:17+00:00",
-   "da": {
-    "title": "Syv anholdt i sag om salg af amfetamin",
-    "desc": ""
-   },
-   "en": {
-    "title": "Seven arrested in connection with the sale of amphetamines",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/maend-idoemt-faengsel-efter-slagsmaal-paa-station",
-   "date": "2026-12-14T15:19:37+00:00",
-   "da": {
-    "title": "To mænd idømt fængsel efter slagsmål på station",
-    "desc": ""
-   },
-   "en": {
-    "title": "Two men sentenced to prison after fight at station",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/forsyningsselskab-advarer-kunder-efter-sikkerhedsbrud",
-   "date": "2026-12-14T15:08:31+00:00",
-   "da": {
-    "title": "Forsyningsselskab advarer kunder efter sikkerhedsbrud",
-    "desc": ""
-   },
-   "en": {
-    "title": "Utility company warns customers following a security breach",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/international-politiaktion-mod-russisk-hackergruppe",
-   "date": "2026-12-14T14:50:49+00:00",
-   "da": {
-    "title": "International politiaktion mod russisk hackergruppe",
-    "desc": ""
-   },
-   "en": {
-    "title": "International police operation against Russian hacker group",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/endnu-en-politikreds-advarer-mod-pirattaxaer",
-   "date": "2026-12-14T14:08:28+00:00",
-   "da": {
-    "title": "Endnu en politikreds advarer mod pirattaxaer",
-    "desc": ""
-   },
-   "en": {
-    "title": "Another police department warns against pirate taxis",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/evakuering-paa-den-danske-filmskole-efter-brand",
-   "date": "2026-12-14T12:16:46+00:00",
-   "da": {
-    "title": "Evakuering på Den Danske Filmskole efter brand",
-    "desc": ""
-   },
-   "en": {
-    "title": "Evacuation of the Danish Film School following a fire",
     "desc": ""
    }
   }
