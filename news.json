@@ -1,6 +1,149 @@
 {
- "updated": "2026-12-16T15:26+00:00",
+ "updated": "2026-12-17T10:59+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/filippinernes-vicepraesident-fundet-skyldig-ved-rigsret",
+   "date": "2026-12-17T09:59:41+00:00",
+   "da": {
+    "title": "Filippinernes vicepræsident fundet skyldig ved rigsret",
+    "desc": ""
+   },
+   "en": {
+    "title": "The Vice President of the Philippines found guilty in impeachment proceedings",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/nyt-stenrev-har-paa-et-aar-skabt-liv-paa-havbunden",
+   "date": "2026-12-17T08:16:41+00:00",
+   "da": {
+    "title": "Nyt stenrev har på et år skabt liv på havbunden",
+    "desc": ""
+   },
+   "en": {
+    "title": "In one year, a new stone reef has created life on the seabed",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/tv-2-bliver-medejer-af-ritzau",
+   "date": "2026-12-17T08:14:16+00:00",
+   "da": {
+    "title": "TV 2 bliver medejer af Ritzau",
+    "desc": ""
+   },
+   "en": {
+    "title": "TV 2 becomes co-owner of Ritzau",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/beredskaber-faar-ogsaa-ny-kommunikationskanal",
+   "date": "2026-12-17T07:04:00+00:00",
+   "da": {
+    "title": "Beredskaber får også ny kommunikationskanal",
+    "desc": ""
+   },
+   "en": {
+    "title": "Emergency services are also getting a new communication channel",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/skat-skaerper-identitetstjek-efter-cpr-laek",
+   "date": "2026-12-17T04:51:03+00:00",
+   "da": {
+    "title": "Skat skærper identitetstjek efter CPR-læk",
+    "desc": ""
+   },
+   "en": {
+    "title": "The Danish Tax Agency tightens identity checks following a Social Security Number leak",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/spanier-bliver-ny-formand-den-europaeiske-centralbank",
+   "date": "2026-12-16T22:07:56+00:00",
+   "da": {
+    "title": "Spanier bliver ny formand for Den Europæiske Centralbank",
+    "desc": ""
+   },
+   "en": {
+    "title": "A Spaniard will become the new President of the European Central Bank",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/olietankskibe-ramt-af-droner-ved-irakisk-havneby",
+   "date": "2026-12-16T20:45:04+00:00",
+   "da": {
+    "title": "To olietankskibe ramt af droner ved irakisk havneby",
+    "desc": ""
+   },
+   "en": {
+    "title": "Two oil tankers struck by drones at Iraqi port city",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/dansk-skuespiller-nomineret-til-fornem-filmpris-i-sverige",
+   "date": "2026-12-16T19:35:02+00:00",
+   "da": {
+    "title": "Dansk skuespiller nomineret til fornem filmpris i Sverige",
+    "desc": ""
+   },
+   "en": {
+    "title": "Danish actor nominated for prestigious film award in Sweden",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/familie-til-afdoed-fransk-holocaust-overlever-deltager-i-hyldestceremoni",
+   "date": "2026-12-16T19:26:47+00:00",
+   "da": {
+    "title": "Familie til afdød fransk Holocaust-overlever deltager i hyldestceremoni",
+    "desc": ""
+   },
+   "en": {
+    "title": "Family of deceased French Holocaust survivor attends tribute ceremony",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/knivstikkeri-i-nysted-paa-lolland",
+   "date": "2026-12-16T18:27:12+00:00",
+   "da": {
+    "title": "Knivstikkeri i Nysted på Lolland",
+    "desc": ""
+   },
+   "en": {
+    "title": "Stabbing in Nysted on Lolland",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/fn-soldater-meldes-draebt-i-syrien-af-israels-militaer",
+   "date": "2026-12-16T16:05:16+00:00",
+   "da": {
+    "title": "Fire FN-soldater dræbt i Syrien af Israels militær",
+    "desc": ""
+   },
+   "en": {
+    "title": "Four UN soldiers killed in Syria by the Israeli military",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/person-alvorligt-forbraendt-efter-laekage-paa-fjernvarmeroer-i-oslo",
@@ -50,149 +193,6 @@
    },
    "en": {
     "title": "Police recover stolen Nvidia chips worth over DKK 1.4 billion",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/35-aarig-idoemmes-forvaring-seksuelt-motiveret-drab-paa-79-aarig",
-   "date": "2026-12-16T14:27:25+00:00",
-   "da": {
-    "title": "35-årig idømmes forvaring for seksuelt motiveret drab på 79-årig",
-    "desc": ""
-   },
-   "en": {
-    "title": "35-year-old sentenced to indefinite detention for sexually motivated murder of 79-year-old",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/influenzatilfaelde-stiger-og-er-nu-paa-et-hoejt-niveau",
-   "date": "2026-12-16T13:31:37+00:00",
-   "da": {
-    "title": "Influenzatilfælde stiger og er nu på et højt niveau",
-    "desc": ""
-   },
-   "en": {
-    "title": "Flu cases are on the rise and are now at a high level",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/marilyn-manson-spiller-alligevel-ikke-paa-copenhell",
-   "date": "2026-12-16T13:18:28+00:00",
-   "da": {
-    "title": "Marilyn Manson spiller alligevel ikke på Copenhell",
-    "desc": ""
-   },
-   "en": {
-    "title": "Marilyn Manson won't be playing at Copenhell after all",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/danish-crown-tilbagekalder-en-raekke-oksekoedsprodukter",
-   "date": "2026-12-16T11:52:22+00:00",
-   "da": {
-    "title": "Danish Crown tilbagekalder en række oksekødsprodukter",
-    "desc": ""
-   },
-   "en": {
-    "title": "Danish Crown recalls a number of beef products",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/sporten/seneste-sport/laudrup-dufour-frygter-sin-sports-fremtid",
-   "date": "2026-12-16T11:50:18+00:00",
-   "da": {
-    "title": "Laudrup-Dufour frygter for sin sports fremtid",
-    "desc": ""
-   },
-   "en": {
-    "title": "Laudrup-Dufour fears for the future of her sport",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/kommuner-under-konstant-cyberangreb-nu-skal-faelles-it-indsats-styrke-sikkerheden",
-   "date": "2026-12-16T11:44:14+00:00",
-   "da": {
-    "title": "Kommuner under konstant cyberangreb: Nu skal fælles it-indsats styrke sikkerheden",
-    "desc": "Kommunerne er hver dag mål for cyberangreb. Nu går kommuner sammen om at styrke sikkerheden og beskytte de digitale systemer, som borgerne er afhængige af."
-   },
-   "en": {
-    "title": "Municipalities under constant cyberattack: Now, joint IT efforts must strengthen security",
-    "desc": "Municipalities are targeted by cyberattacks every day. Municipalities are now joining forces to strengthen security and protect the digital systems on which citizens depend."
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/koebenhavnske-fugle-skal-bekaempe-larven-fra-helvede",
-   "date": "2026-12-16T11:39:16+00:00",
-   "da": {
-    "title": "Københavnske fugle skal bekæmpe 'larven fra helvede'",
-    "desc": ""
-   },
-   "en": {
-    "title": "Copenhagen birds must fight the \"caterpillar from hell\"",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/35-aarig-doemt-drab",
-   "date": "2026-12-16T09:46:30+00:00",
-   "da": {
-    "title": "35-årig dømt for drab",
-    "desc": ""
-   },
-   "en": {
-    "title": "35-year-old convicted of murder",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/ni-maend-anholdt-i-stor-narkoaktion",
-   "date": "2026-12-16T08:25:19+00:00",
-   "da": {
-    "title": "Ni mænd anholdt i stor narkoaktion",
-    "desc": ""
-   },
-   "en": {
-    "title": "Nine men arrested in major drug operation",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/sporten/seneste-sport/ishockeystjerner-blandt-finalisterne-til-aarets-sportsnavn",
-   "date": "2026-12-16T06:29:03+00:00",
-   "da": {
-    "title": "To ishockeystjerner blandt finalisterne til Årets Sportsnavn",
-    "desc": ""
-   },
-   "en": {
-    "title": "Two ice hockey stars among the finalists for Sports Personality of the Year",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/nvidia-har-mistet-halvdelen-af-vaerdien-efter-topchefs-sidespring",
-   "date": "2026-12-15T23:57:48+00:00",
-   "da": {
-    "title": "Nvidia har mistet halvdelen af værdien efter topchefs sidespring",
-    "desc": ""
-   },
-   "en": {
-    "title": "Nvidia has lost half of its value following its CEO's affair",
     "desc": ""
    }
   }
