@@ -1,6 +1,71 @@
 {
- "updated": "2026-12-17T19:45+00:00",
+ "updated": "2026-12-18T10:35+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/fra-januar-koster-det-en-20-er-ekstra-komme-til-lufthavnen",
+   "date": "2026-12-18T10:23:19+00:00",
+   "da": {
+    "title": "Fra januar koster det en 20'er ekstra at komme til lufthavnen",
+    "desc": ""
+   },
+   "en": {
+    "title": "From January, it will cost an extra 20 to get to the airport.",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/udenlandske-aender-ompakket-og-solgt-som-danske",
+   "date": "2026-12-18T08:47:57+00:00",
+   "da": {
+    "title": "Udenlandske ænder ompakket og solgt som danske",
+    "desc": ""
+   },
+   "en": {
+    "title": "Foreign ducks repackaged and sold as Danish",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/foerste-gang-i-72-aar-flere-mennesker-fraflytter-usa-end-indvandrer",
+   "date": "2026-12-18T05:53:31+00:00",
+   "da": {
+    "title": "Første gang i 72 år: Flere mennesker fraflytter USA end indvandrer",
+    "desc": ""
+   },
+   "en": {
+    "title": "For the first time in 72 years: More people are leaving the United States than immigrating to it",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/varsel-om-taet-taage-paa-hele-sjaelland",
+   "date": "2026-12-18T05:30:13+00:00",
+   "da": {
+    "title": "Varsel om tæt tåge på hele Sjælland",
+    "desc": ""
+   },
+   "en": {
+    "title": "Warning of dense fog across all of Zealand",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/mudderskred-draeber-mindst-19-ved-bjerge-i-peru",
+   "date": "2026-12-18T04:28:09+00:00",
+   "da": {
+    "title": "Mudderskred dræber mindst 19 ved bjerge i Peru",
+    "desc": ""
+   },
+   "en": {
+    "title": "Mudslides kill at least 19 in the mountains of Peru",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/mindst-13-omkommet-i-mudderskred-i-peru",
@@ -9,7 +74,10 @@
     "title": "Mindst 13 omkommet i mudderskred i Peru",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "At least 13 people killed in mudslides in Peru",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -19,7 +87,10 @@
     "title": "Repræsentanternes Hus stemmer for forbud mod kinesiske biler",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "The House of Representatives votes to ban Chinese cars",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -29,7 +100,10 @@
     "title": "Nationalbanken følger ECB og hæver renten",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "The National Bank follows the ECB and raises interest rates",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -39,7 +113,10 @@
     "title": "Formodet bagmand i narkosag udleveret fra Dubai og varetægtsfængslet",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Suspected mastermind in drug case extradited from Dubai and remanded in custody",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -49,7 +126,10 @@
     "title": "Lidl tilbagekalder ænder",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Lidl recalls ducks",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -59,7 +139,10 @@
     "title": "21-årig tiltalt for at fremme terror på sociale medier",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "21-year-old charged with promoting terrorism on social media",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -69,7 +152,10 @@
     "title": "Flere anholdt efter knivstikkeri i Nysted på Lolland",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Several people arrested following a stabbing in Nysted on Lolland",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -79,7 +165,10 @@
     "title": "ECB hæver renten",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "The ECB raises interest rates",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -89,7 +178,10 @@
     "title": "Imran Rashid er ny formand for Børnerådet",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Imran Rashid is the new Chairman of the Children's Council",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -99,64 +191,8 @@
     "title": "Til februar bliver de første spadestik taget til Københavns nye metrolinje",
     "desc": ""
    },
-   "en": null
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/eu-vedtager-den-22-sanktionspakke-mod-rusland",
-   "date": "2026-12-17T11:30:32+00:00",
-   "da": {
-    "title": "EU vedtager den 22. sanktionspakke mod Rusland",
-    "desc": ""
-   },
-   "en": null
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/fire-historier-er-nomineret-til-cavlingprisen",
-   "date": "2026-12-17T10:59:57+00:00",
-   "da": {
-    "title": "Fire historier er nomineret til Cavlingprisen",
-    "desc": ""
-   },
-   "en": null
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/filippinernes-vicepraesident-fundet-skyldig-ved-rigsret",
-   "date": "2026-12-17T09:59:41+00:00",
-   "da": {
-    "title": "Filippinernes vicepræsident fundet skyldig ved rigsret",
-    "desc": ""
-   },
    "en": {
-    "title": "The Vice President of the Philippines found guilty in impeachment proceedings",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/nyt-stenrev-har-paa-et-aar-skabt-liv-paa-havbunden",
-   "date": "2026-12-17T08:16:41+00:00",
-   "da": {
-    "title": "Nyt stenrev har på et år skabt liv på havbunden",
-    "desc": ""
-   },
-   "en": {
-    "title": "In one year, a new stone reef has created life on the seabed",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/tv-2-bliver-medejer-af-ritzau",
-   "date": "2026-12-17T08:14:16+00:00",
-   "da": {
-    "title": "TV 2 bliver medejer af Ritzau",
-    "desc": ""
-   },
-   "en": {
-    "title": "TV 2 becomes co-owner of Ritzau",
+    "title": "By February, the first groundbreaking will take place for Copenhagen's new metro line.",
     "desc": ""
    }
   }
