@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-18T19:46+00:00",
+ "updated": "2026-12-19T10:04+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/cyklist-i-kritisk-tilstand-efter-paakoersel-formodet-flugtbilist-anholdt",
+   "date": "2026-12-19T09:33:57+00:00",
+   "da": {
+    "title": "Cyklist i kritisk tilstand efter påkørsel: Formodet flugtbilist anholdt",
+    "desc": ""
+   },
+   "en": null
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/cyklist-i-kritisk-tilstand-efter-paakoersel-i-aarhus",
+   "date": "2026-12-19T04:51:23+00:00",
+   "da": {
+    "title": "Cyklist i kritisk tilstand efter påkørsel i Aarhus",
+    "desc": ""
+   },
+   "en": null
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/trump-truer-med-traekke-soldater-ud-af-sydkorea",
+   "date": "2026-12-18T23:08:15+00:00",
+   "da": {
+    "title": "Trump truer med at trække soldater ud af Sydkorea",
+    "desc": ""
+   },
+   "en": null
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/syv-brandmaend-doemt-doedsbrande-i-chile",
+   "date": "2026-12-18T21:05:42+00:00",
+   "da": {
+    "title": "Syv brandmænd dømt for dødsbrande i Chile",
+    "desc": ""
+   },
+   "en": null
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/usa-betegner-nve-netvaerk-som-terrororganisation",
@@ -114,58 +154,6 @@
    },
    "en": {
     "title": "Foreign ducks repackaged and sold as Danish",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/foerste-gang-i-72-aar-flere-mennesker-fraflytter-usa-end-indvandrer",
-   "date": "2026-12-18T05:53:31+00:00",
-   "da": {
-    "title": "Første gang i 72 år: Flere mennesker fraflytter USA end indvandrer",
-    "desc": ""
-   },
-   "en": {
-    "title": "For the first time in 72 years: More people are leaving the United States than immigrating to it",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/varsel-om-taet-taage-paa-hele-sjaelland",
-   "date": "2026-12-18T05:30:13+00:00",
-   "da": {
-    "title": "Varsel om tæt tåge på hele Sjælland",
-    "desc": ""
-   },
-   "en": {
-    "title": "Warning of dense fog across all of Zealand",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/mudderskred-draeber-mindst-19-ved-bjerge-i-peru",
-   "date": "2026-12-18T04:28:09+00:00",
-   "da": {
-    "title": "Mudderskred dræber mindst 19 ved bjerge i Peru",
-    "desc": ""
-   },
-   "en": {
-    "title": "Mudslides kill at least 19 in the mountains of Peru",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/mindst-13-omkommet-i-mudderskred-i-peru",
-   "date": "2026-12-17T17:45:15+00:00",
-   "da": {
-    "title": "Mindst 13 omkommet i mudderskred i Peru",
-    "desc": ""
-   },
-   "en": {
-    "title": "At least 13 people killed in mudslides in Peru",
     "desc": ""
    }
   }
