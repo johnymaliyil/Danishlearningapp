@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:04+00:00",
+ "updated": "2026-12-19T15:28+00:00",
  "items": [
   {
    "source": "DR",
@@ -9,7 +9,10 @@
     "title": "Cyklist i kritisk tilstand efter påkørsel: Formodet flugtbilist anholdt",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Cyclist in critical condition after being hit: Suspected hit-and-run driver arrested",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -19,7 +22,10 @@
     "title": "Cyklist i kritisk tilstand efter påkørsel i Aarhus",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Cyclist in critical condition after being hit by a car in Aarhus",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -29,7 +35,10 @@
     "title": "Trump truer med at trække soldater ud af Sydkorea",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Trump threatens to withdraw troops from South Korea",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -39,7 +48,10 @@
     "title": "Syv brandmænd dømt for dødsbrande i Chile",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Seven firefighters convicted for deadly fires in Chile",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -49,7 +61,10 @@
     "title": "USA betegner NVE-netværk som terrororganisation",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "The United States designates NVE networks as terrorist organizations",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -59,7 +74,10 @@
     "title": "Fire varetægtsfængslet for millionkup mod guldsmed",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Four people remanded in custody for million-dollar heist from jeweler",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -69,7 +87,10 @@
     "title": "Teenagere dømt for voldtægt af mindreårige",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Teenagers convicted of raping minors",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -79,7 +100,10 @@
     "title": "Tre varetægtsfængslet for knivstikkeri i Nysted",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Three people remanded in custody for stabbing in Nysted",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -89,7 +113,10 @@
     "title": "Te tilbagekaldes",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Tea recalled",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -99,7 +126,10 @@
     "title": "Carlsberg sælger sin canadiske forretning",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Carlsberg sells its Canadian business",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -109,7 +139,10 @@
     "title": "Eksperter vil se på muligt forbud mod AfD",
     "desc": "Tyske politikere har besluttet, at eksperter skal undersøge mulighederne for at forbyde det tyske højreparti."
    },
-   "en": null
+   "en": {
+    "title": "Experts will consider a possible ban on the AfD",
+    "desc": "German politicians have decided that experts should examine the possibilities of banning the German right-wing party."
+   }
   },
   {
    "source": "DR",
@@ -119,7 +152,10 @@
     "title": "Tortillabrød tilbagekaldes efter fund af dyrelort",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Tortilla bread recalled after animal feces found",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -129,7 +165,10 @@
     "title": "Millionbøde til Realkredit Danmark",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Million-dollar fine for Realkredit Danmark",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
