@@ -1,6 +1,110 @@
 {
- "updated": "2026-12-19T15:28+00:00",
+ "updated": "2026-12-20T15:42+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/usa-s-militaer-draeber-fire-i-baadangreb",
+   "date": "2026-12-20T14:27:09+00:00",
+   "da": {
+    "title": "USA's militær dræber fire i bådangreb",
+    "desc": ""
+   },
+   "en": {
+    "title": "The U.S. military kills four in a boat attack",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/paakoert-cyklist-uden-livsfare",
+   "date": "2026-12-20T12:34:35+00:00",
+   "da": {
+    "title": "Påkørt cyklist uden for livsfare",
+    "desc": ""
+   },
+   "en": {
+    "title": "Cyclist hit by a car, not in critical condition",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/dansk-rekord-slaaet-med-0-01-sekund",
+   "date": "2026-12-20T11:59:44+00:00",
+   "da": {
+    "title": "Dansk rekord slået med 0,01 sekund",
+    "desc": ""
+   },
+   "en": {
+    "title": "Danish record broken by 0.01 seconds",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/iran-forbyder-gta-6",
+   "date": "2026-12-20T11:26:46+00:00",
+   "da": {
+    "title": "Iran forbyder GTA 6",
+    "desc": ""
+   },
+   "en": {
+    "title": "Iran bans GTA 6",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/jordan-henretter-flere-terrordoemte",
+   "date": "2026-12-20T05:49:20+00:00",
+   "da": {
+    "title": "Jordan henretter flere terrordømte",
+    "desc": ""
+   },
+   "en": {
+    "title": "Jordan executes several convicted terrorists",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/nye-sammenstoed-i-bangladesh-koster-mindst-fem-livet",
+   "date": "2026-12-19T18:59:40+00:00",
+   "da": {
+    "title": "Nye sammenstød i Bangladesh koster mindst fem livet",
+    "desc": ""
+   },
+   "en": {
+    "title": "New clashes in Bangladesh claim at least five lives",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/ikea-vil-aabne-op-mod-300-smaa-butikker-de-kommende-aar",
+   "date": "2026-12-19T18:17:37+00:00",
+   "da": {
+    "title": "Ikea vil åbne op mod 300 små butikker de kommende år",
+    "desc": ""
+   },
+   "en": {
+    "title": "IKEA plans to open up to 300 small stores in the coming years",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/milliarddyrt-dansk-james-bond-spil-faar-en-efterfoelger",
+   "date": "2026-12-19T15:38:20+00:00",
+   "da": {
+    "title": "Milliarddyrt dansk James Bond-spil får en efterfølger",
+    "desc": ""
+   },
+   "en": {
+    "title": "The billion-dollar Danish James Bond game is getting a sequel",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/cyklist-i-kritisk-tilstand-efter-paakoersel-formodet-flugtbilist-anholdt",
@@ -89,110 +193,6 @@
    },
    "en": {
     "title": "Teenagers convicted of raping minors",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/tre-varetaegtsfaengslet-knivstikkeri-i-nysted",
-   "date": "2026-12-18T14:57:49+00:00",
-   "da": {
-    "title": "Tre varetægtsfængslet for knivstikkeri i Nysted",
-    "desc": ""
-   },
-   "en": {
-    "title": "Three people remanded in custody for stabbing in Nysted",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/te-tilbagekaldes",
-   "date": "2026-12-18T14:55:13+00:00",
-   "da": {
-    "title": "Te tilbagekaldes",
-    "desc": ""
-   },
-   "en": {
-    "title": "Tea recalled",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/carlsberg-saelger-sin-canadiske-forretning",
-   "date": "2026-12-18T14:13:16+00:00",
-   "da": {
-    "title": "Carlsberg sælger sin canadiske forretning",
-    "desc": ""
-   },
-   "en": {
-    "title": "Carlsberg sells its Canadian business",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/udland/eksperter-vil-se-paa-muligt-forbud-mod-afd",
-   "date": "2026-12-18T13:17:00+00:00",
-   "da": {
-    "title": "Eksperter vil se på muligt forbud mod AfD",
-    "desc": "Tyske politikere har besluttet, at eksperter skal undersøge mulighederne for at forbyde det tyske højreparti."
-   },
-   "en": {
-    "title": "Experts will consider a possible ban on the AfD",
-    "desc": "German politicians have decided that experts should examine the possibilities of banning the German right-wing party."
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/tortillabroed-tilbagekaldes-efter-fund-af-dyrelort",
-   "date": "2026-12-18T12:54:37+00:00",
-   "da": {
-    "title": "Tortillabrød tilbagekaldes efter fund af dyrelort",
-    "desc": ""
-   },
-   "en": {
-    "title": "Tortilla bread recalled after animal feces found",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/millionboede-til-realkredit-danmark",
-   "date": "2026-12-18T11:37:24+00:00",
-   "da": {
-    "title": "Millionbøde til Realkredit Danmark",
-    "desc": ""
-   },
-   "en": {
-    "title": "Million-dollar fine for Realkredit Danmark",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/fra-januar-koster-det-en-20-er-ekstra-komme-til-lufthavnen",
-   "date": "2026-12-18T10:23:19+00:00",
-   "da": {
-    "title": "Fra januar koster det en 20'er ekstra at komme til lufthavnen",
-    "desc": ""
-   },
-   "en": {
-    "title": "From January, it will cost an extra 20 to get to the airport.",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/udenlandske-aender-ompakket-og-solgt-som-danske",
-   "date": "2026-12-18T08:47:57+00:00",
-   "da": {
-    "title": "Udenlandske ænder ompakket og solgt som danske",
-    "desc": ""
-   },
-   "en": {
-    "title": "Foreign ducks repackaged and sold as Danish",
     "desc": ""
    }
   }
