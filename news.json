@@ -1,6 +1,71 @@
 {
- "updated": "2026-12-21T11:51+00:00",
+ "updated": "2026-12-21T22:38+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/fn-udpeger-ny-midlertidig-generalsekretaer",
+   "date": "2026-12-21T21:29:26+00:00",
+   "da": {
+    "title": "FN peger på ny midlertidig generalsekretær",
+    "desc": ""
+   },
+   "en": {
+    "title": "UN appoints new interim Secretary-General",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/preben-elkjaer-stopper-paa-viaplay-efter-29-aar",
+   "date": "2026-12-21T13:23:40+00:00",
+   "da": {
+    "title": "Preben Elkjær stopper på Viaplay efter 29 år",
+    "desc": ""
+   },
+   "en": {
+    "title": "Preben Elkjær leaves Viaplay after 29 years",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/ombudsmand-generelle-udfordringer-i-anbringelsessager",
+   "date": "2026-12-21T12:58:22+00:00",
+   "da": {
+    "title": "Ombudsmand: Generelle udfordringer i anbringelsessager",
+    "desc": ""
+   },
+   "en": {
+    "title": "Ombudsman: General challenges in placement cases",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/anklagemyndigheden-vil-kaere-niels-holck-afgoerelse",
+   "date": "2026-12-21T12:57:45+00:00",
+   "da": {
+    "title": "Anklagemyndigheden vil kære Niels Holck-afgørelse",
+    "desc": ""
+   },
+   "en": {
+    "title": "The prosecution will appeal the Niels Holck ruling",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/tusinder-var-uden-stroem-i-vaerloese-og-ballerup",
+   "date": "2026-12-21T12:30:42+00:00",
+   "da": {
+    "title": "Tusinder var uden strøm i Værløse og Ballerup",
+    "desc": ""
+   },
+   "en": {
+    "title": "Thousands were without power in Værløse and Ballerup",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/seks-maend-kendt-skyldige-i-drabsforsoeg",
@@ -128,71 +193,6 @@
    },
    "en": {
     "title": "Region East Denmark to have two emergency numbers",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/usa-s-militaer-draeber-fire-i-baadangreb",
-   "date": "2026-12-20T14:27:09+00:00",
-   "da": {
-    "title": "USA's militær dræber fire i bådangreb",
-    "desc": ""
-   },
-   "en": {
-    "title": "The U.S. military kills four in a boat attack",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/paakoert-cyklist-uden-livsfare",
-   "date": "2026-12-20T12:34:35+00:00",
-   "da": {
-    "title": "Påkørt cyklist uden for livsfare",
-    "desc": ""
-   },
-   "en": {
-    "title": "Cyclist hit by a car, not in critical condition",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/dansk-rekord-slaaet-med-0-01-sekund",
-   "date": "2026-12-20T11:59:44+00:00",
-   "da": {
-    "title": "Dansk rekord slået med 0,01 sekund",
-    "desc": ""
-   },
-   "en": {
-    "title": "Danish record broken by 0.01 seconds",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/iran-forbyder-gta-6",
-   "date": "2026-12-20T11:26:46+00:00",
-   "da": {
-    "title": "Iran forbyder GTA 6",
-    "desc": ""
-   },
-   "en": {
-    "title": "Iran bans GTA 6",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/jordan-henretter-flere-terrordoemte",
-   "date": "2026-12-20T05:49:20+00:00",
-   "da": {
-    "title": "Jordan henretter flere terrordømte",
-    "desc": ""
-   },
-   "en": {
-    "title": "Jordan executes several convicted terrorists",
     "desc": ""
    }
   }
