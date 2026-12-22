@@ -1,6 +1,84 @@
 {
- "updated": "2026-12-22T11:39+00:00",
+ "updated": "2026-12-22T20:52+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/over-50-personer-tiltalt-drab-efter-eksplosion-i-beirut-i-2020",
+   "date": "2026-12-22T20:48:02+00:00",
+   "da": {
+    "title": "Over 50 personer tiltalt for drab efter eksplosion i Beirut i 2020",
+    "desc": ""
+   },
+   "en": {
+    "title": "More than 50 people charged with murder following the 2020 Beirut explosion",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/efter-nordic-waste-jordskred-det-gaar-fremad-naturen-i-alling-aa",
+   "date": "2026-12-22T15:14:20+00:00",
+   "da": {
+    "title": "Efter Nordic Waste-jordskred: Det går fremad for naturen i Alling Å",
+    "desc": ""
+   },
+   "en": {
+    "title": "After the Nordic Waste landslide: Things are looking up for nature in Alling Å",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/sjette-mand-doemt-overgreb-paa-joanne-young",
+   "date": "2026-12-22T14:27:36+00:00",
+   "da": {
+    "title": "Sjette mand dømt for overgreb på Joanne Young",
+    "desc": ""
+   },
+   "en": {
+    "title": "Sixth man convicted of assaulting Joanne Young",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/groenland-faar-adgang-til-europaeisk-finansiering",
+   "date": "2026-12-22T14:23:40+00:00",
+   "da": {
+    "title": "Grønland får adgang til europæisk finansiering",
+    "desc": ""
+   },
+   "en": {
+    "title": "Greenland gains access to European funding",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/unge-drenge-sigtet-have-produceret-syrebomber",
+   "date": "2026-12-22T12:31:09+00:00",
+   "da": {
+    "title": "To unge drenge sigtet for at have produceret syrebomber",
+    "desc": ""
+   },
+   "en": {
+    "title": "Two young boys charged with making acid bombs",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/tre-maend-tilstaar-i-danmarks-stoerste-lattergassag",
+   "date": "2026-12-22T12:27:53+00:00",
+   "da": {
+    "title": "Tre mænd tilstår i Danmarks største lattergassag",
+    "desc": ""
+   },
+   "en": {
+    "title": "Three men confess in Denmark's biggest nitrous oxide case",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/mangler-du-et-juletrae-saa-kan-du-hente-et-gratis-i-kolding",
@@ -115,84 +193,6 @@
    },
    "en": {
     "title": "Preben Elkjær leaves Viaplay after 29 years",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/ombudsmand-generelle-udfordringer-i-anbringelsessager",
-   "date": "2026-12-21T12:58:22+00:00",
-   "da": {
-    "title": "Ombudsmand: Generelle udfordringer i anbringelsessager",
-    "desc": ""
-   },
-   "en": {
-    "title": "Ombudsman: General challenges in placement cases",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/anklagemyndigheden-vil-kaere-niels-holck-afgoerelse",
-   "date": "2026-12-21T12:57:45+00:00",
-   "da": {
-    "title": "Anklagemyndigheden vil kære Niels Holck-afgørelse",
-    "desc": ""
-   },
-   "en": {
-    "title": "The prosecution will appeal the Niels Holck ruling",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/tusinder-var-uden-stroem-i-vaerloese-og-ballerup",
-   "date": "2026-12-21T12:30:42+00:00",
-   "da": {
-    "title": "Tusinder var uden strøm i Værløse og Ballerup",
-    "desc": ""
-   },
-   "en": {
-    "title": "Thousands were without power in Værløse and Ballerup",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/seks-maend-kendt-skyldige-i-drabsforsoeg",
-   "date": "2026-12-21T11:47:01+00:00",
-   "da": {
-    "title": "Seks mænd kendt skyldige i drabsforsøg",
-    "desc": ""
-   },
-   "en": {
-    "title": "Six men found guilty of attempted murder",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/serbisk-eks-premierminister-er-anholdt-i-sag-om-korruption",
-   "date": "2026-12-21T11:17:03+00:00",
-   "da": {
-    "title": "Serbisk eks-premierminister er anholdt i sag om korruption",
-    "desc": ""
-   },
-   "en": {
-    "title": "Former Serbian Prime Minister arrested in corruption case",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/efter-skandaler-pave-leo-kommer-med-opfordring-til-kardinaler",
-   "date": "2026-12-21T09:34:13+00:00",
-   "da": {
-    "title": "Efter skandaler: Pave Leo kommer med opfordring til kardinaler",
-    "desc": ""
-   },
-   "en": {
-    "title": "In the wake of scandals: Pope Leo issues an appeal to the cardinals",
     "desc": ""
    }
   }
