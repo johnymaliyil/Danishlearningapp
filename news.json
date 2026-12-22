@@ -1,6 +1,97 @@
 {
- "updated": "2026-12-21T22:38+00:00",
+ "updated": "2026-12-22T11:39+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/mangler-du-et-juletrae-saa-kan-du-hente-et-gratis-i-kolding",
+   "date": "2026-12-22T10:56:04+00:00",
+   "da": {
+    "title": "Mangler du et juletræ? Så kan du hente et gratis i Kolding",
+    "desc": ""
+   },
+   "en": {
+    "title": "Need a Christmas tree? Then you can pick one up for free in Kolding",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/maend-tiltalt-seks-drabsforsoeg-efter-skud-med-panservaernsraket",
+   "date": "2026-12-22T09:48:48+00:00",
+   "da": {
+    "title": "To mænd tiltalt for seks drabsforsøg efter skud med panserværnsraket",
+    "desc": ""
+   },
+   "en": {
+    "title": "Two men charged with six attempted murders following firing of an anti-tank rocket",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/mette-marit-er-fravaerende-paa-den-norske-kongefamilies-julefoto",
+   "date": "2026-12-22T09:40:42+00:00",
+   "da": {
+    "title": "Mette-Marit er fraværende på den norske kongefamilies julefoto",
+    "desc": ""
+   },
+   "en": {
+    "title": "Mette-Marit is absent from the Norwegian royal family's Christmas photo",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/danske-dopingsager-faar-nyt-uafhaengigt-system-fra-2027",
+   "date": "2026-12-22T09:33:43+00:00",
+   "da": {
+    "title": "Danske dopingsager får nyt uafhængigt system fra 2027",
+    "desc": ""
+   },
+   "en": {
+    "title": "Danish doping cases to have a new independent system from 2027",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/medicinalindustrien-drev-bnp-vaekst-i-tredje-kvartal",
+   "date": "2026-12-22T07:21:21+00:00",
+   "da": {
+    "title": "Medicinalindustrien drev bnp-vækst i tredje kvartal",
+    "desc": ""
+   },
+   "en": {
+    "title": "The pharmaceutical industry drove GDP growth in the third quarter",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/nba-stjerne-i-chok-over-afbrudt-samarbejde-med-nike",
+   "date": "2026-12-22T06:31:58+00:00",
+   "da": {
+    "title": "NBA-stjerne i chok over afbrudt samarbejde med Nike",
+    "desc": ""
+   },
+   "en": {
+    "title": "NBA star shocked by termination of partnership with Nike",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait",
+   "date": "2026-12-22T00:43:54+00:00",
+   "da": {
+    "title": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
+    "desc": ""
+   },
+   "en": {
+    "title": "Iran's Revolutionary Guard: We have attacked a U.S. target in Kuwait",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/fn-udpeger-ny-midlertidig-generalsekretaer",
@@ -102,97 +193,6 @@
    },
    "en": {
     "title": "In the wake of scandals: Pope Leo issues an appeal to the cardinals",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/forbrugertilliden-er-i-fremgang-men-stadig-i-minus",
-   "date": "2026-12-21T07:51:47+00:00",
-   "da": {
-    "title": "Forbrugertilliden er i fremgang, men stadig i minus",
-    "desc": ""
-   },
-   "en": {
-    "title": "Consumer confidence is improving, but still in negative territory",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/teenageres-varetaegtsfaengsling-i-hadsten-sag-forlaenges",
-   "date": "2026-12-21T07:45:01+00:00",
-   "da": {
-    "title": "Teenageres varetægtsfængsling i Hadsten-sag forlænges",
-    "desc": ""
-   },
-   "en": {
-    "title": "Pretrial detention of teenagers in the Hadsten case is extended",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/holdkammerat-hylder-nhl-dansker-efter-debut",
-   "date": "2026-12-21T07:17:47+00:00",
-   "da": {
-    "title": "Holdkammerat hylder NHL-dansker efter debut",
-    "desc": ""
-   },
-   "en": {
-    "title": "Teammate pays tribute to Danish NHL player after his debut",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/beskaeftigelsen-faldt-en-smule-i-oktober",
-   "date": "2026-12-21T07:10:55+00:00",
-   "da": {
-    "title": "Beskæftigelsen faldt en smule i oktober",
-    "desc": ""
-   },
-   "en": {
-    "title": "Employment fell slightly in October",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/skuespiller-lance-henriksen-er-doed",
-   "date": "2026-12-21T06:49:42+00:00",
-   "da": {
-    "title": "Skuespiller Lance Henriksen er død",
-    "desc": ""
-   },
-   "en": {
-    "title": "Actor Lance Henriksen has passed away",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/politi-personpaakoersel-paa-banegaard-skyldtes-ulykke",
-   "date": "2026-12-21T05:56:41+00:00",
-   "da": {
-    "title": "Politi: Personpåkørsel på banegård skyldtes ulykke",
-    "desc": ""
-   },
-   "en": {
-    "title": "Police: Pedestrian struck at train station due to accident",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/region-oestdanmark-faar-akutnumre",
-   "date": "2026-12-21T05:17:58+00:00",
-   "da": {
-    "title": "Region Østdanmark får to akutnumre",
-    "desc": ""
-   },
-   "en": {
-    "title": "Region East Denmark to have two emergency numbers",
     "desc": ""
    }
   }
