@@ -1,6 +1,149 @@
 {
- "updated": "2026-12-23T11:30+00:00",
+ "updated": "2026-12-23T20:43+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/tidligere-centralbankchef-skal-forsoege-danne-regering-i-serbien",
+   "date": "2026-12-23T19:24:28+00:00",
+   "da": {
+    "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
+    "desc": ""
+   },
+   "en": {
+    "title": "Former central bank governor to attempt to form a government in Serbia",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/hackerangreb-rammer-32-000-kunder-hos-sunset-boulevard",
+   "date": "2026-12-23T19:15:37+00:00",
+   "da": {
+    "title": "Hackerangreb rammer 32.000 kunder hos Sunset Boulevard",
+    "desc": ""
+   },
+   "en": {
+    "title": "Hacker attack affects 32,000 Sunset Boulevard customers",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/flere-end-50-doede-efter-mudderskred-i-peru",
+   "date": "2026-12-23T18:43:20+00:00",
+   "da": {
+    "title": "Flere end 50 døde efter mudderskred i Peru",
+    "desc": ""
+   },
+   "en": {
+    "title": "More than 50 dead after mudslides in Peru",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/roede-kors-uddeler-julehjaelp-til-rekordmange",
+   "date": "2026-12-23T18:19:26+00:00",
+   "da": {
+    "title": "Røde Kors uddeler julehjælp til rekordmange",
+    "desc": ""
+   },
+   "en": {
+    "title": "The Red Cross is distributing Christmas aid to a record number of people",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/frankrig-rykker-praesidentvalg-undgaa-1-maj-uro",
+   "date": "2026-12-23T16:53:30+00:00",
+   "da": {
+    "title": "Frankrig rykker præsidentvalg for at undgå 1. maj-uro",
+    "desc": ""
+   },
+   "en": {
+    "title": "France moves up presidential election to avoid May 1st unrest",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/unge-maend-stoppet-med-73-kilo-nytaarskrudt-i-bilen",
+   "date": "2026-12-23T15:28:27+00:00",
+   "da": {
+    "title": "Unge mænd stoppet med 73 kilo nytårskrudt i bilen",
+    "desc": ""
+   },
+   "en": {
+    "title": "Young men stopped with 73 kilos of New Year's fireworks in their car",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/offentligt-toilet-spraengt-i-smaastykker",
+   "date": "2026-12-23T15:21:09+00:00",
+   "da": {
+    "title": "Offentligt toilet sprængt i småstykker",
+    "desc": ""
+   },
+   "en": {
+    "title": "Public restroom blown to pieces",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/region-sjaelland-faar-ventetiden-ned-paa-flere-omraader",
+   "date": "2026-12-23T14:15:17+00:00",
+   "da": {
+    "title": "Region Sjælland får ventetiden ned på flere områder",
+    "desc": ""
+   },
+   "en": {
+    "title": "The Region of Zealand is reducing waiting times in several areas",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/nordmand-idoemt-fire-aars-faengsel-i-rusland",
+   "date": "2026-12-23T14:07:05+00:00",
+   "da": {
+    "title": "Nordmand idømt fire års fængsel i Rusland",
+    "desc": ""
+   },
+   "en": {
+    "title": "Norwegian sentenced to four years in prison in Russia",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/spanien-melder-ogsaa-fra-til-naeste-aars-eurovision",
+   "date": "2026-12-23T13:01:18+00:00",
+   "da": {
+    "title": "Spanien melder også fra til næste års Eurovision",
+    "desc": ""
+   },
+   "en": {
+    "title": "Spain is also withdrawing from next year's Eurovision Song Contest",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/ingen-opdaterede-influenzatal-op-til-juleaften",
+   "date": "2026-12-23T12:05:13+00:00",
+   "da": {
+    "title": "Ingen opdaterede influenzatal op til juleaften",
+    "desc": ""
+   },
+   "en": {
+    "title": "No updated flu figures until Christmas Eve",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13093276#liveblog-embed",
@@ -50,149 +193,6 @@
    },
    "en": {
     "title": "Russian missile strikes hit residential buildings in Kyiv, killing at least one person",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/over-50-personer-tiltalt-drab-efter-eksplosion-i-beirut-i-2020",
-   "date": "2026-12-22T20:48:02+00:00",
-   "da": {
-    "title": "Over 50 personer tiltalt for drab efter eksplosion i Beirut i 2020",
-    "desc": ""
-   },
-   "en": {
-    "title": "More than 50 people charged with murder following the 2020 Beirut explosion",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/efter-nordic-waste-jordskred-det-gaar-fremad-naturen-i-alling-aa",
-   "date": "2026-12-22T15:14:20+00:00",
-   "da": {
-    "title": "Efter Nordic Waste-jordskred: Det går fremad for naturen i Alling Å",
-    "desc": ""
-   },
-   "en": {
-    "title": "After the Nordic Waste landslide: Things are looking up for nature in Alling Å",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/sjette-mand-doemt-overgreb-paa-joanne-young",
-   "date": "2026-12-22T14:27:36+00:00",
-   "da": {
-    "title": "Sjette mand dømt for overgreb på Joanne Young",
-    "desc": ""
-   },
-   "en": {
-    "title": "Sixth man convicted of assaulting Joanne Young",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/groenland-faar-adgang-til-europaeisk-finansiering",
-   "date": "2026-12-22T14:23:40+00:00",
-   "da": {
-    "title": "Grønland får adgang til europæisk finansiering",
-    "desc": ""
-   },
-   "en": {
-    "title": "Greenland gains access to European funding",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/unge-drenge-sigtet-have-produceret-syrebomber",
-   "date": "2026-12-22T12:31:09+00:00",
-   "da": {
-    "title": "To unge drenge sigtet for at have produceret syrebomber",
-    "desc": ""
-   },
-   "en": {
-    "title": "Two young boys charged with making acid bombs",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/tre-maend-tilstaar-i-danmarks-stoerste-lattergassag",
-   "date": "2026-12-22T12:27:53+00:00",
-   "da": {
-    "title": "Tre mænd tilstår i Danmarks største lattergassag",
-    "desc": ""
-   },
-   "en": {
-    "title": "Three men confess in Denmark's biggest nitrous oxide case",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/mangler-du-et-juletrae-saa-kan-du-hente-et-gratis-i-kolding",
-   "date": "2026-12-22T10:56:04+00:00",
-   "da": {
-    "title": "Mangler du et juletræ? Så kan du hente et gratis i Kolding",
-    "desc": ""
-   },
-   "en": {
-    "title": "Need a Christmas tree? Then you can pick one up for free in Kolding",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/maend-tiltalt-seks-drabsforsoeg-efter-skud-med-panservaernsraket",
-   "date": "2026-12-22T09:48:48+00:00",
-   "da": {
-    "title": "To mænd tiltalt for seks drabsforsøg efter skud med panserværnsraket",
-    "desc": ""
-   },
-   "en": {
-    "title": "Two men charged with six attempted murders following firing of an anti-tank rocket",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/mette-marit-er-fravaerende-paa-den-norske-kongefamilies-julefoto",
-   "date": "2026-12-22T09:40:42+00:00",
-   "da": {
-    "title": "Mette-Marit er fraværende på den norske kongefamilies julefoto",
-    "desc": ""
-   },
-   "en": {
-    "title": "Mette-Marit is absent from the Norwegian royal family's Christmas photo",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/danske-dopingsager-faar-nyt-uafhaengigt-system-fra-2027",
-   "date": "2026-12-22T09:33:43+00:00",
-   "da": {
-    "title": "Danske dopingsager får nyt uafhængigt system fra 2027",
-    "desc": ""
-   },
-   "en": {
-    "title": "Danish doping cases to have a new independent system from 2027",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/medicinalindustrien-drev-bnp-vaekst-i-tredje-kvartal",
-   "date": "2026-12-22T07:21:21+00:00",
-   "da": {
-    "title": "Medicinalindustrien drev bnp-vækst i tredje kvartal",
-    "desc": ""
-   },
-   "en": {
-    "title": "The pharmaceutical industry drove GDP growth in the third quarter",
     "desc": ""
    }
   }
