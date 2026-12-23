@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-22T20:52+00:00",
+ "updated": "2026-12-23T11:30+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13093276#liveblog-embed",
+   "date": "2026-12-23T09:47:49+00:00",
+   "da": {
+    "title": "Uefa-præsident stiller spørgsmål til Rusland-boykot",
+    "desc": ""
+   },
+   "en": {
+    "title": "UEFA President questions Russia boycott",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/kenya-er-erklaeret-fri-ebola",
+   "date": "2026-12-23T07:25:04+00:00",
+   "da": {
+    "title": "Kenya er erklæret fri for ebola",
+    "desc": ""
+   },
+   "en": {
+    "title": "Kenya has been declared Ebola-free",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/35-minearbejdere-er-fanget-i-oversvoemmet-guldmine-i-bolivia",
+   "date": "2026-12-23T00:48:35+00:00",
+   "da": {
+    "title": "35 minearbejdere er fanget i oversvømmet guldmine i Bolivia",
+    "desc": ""
+   },
+   "en": {
+    "title": "35 miners trapped in flooded gold mine in Bolivia",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/russiske-missilangreb-rammer-boliger-i-kyiv-og-draeber-mindst-en",
+   "date": "2026-12-22T22:54:07+00:00",
+   "da": {
+    "title": "Russiske missilangreb rammer boliger i Kyiv og dræber mindst én",
+    "desc": ""
+   },
+   "en": {
+    "title": "Russian missile strikes hit residential buildings in Kyiv, killing at least one person",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/over-50-personer-tiltalt-drab-efter-eksplosion-i-beirut-i-2020",
@@ -141,58 +193,6 @@
    },
    "en": {
     "title": "The pharmaceutical industry drove GDP growth in the third quarter",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/nba-stjerne-i-chok-over-afbrudt-samarbejde-med-nike",
-   "date": "2026-12-22T06:31:58+00:00",
-   "da": {
-    "title": "NBA-stjerne i chok over afbrudt samarbejde med Nike",
-    "desc": ""
-   },
-   "en": {
-    "title": "NBA star shocked by termination of partnership with Nike",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait",
-   "date": "2026-12-22T00:43:54+00:00",
-   "da": {
-    "title": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
-    "desc": ""
-   },
-   "en": {
-    "title": "Iran's Revolutionary Guard: We have attacked a U.S. target in Kuwait",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/fn-udpeger-ny-midlertidig-generalsekretaer",
-   "date": "2026-12-21T21:29:26+00:00",
-   "da": {
-    "title": "FN peger på ny midlertidig generalsekretær",
-    "desc": ""
-   },
-   "en": {
-    "title": "UN appoints new interim Secretary-General",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/preben-elkjaer-stopper-paa-viaplay-efter-29-aar",
-   "date": "2026-12-21T13:23:40+00:00",
-   "da": {
-    "title": "Preben Elkjær stopper på Viaplay efter 29 år",
-    "desc": ""
-   },
-   "en": {
-    "title": "Preben Elkjær leaves Viaplay after 29 years",
     "desc": ""
    }
   }
