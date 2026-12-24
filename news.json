@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-23T20:43+00:00",
+ "updated": "2026-12-24T11:29+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/stroemafbrydelser-flere-steder-i-hovedstadsomraadet",
+   "date": "2026-12-24T09:09:31+00:00",
+   "da": {
+    "title": "Strømafbrydelser flere steder i hovedstadsområdet",
+    "desc": ""
+   },
+   "en": {
+    "title": "Power outages in several locations in the metropolitan area",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/fn-s-generalforsamling-udpeger-midlertidig-afloeser-guterres",
+   "date": "2026-12-23T20:50:16+00:00",
+   "da": {
+    "title": "FN's Generalforsamling udpeger midlertidig afløser for Guterres",
+    "desc": ""
+   },
+   "en": {
+    "title": "The UN General Assembly appoints a temporary successor to Guterres",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/tidligere-centralbankchef-skal-forsoege-danne-regering-i-serbien",
@@ -167,32 +193,6 @@
    },
    "en": {
     "title": "Kenya has been declared Ebola-free",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/35-minearbejdere-er-fanget-i-oversvoemmet-guldmine-i-bolivia",
-   "date": "2026-12-23T00:48:35+00:00",
-   "da": {
-    "title": "35 minearbejdere er fanget i oversvømmet guldmine i Bolivia",
-    "desc": ""
-   },
-   "en": {
-    "title": "35 miners trapped in flooded gold mine in Bolivia",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/russiske-missilangreb-rammer-boliger-i-kyiv-og-draeber-mindst-en",
-   "date": "2026-12-22T22:54:07+00:00",
-   "da": {
-    "title": "Russiske missilangreb rammer boliger i Kyiv og dræber mindst én",
-    "desc": ""
-   },
-   "en": {
-    "title": "Russian missile strikes hit residential buildings in Kyiv, killing at least one person",
     "desc": ""
    }
   }
