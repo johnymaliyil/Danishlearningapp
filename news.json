@@ -1,6 +1,110 @@
 {
- "updated": "2026-12-24T11:29+00:00",
+ "updated": "2026-12-24T20:40+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/politiet-efterlyser-83-aarig-kvinde-i-soroe",
+   "date": "2026-12-24T17:50:46+00:00",
+   "da": {
+    "title": "Politiet efterlyser 83-årig kvinde i Sorø",
+    "desc": ""
+   },
+   "en": {
+    "title": "Police are looking for an 83-year-old woman in Sorø",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/norsk-politi-stopper-julenisse-i-koerestol-paa-e6",
+   "date": "2026-12-24T17:36:08+00:00",
+   "da": {
+    "title": "Norsk politi stopper 'julenisse' i kørestol på E6",
+    "desc": ""
+   },
+   "en": {
+    "title": "Norwegian police stop 'Santa Claus' in a wheelchair on the E6",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/macron-giver-irans-praesident-roeffel-over-koele-og-frysediske",
+   "date": "2026-12-24T15:07:10+00:00",
+   "da": {
+    "title": "Macron giver Irans præsident røffel over køle- og frysediske",
+    "desc": ""
+   },
+   "en": {
+    "title": "Macron gives the Iranian president a scolding over refrigerated and frozen food counters",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/lynnedslag-draeber-seks-under-fodboldkamp-i-sydafrika",
+   "date": "2026-12-24T14:17:22+00:00",
+   "da": {
+    "title": "Lynnedslag dræber seks under fodboldkamp i Sydafrika",
+    "desc": ""
+   },
+   "en": {
+    "title": "Lightning strike kills six during soccer match in South Africa",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/bevaebnede-maend-paa-motorcykler-draeber-mindst-30-civile-i-burkina-faso",
+   "date": "2026-12-24T13:55:47+00:00",
+   "da": {
+    "title": "Bevæbnede mænd på motorcykler dræber mindst 30 civile i Burkina Faso",
+    "desc": ""
+   },
+   "en": {
+    "title": "Armed men on motorcycles kill at least 30 civilians in Burkina Faso",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/domstol-forbyder-salg-af-metas-smarte-briller",
+   "date": "2026-12-24T11:59:59+00:00",
+   "da": {
+    "title": "Domstol forbyder salg af Metas 'smarte' briller",
+    "desc": ""
+   },
+   "en": {
+    "title": "Court bans the sale of Meta's 'smart' glasses",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/27-draebt-i-mistaenkt-selvmordsangreb-i-pakistan",
+   "date": "2026-12-24T11:51:54+00:00",
+   "da": {
+    "title": "27 dræbt i mistænkt selvmordsangreb i Pakistan",
+    "desc": ""
+   },
+   "en": {
+    "title": "27 killed in suspected suicide attack in Pakistan",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/saunaer-ved-havnebad-i-aarhus-i-brand-torsdag-morgen",
+   "date": "2026-12-24T11:49:47+00:00",
+   "da": {
+    "title": "Saunaer ved havnebad i Aarhus i brand torsdag morgen",
+    "desc": ""
+   },
+   "en": {
+    "title": "Saunas at the Aarhus harbor bath on fire Thursday morning",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/stroemafbrydelser-flere-steder-i-hovedstadsomraadet",
@@ -89,110 +193,6 @@
    },
    "en": {
     "title": "France moves up presidential election to avoid May 1st unrest",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/unge-maend-stoppet-med-73-kilo-nytaarskrudt-i-bilen",
-   "date": "2026-12-23T15:28:27+00:00",
-   "da": {
-    "title": "Unge mænd stoppet med 73 kilo nytårskrudt i bilen",
-    "desc": ""
-   },
-   "en": {
-    "title": "Young men stopped with 73 kilos of New Year's fireworks in their car",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/offentligt-toilet-spraengt-i-smaastykker",
-   "date": "2026-12-23T15:21:09+00:00",
-   "da": {
-    "title": "Offentligt toilet sprængt i småstykker",
-    "desc": ""
-   },
-   "en": {
-    "title": "Public restroom blown to pieces",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/region-sjaelland-faar-ventetiden-ned-paa-flere-omraader",
-   "date": "2026-12-23T14:15:17+00:00",
-   "da": {
-    "title": "Region Sjælland får ventetiden ned på flere områder",
-    "desc": ""
-   },
-   "en": {
-    "title": "The Region of Zealand is reducing waiting times in several areas",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/nordmand-idoemt-fire-aars-faengsel-i-rusland",
-   "date": "2026-12-23T14:07:05+00:00",
-   "da": {
-    "title": "Nordmand idømt fire års fængsel i Rusland",
-    "desc": ""
-   },
-   "en": {
-    "title": "Norwegian sentenced to four years in prison in Russia",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/spanien-melder-ogsaa-fra-til-naeste-aars-eurovision",
-   "date": "2026-12-23T13:01:18+00:00",
-   "da": {
-    "title": "Spanien melder også fra til næste års Eurovision",
-    "desc": ""
-   },
-   "en": {
-    "title": "Spain is also withdrawing from next year's Eurovision Song Contest",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/ingen-opdaterede-influenzatal-op-til-juleaften",
-   "date": "2026-12-23T12:05:13+00:00",
-   "da": {
-    "title": "Ingen opdaterede influenzatal op til juleaften",
-    "desc": ""
-   },
-   "en": {
-    "title": "No updated flu figures until Christmas Eve",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13093276#liveblog-embed",
-   "date": "2026-12-23T09:47:49+00:00",
-   "da": {
-    "title": "Uefa-præsident stiller spørgsmål til Rusland-boykot",
-    "desc": ""
-   },
-   "en": {
-    "title": "UEFA President questions Russia boycott",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/kenya-er-erklaeret-fri-ebola",
-   "date": "2026-12-23T07:25:04+00:00",
-   "da": {
-    "title": "Kenya er erklæret fri for ebola",
-    "desc": ""
-   },
-   "en": {
-    "title": "Kenya has been declared Ebola-free",
     "desc": ""
    }
   }
