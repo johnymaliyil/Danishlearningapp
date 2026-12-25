@@ -1,6 +1,84 @@
 {
- "updated": "2026-12-24T20:40+00:00",
+ "updated": "2026-12-25T11:33+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/kvinde-fik-stjaalet-julemad-og-julegaver",
+   "date": "2026-12-25T11:29:35+00:00",
+   "da": {
+    "title": "Kvinde fik stjålet julemad og julegaver",
+    "desc": ""
+   },
+   "en": {
+    "title": "Woman had her Christmas food and presents stolen",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/soestrene-grene-er-blevet-hacket",
+   "date": "2026-12-25T11:11:00+00:00",
+   "da": {
+    "title": "Søstrene Grene advarer kunder efter sikkerhedsbrud",
+    "desc": ""
+   },
+   "en": {
+    "title": "Søstrene Grene warns customers following a security breach",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/faerre-skyderier-i-sverige",
+   "date": "2026-12-25T10:17:57+00:00",
+   "da": {
+    "title": "Færre skyderier i Sverige",
+    "desc": ""
+   },
+   "en": {
+    "title": "Fewer shootings in Sweden",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/ild-i-juletrae-beboere-i-hobro-evakueres",
+   "date": "2026-12-25T09:03:01+00:00",
+   "da": {
+    "title": "Ild i juletræ: Beboere i Hobro evakueres",
+    "desc": ""
+   },
+   "en": {
+    "title": "Christmas tree fire: Residents of Hobro evacuated",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/mand-koert-ihjel-ved-ranum-bilist-er-anholdt",
+   "date": "2026-12-25T08:58:42+00:00",
+   "da": {
+    "title": "Mand kørt ihjel ved Ranum - bilist er anholdt",
+    "desc": ""
+   },
+   "en": {
+    "title": "Man killed in Ranum – driver arrested",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/sydkorea-undersoeger-muligt-datalaek",
+   "date": "2026-12-25T07:13:02+00:00",
+   "da": {
+    "title": "Sydkorea undersøger muligt datalæk",
+    "desc": ""
+   },
+   "en": {
+    "title": "South Korea is investigating a possible data leak",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/politiet-efterlyser-83-aarig-kvinde-i-soroe",
@@ -115,84 +193,6 @@
    },
    "en": {
     "title": "Power outages in several locations in the metropolitan area",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/fn-s-generalforsamling-udpeger-midlertidig-afloeser-guterres",
-   "date": "2026-12-23T20:50:16+00:00",
-   "da": {
-    "title": "FN's Generalforsamling udpeger midlertidig afløser for Guterres",
-    "desc": ""
-   },
-   "en": {
-    "title": "The UN General Assembly appoints a temporary successor to Guterres",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/tidligere-centralbankchef-skal-forsoege-danne-regering-i-serbien",
-   "date": "2026-12-23T19:24:28+00:00",
-   "da": {
-    "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
-    "desc": ""
-   },
-   "en": {
-    "title": "Former central bank governor to attempt to form a government in Serbia",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/hackerangreb-rammer-32-000-kunder-hos-sunset-boulevard",
-   "date": "2026-12-23T19:15:37+00:00",
-   "da": {
-    "title": "Hackerangreb rammer 32.000 kunder hos Sunset Boulevard",
-    "desc": ""
-   },
-   "en": {
-    "title": "Hacker attack affects 32,000 Sunset Boulevard customers",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/flere-end-50-doede-efter-mudderskred-i-peru",
-   "date": "2026-12-23T18:43:20+00:00",
-   "da": {
-    "title": "Flere end 50 døde efter mudderskred i Peru",
-    "desc": ""
-   },
-   "en": {
-    "title": "More than 50 dead after mudslides in Peru",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/roede-kors-uddeler-julehjaelp-til-rekordmange",
-   "date": "2026-12-23T18:19:26+00:00",
-   "da": {
-    "title": "Røde Kors uddeler julehjælp til rekordmange",
-    "desc": ""
-   },
-   "en": {
-    "title": "The Red Cross is distributing Christmas aid to a record number of people",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/frankrig-rykker-praesidentvalg-undgaa-1-maj-uro",
-   "date": "2026-12-23T16:53:30+00:00",
-   "da": {
-    "title": "Frankrig rykker præsidentvalg for at undgå 1. maj-uro",
-    "desc": ""
-   },
-   "en": {
-    "title": "France moves up presidential election to avoid May 1st unrest",
     "desc": ""
    }
   }
