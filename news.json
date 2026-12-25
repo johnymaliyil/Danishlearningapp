@@ -1,16 +1,133 @@
 {
- "updated": "2026-12-25T11:33+00:00",
+ "updated": "2026-12-25T20:35+00:00",
  "items": [
   {
    "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/kvinde-fik-stjaalet-julemad-og-julegaver",
-   "date": "2026-12-25T11:29:35+00:00",
+   "link": "https://www.dr.dk/nyheder/seneste/udbrud-af-fugleinfluenza-kvart-million-kyllinger-skal-aflives-i-tyskland",
+   "date": "2026-12-25T20:31:53+00:00",
    "da": {
-    "title": "Kvinde fik stjålet julemad og julegaver",
+    "title": "Udbrud af fugleinfluenza: Kvart million kyllinger skal aflives i Tyskland",
     "desc": ""
    },
    "en": {
-    "title": "Woman had her Christmas food and presents stolen",
+    "title": "Avian influenza outbreak: A quarter of a million chickens to be culled in Germany",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/ny-regering-paa-cypern-gaar-ind-genforening",
+   "date": "2026-12-25T19:52:59+00:00",
+   "da": {
+    "title": "Ny regering på Cypern går ind for genforening",
+    "desc": ""
+   },
+   "en": {
+    "title": "New government in Cyprus advocates reunification",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/soloulykke-paa-sydfyn-bil-vaeltet-om-paa-taget",
+   "date": "2026-12-25T18:42:58+00:00",
+   "da": {
+    "title": "Soloulykke på Sydfyn: Bil væltet om på taget",
+    "desc": ""
+   },
+   "en": {
+    "title": "Single-vehicle accident on South Funen: Car overturned onto its roof",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/19-mast-ihjel-under-uddeling-af-mad-til-jul",
+   "date": "2026-12-25T17:47:08+00:00",
+   "da": {
+    "title": "19 mast ihjel under uddeling af mad til jul i Nigeria",
+    "desc": ""
+   },
+   "en": {
+    "title": "19 trampled to death while distributing food for Christmas in Nigeria",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/fejl-i-landbrugsstoetten-61-millioner-kroner",
+   "date": "2026-12-25T17:33:37+00:00",
+   "da": {
+    "title": "Der er fejl i landbrugsstøtten for 61 millioner - det kommer vandløb og vådområder til at betale for",
+    "desc": ""
+   },
+   "en": {
+    "title": "There are errors in agricultural subsidies amounting to 61 million – streams and wetlands will pay the price.",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/teleselskab-vi-ringer-mindre-til-jul-men-bruger-meget-mere-data",
+   "date": "2026-12-25T16:17:17+00:00",
+   "da": {
+    "title": "Teleselskab: Vi ringer mindre til jul, men bruger meget mere data",
+    "desc": ""
+   },
+   "en": {
+    "title": "Telecom company: We make fewer calls at Christmas, but use a lot more data",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/bakkens-tidligere-pjerrot-gennem-20-aar-er-doed",
+   "date": "2026-12-25T15:26:57+00:00",
+   "da": {
+    "title": "Bakkens tidligere Pjerrot gennem 20 år er død",
+    "desc": ""
+   },
+   "en": {
+    "title": "Bakken's former Pierrot, who held the role for 20 years, has passed away.",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/anklagemyndigheden-anker-dom-mod-chauffoerer",
+   "date": "2026-12-25T14:13:47+00:00",
+   "da": {
+    "title": "Anklagemyndigheden anker dom mod to chauffører",
+    "desc": ""
+   },
+   "en": {
+    "title": "The prosecution appeals the sentence against two drivers",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/sveriges-konge-opfordrer-svenskerne-til-mere-spontanitet",
+   "date": "2026-12-25T12:40:26+00:00",
+   "da": {
+    "title": "Sveriges konge opfordrer svenskerne til 'mere spontanitet'",
+    "desc": ""
+   },
+   "en": {
+    "title": "The King of Sweden calls on Swedes to be \"more spontaneous\"",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/dronning-camilla-misser-julegudstjeneste-paa-grund-af-sygdom",
+   "date": "2026-12-25T12:04:39+00:00",
+   "da": {
+    "title": "Dronning Camilla misser julegudstjeneste på grund af sygdom",
+    "desc": ""
+   },
+   "en": {
+    "title": "Queen Camilla misses Christmas service due to illness",
     "desc": ""
    }
   },
@@ -76,123 +193,6 @@
    },
    "en": {
     "title": "South Korea is investigating a possible data leak",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/politiet-efterlyser-83-aarig-kvinde-i-soroe",
-   "date": "2026-12-24T17:50:46+00:00",
-   "da": {
-    "title": "Politiet efterlyser 83-årig kvinde i Sorø",
-    "desc": ""
-   },
-   "en": {
-    "title": "Police are looking for an 83-year-old woman in Sorø",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/norsk-politi-stopper-julenisse-i-koerestol-paa-e6",
-   "date": "2026-12-24T17:36:08+00:00",
-   "da": {
-    "title": "Norsk politi stopper 'julenisse' i kørestol på E6",
-    "desc": ""
-   },
-   "en": {
-    "title": "Norwegian police stop 'Santa Claus' in a wheelchair on the E6",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/macron-giver-irans-praesident-roeffel-over-koele-og-frysediske",
-   "date": "2026-12-24T15:07:10+00:00",
-   "da": {
-    "title": "Macron giver Irans præsident røffel over køle- og frysediske",
-    "desc": ""
-   },
-   "en": {
-    "title": "Macron gives the Iranian president a scolding over refrigerated and frozen food counters",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/lynnedslag-draeber-seks-under-fodboldkamp-i-sydafrika",
-   "date": "2026-12-24T14:17:22+00:00",
-   "da": {
-    "title": "Lynnedslag dræber seks under fodboldkamp i Sydafrika",
-    "desc": ""
-   },
-   "en": {
-    "title": "Lightning strike kills six during soccer match in South Africa",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/bevaebnede-maend-paa-motorcykler-draeber-mindst-30-civile-i-burkina-faso",
-   "date": "2026-12-24T13:55:47+00:00",
-   "da": {
-    "title": "Bevæbnede mænd på motorcykler dræber mindst 30 civile i Burkina Faso",
-    "desc": ""
-   },
-   "en": {
-    "title": "Armed men on motorcycles kill at least 30 civilians in Burkina Faso",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/domstol-forbyder-salg-af-metas-smarte-briller",
-   "date": "2026-12-24T11:59:59+00:00",
-   "da": {
-    "title": "Domstol forbyder salg af Metas 'smarte' briller",
-    "desc": ""
-   },
-   "en": {
-    "title": "Court bans the sale of Meta's 'smart' glasses",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/27-draebt-i-mistaenkt-selvmordsangreb-i-pakistan",
-   "date": "2026-12-24T11:51:54+00:00",
-   "da": {
-    "title": "27 dræbt i mistænkt selvmordsangreb i Pakistan",
-    "desc": ""
-   },
-   "en": {
-    "title": "27 killed in suspected suicide attack in Pakistan",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/saunaer-ved-havnebad-i-aarhus-i-brand-torsdag-morgen",
-   "date": "2026-12-24T11:49:47+00:00",
-   "da": {
-    "title": "Saunaer ved havnebad i Aarhus i brand torsdag morgen",
-    "desc": ""
-   },
-   "en": {
-    "title": "Saunas at the Aarhus harbor bath on fire Thursday morning",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/stroemafbrydelser-flere-steder-i-hovedstadsomraadet",
-   "date": "2026-12-24T09:09:31+00:00",
-   "da": {
-    "title": "Strømafbrydelser flere steder i hovedstadsområdet",
-    "desc": ""
-   },
-   "en": {
-    "title": "Power outages in several locations in the metropolitan area",
     "desc": ""
    }
   }
