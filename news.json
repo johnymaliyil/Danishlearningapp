@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-26T10:59+00:00",
+ "updated": "2026-12-26T19:25+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/norsk-efterretningschef-vi-vil-sandsynligvis-se-et-farligere-rusland-naeste-aar",
+   "date": "2026-12-26T18:59:56+00:00",
+   "da": {
+    "title": "Norsk efterretningschef: Vi vil sandsynligvis se et farligere Rusland næste år",
+    "desc": ""
+   },
+   "en": null
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/mand-er-kommet-alvorligt-til-skade-paa-skib-i-esbjerg-havn",
+   "date": "2026-12-26T17:59:53+00:00",
+   "da": {
+    "title": "Mand er kommet alvorligt til skade på skib i Esbjerg Havn",
+    "desc": ""
+   },
+   "en": null
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/opfordring-efter-husbrand-opbevar-fyrvaerkeri-forsvarligt",
+   "date": "2026-12-26T16:58:37+00:00",
+   "da": {
+    "title": "Opfordring efter husbrand: Opbevar fyrværkeri forsvarligt",
+    "desc": ""
+   },
+   "en": null
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/20-meldes-draebt-i-ny-kaotisk-maduddeling-i-nigeria",
+   "date": "2026-12-26T14:35:46+00:00",
+   "da": {
+    "title": "20 meldes dræbt i ny kaotisk maduddeling i Nigeria",
+    "desc": ""
+   },
+   "en": null
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/mand-i-kritisk-tilstand-efter-skyderi-i-tysk-kurbad",
+   "date": "2026-12-26T12:54:50+00:00",
+   "da": {
+    "title": "Mand i kritisk tilstand efter skyderi i tysk kurbad",
+    "desc": ""
+   },
+   "en": null
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/boko-haram-har-draebt-56-soldater-i-tchad",
+   "date": "2026-12-26T12:43:30+00:00",
+   "da": {
+    "title": "Boko Haram har dræbt 56 soldater i Tchad",
+    "desc": ""
+   },
+   "en": null
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/over-7-000-er-doede-af-ebola-i-dr-congo",
+   "date": "2026-12-26T12:12:17+00:00",
+   "da": {
+    "title": "Over 7.000 er døde af ebola i DR Congo",
+    "desc": ""
+   },
+   "en": null
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/udbrud-af-fugleinfluenza-kvart-million-kyllinger-skal-aflives-i-tyskland",
@@ -102,97 +172,6 @@
    },
    "en": {
     "title": "The prosecution appeals the sentence against two drivers",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/sveriges-konge-opfordrer-svenskerne-til-mere-spontanitet",
-   "date": "2026-12-25T12:40:26+00:00",
-   "da": {
-    "title": "Sveriges konge opfordrer svenskerne til 'mere spontanitet'",
-    "desc": ""
-   },
-   "en": {
-    "title": "The King of Sweden calls on Swedes to be \"more spontaneous\"",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/dronning-camilla-misser-julegudstjeneste-paa-grund-af-sygdom",
-   "date": "2026-12-25T12:04:39+00:00",
-   "da": {
-    "title": "Dronning Camilla misser julegudstjeneste på grund af sygdom",
-    "desc": ""
-   },
-   "en": {
-    "title": "Queen Camilla misses Christmas service due to illness",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/soestrene-grene-er-blevet-hacket",
-   "date": "2026-12-25T11:11:00+00:00",
-   "da": {
-    "title": "Søstrene Grene advarer kunder efter sikkerhedsbrud",
-    "desc": ""
-   },
-   "en": {
-    "title": "Søstrene Grene warns customers following a security breach",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/faerre-skyderier-i-sverige",
-   "date": "2026-12-25T10:17:57+00:00",
-   "da": {
-    "title": "Færre skyderier i Sverige",
-    "desc": ""
-   },
-   "en": {
-    "title": "Fewer shootings in Sweden",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/ild-i-juletrae-beboere-i-hobro-evakueres",
-   "date": "2026-12-25T09:03:01+00:00",
-   "da": {
-    "title": "Ild i juletræ: Beboere i Hobro evakueres",
-    "desc": ""
-   },
-   "en": {
-    "title": "Christmas tree fire: Residents of Hobro evacuated",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/mand-koert-ihjel-ved-ranum-bilist-er-anholdt",
-   "date": "2026-12-25T08:58:42+00:00",
-   "da": {
-    "title": "Mand kørt ihjel ved Ranum - bilist er anholdt",
-    "desc": ""
-   },
-   "en": {
-    "title": "Man killed in Ranum – driver arrested",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/sydkorea-undersoeger-muligt-datalaek",
-   "date": "2026-12-25T07:13:02+00:00",
-   "da": {
-    "title": "Sydkorea undersøger muligt datalæk",
-    "desc": ""
-   },
-   "en": {
-    "title": "South Korea is investigating a possible data leak",
     "desc": ""
    }
   }
