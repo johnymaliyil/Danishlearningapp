@@ -1,6 +1,71 @@
 {
- "updated": "2026-12-27T11:11+00:00",
+ "updated": "2026-12-27T19:49+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/12-doede-i-laviner-og-jordskred-i-himalaya",
+   "date": "2026-12-27T18:07:12+00:00",
+   "da": {
+    "title": "12 døde i laviner og jordskred i Himalaya",
+    "desc": ""
+   },
+   "en": {
+    "title": "12 dead in avalanches and landslides in the Himalayas",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/kendt-stormagasin-i-paris-lukker-efter-170-aar",
+   "date": "2026-12-27T17:02:23+00:00",
+   "da": {
+    "title": "Kendt stormagasin i Paris lukker efter 170 år",
+    "desc": ""
+   },
+   "en": {
+    "title": "Well-known Paris department store closes after 170 years",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/kvinder-draebt-af-missilrester-i-riyadh",
+   "date": "2026-12-27T15:06:51+00:00",
+   "da": {
+    "title": "To kvinder dræbt af missilrester i Riyadh",
+    "desc": ""
+   },
+   "en": {
+    "title": "Two women killed by missile debris in Riyadh",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/bauhaus-advarer-kunder-efter-datalaek",
+   "date": "2026-12-27T12:40:58+00:00",
+   "da": {
+    "title": "Bauhaus advarer kunder efter datalæk",
+    "desc": ""
+   },
+   "en": {
+    "title": "Bauhaus warns customers following data breach",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/nyt-motionsfradrag-kraever-ekstra-ressourcer-i-skattestyrelsen",
+   "date": "2026-12-27T12:10:15+00:00",
+   "da": {
+    "title": "Nyt motionsfradrag kræver ekstra ressourcer i Skattestyrelsen",
+    "desc": ""
+   },
+   "en": {
+    "title": "New exercise deduction requires additional resources at the Danish Tax Agency",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/14-000-er-blevet-smittet-med-ebola-i-dr-congo-halvdelen-er-doede",
@@ -19,11 +84,11 @@
    "link": "https://www.dr.dk/nyheder/seneste/mindst-ni-draebt-i-kaos-ved-koncert-i-cameroun",
    "date": "2026-12-27T08:08:22+00:00",
    "da": {
-    "title": "Mindst ni dræbt i kaos ved koncert i Cameroun",
+    "title": "Mindst 21 dræbt i kaos ved koncert i Cameroun",
     "desc": ""
    },
    "en": {
-    "title": "At least nine killed in chaos at concert in Cameroon",
+    "title": "At least 21 killed in chaos at concert in Cameroon",
     "desc": ""
    }
   },
@@ -128,71 +193,6 @@
    },
    "en": {
     "title": "Appeal following house fire: Store fireworks safely",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/20-meldes-draebt-i-ny-kaotisk-maduddeling-i-nigeria",
-   "date": "2026-12-26T14:35:46+00:00",
-   "da": {
-    "title": "20 meldes dræbt i ny kaotisk maduddeling i Nigeria",
-    "desc": ""
-   },
-   "en": {
-    "title": "20 reported killed in new chaotic food distribution in Nigeria",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/mand-i-kritisk-tilstand-efter-skyderi-i-tysk-kurbad",
-   "date": "2026-12-26T12:54:50+00:00",
-   "da": {
-    "title": "Mand i kritisk tilstand efter skyderi i tysk kurbad",
-    "desc": ""
-   },
-   "en": {
-    "title": "Man in critical condition after shooting at German spa",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/boko-haram-har-draebt-56-soldater-i-tchad",
-   "date": "2026-12-26T12:43:30+00:00",
-   "da": {
-    "title": "Boko Haram har dræbt 56 soldater i Tchad",
-    "desc": ""
-   },
-   "en": {
-    "title": "Boko Haram has killed 56 soldiers in Chad",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/over-7-000-er-doede-af-ebola-i-dr-congo",
-   "date": "2026-12-26T12:12:17+00:00",
-   "da": {
-    "title": "Over 7.000 er døde af ebola i DR Congo",
-    "desc": ""
-   },
-   "en": {
-    "title": "Over 7,000 have died from Ebola in the Democratic Republic of the Congo",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/udbrud-af-fugleinfluenza-kvart-million-kyllinger-skal-aflives-i-tyskland",
-   "date": "2026-12-25T20:31:53+00:00",
-   "da": {
-    "title": "Udbrud af fugleinfluenza: Kvart million kyllinger skal aflives i Tyskland",
-    "desc": ""
-   },
-   "en": {
-    "title": "Avian influenza outbreak: A quarter of a million chickens to be culled in Germany",
     "desc": ""
    }
   }
