@@ -1,6 +1,97 @@
 {
- "updated": "2026-12-26T19:25+00:00",
+ "updated": "2026-12-27T11:11+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/14-000-er-blevet-smittet-med-ebola-i-dr-congo-halvdelen-er-doede",
+   "date": "2026-12-27T10:20:58+00:00",
+   "da": {
+    "title": "14.000 er blevet smittet med ebola i DR Congo - halvdelen er døde",
+    "desc": ""
+   },
+   "en": {
+    "title": "14,000 have been infected with Ebola in the Democratic Republic of the Congo – half have died.",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/mindst-ni-draebt-i-kaos-ved-koncert-i-cameroun",
+   "date": "2026-12-27T08:08:22+00:00",
+   "da": {
+    "title": "Mindst ni dræbt i kaos ved koncert i Cameroun",
+    "desc": ""
+   },
+   "en": {
+    "title": "At least nine killed in chaos at concert in Cameroon",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/dansker-aabner-nhl-mestrenes-maalfest",
+   "date": "2026-12-27T07:32:46+00:00",
+   "da": {
+    "title": "Dansker åbner NHL-mestrenes målfest",
+    "desc": ""
+   },
+   "en": {
+    "title": "Danish player opens the NHL champions' goal-scoring party",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/draebt-i-skyderi-i-stockholm",
+   "date": "2026-12-27T07:26:31+00:00",
+   "da": {
+    "title": "To dræbt i skyderi i Stockholm",
+    "desc": ""
+   },
+   "en": {
+    "title": "Two killed in shooting in Stockholm",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/israelsk-militaer-varsler-evakueringer-i-libanon",
+   "date": "2026-12-27T07:06:07+00:00",
+   "da": {
+    "title": "Israelsk militær varsler evakueringer i Libanon",
+    "desc": ""
+   },
+   "en": {
+    "title": "The Israeli military announces evacuations in Lebanon",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13105434#liveblog-embed",
+   "date": "2026-12-26T22:33:14+00:00",
+   "da": {
+    "title": "City-træner vil 'hvile' Donarumma efter gentagne fejl",
+    "desc": ""
+   },
+   "en": {
+    "title": "City coach to 'rest' Donnarumma after repeated mistakes",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13105360#liveblog-embed",
+   "date": "2026-12-26T22:02:45+00:00",
+   "da": {
+    "title": "Haaland scorer nok engang og sikrer vigtig City-sejr trods nyt stort målmandskoks",
+    "desc": ""
+   },
+   "en": {
+    "title": "Haaland scores again and secures an important City victory despite another major goalkeeper blunder.",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/norsk-efterretningschef-vi-vil-sandsynligvis-se-et-farligere-rusland-naeste-aar",
@@ -9,7 +100,10 @@
     "title": "Norsk efterretningschef: Vi vil sandsynligvis se et farligere Rusland næste år",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Norwegian Intelligence Chief: We will likely see a more dangerous Russia next year",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -19,7 +113,10 @@
     "title": "Mand er kommet alvorligt til skade på skib i Esbjerg Havn",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Man seriously injured on ship in Esbjerg Harbor",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -29,7 +126,10 @@
     "title": "Opfordring efter husbrand: Opbevar fyrværkeri forsvarligt",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Appeal following house fire: Store fireworks safely",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -39,7 +139,10 @@
     "title": "20 meldes dræbt i ny kaotisk maduddeling i Nigeria",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "20 reported killed in new chaotic food distribution in Nigeria",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -49,7 +152,10 @@
     "title": "Mand i kritisk tilstand efter skyderi i tysk kurbad",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Man in critical condition after shooting at German spa",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -59,7 +165,10 @@
     "title": "Boko Haram har dræbt 56 soldater i Tchad",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Boko Haram has killed 56 soldiers in Chad",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -69,7 +178,10 @@
     "title": "Over 7.000 er døde af ebola i DR Congo",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Over 7,000 have died from Ebola in the Democratic Republic of the Congo",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -81,97 +193,6 @@
    },
    "en": {
     "title": "Avian influenza outbreak: A quarter of a million chickens to be culled in Germany",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/ny-regering-paa-cypern-gaar-ind-genforening",
-   "date": "2026-12-25T19:52:59+00:00",
-   "da": {
-    "title": "Ny regering på Cypern går ind for genforening",
-    "desc": ""
-   },
-   "en": {
-    "title": "New government in Cyprus advocates reunification",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/soloulykke-paa-sydfyn-bil-vaeltet-om-paa-taget",
-   "date": "2026-12-25T18:42:58+00:00",
-   "da": {
-    "title": "Soloulykke på Sydfyn: Bil væltet om på taget",
-    "desc": ""
-   },
-   "en": {
-    "title": "Single-vehicle accident on South Funen: Car overturned onto its roof",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/19-mast-ihjel-under-uddeling-af-mad-til-jul",
-   "date": "2026-12-25T17:47:08+00:00",
-   "da": {
-    "title": "19 mast ihjel under uddeling af mad til jul i Nigeria",
-    "desc": ""
-   },
-   "en": {
-    "title": "19 trampled to death while distributing food for Christmas in Nigeria",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/fejl-i-landbrugsstoetten-61-millioner-kroner",
-   "date": "2026-12-25T17:33:37+00:00",
-   "da": {
-    "title": "Der er fejl i landbrugsstøtten for 61 millioner - det kommer vandløb og vådområder til at betale for",
-    "desc": ""
-   },
-   "en": {
-    "title": "There are errors in agricultural subsidies amounting to 61 million – streams and wetlands will pay the price.",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/teleselskab-vi-ringer-mindre-til-jul-men-bruger-meget-mere-data",
-   "date": "2026-12-25T16:17:17+00:00",
-   "da": {
-    "title": "Teleselskab: Vi ringer mindre til jul, men bruger meget mere data",
-    "desc": ""
-   },
-   "en": {
-    "title": "Telecom company: We make fewer calls at Christmas, but use a lot more data",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/bakkens-tidligere-pjerrot-gennem-20-aar-er-doed",
-   "date": "2026-12-25T15:26:57+00:00",
-   "da": {
-    "title": "Bakkens tidligere Pjerrot gennem 20 år er død",
-    "desc": ""
-   },
-   "en": {
-    "title": "Bakken's former Pierrot, who held the role for 20 years, has passed away.",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/anklagemyndigheden-anker-dom-mod-chauffoerer",
-   "date": "2026-12-25T14:13:47+00:00",
-   "da": {
-    "title": "Anklagemyndigheden anker dom mod to chauffører",
-    "desc": ""
-   },
-   "en": {
-    "title": "The prosecution appeals the sentence against two drivers",
     "desc": ""
    }
   }
