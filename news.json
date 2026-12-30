@@ -1,6 +1,136 @@
 {
- "updated": "2026-12-29T12:35+00:00",
+ "updated": "2026-12-30T11:54+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/emiraterne-stiller-pilot-retten-i-sag-om-flykapring",
+   "date": "2026-12-30T10:40:19+00:00",
+   "da": {
+    "title": "Emiraterne stiller pilot for retten i sag om flykapring",
+    "desc": ""
+   },
+   "en": {
+    "title": "The Emirates is prosecuting a pilot in a hijacking case.",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/luksusbutikker-er-lukket-i-koebenhavns-lufthavn",
+   "date": "2026-12-30T07:53:15+00:00",
+   "da": {
+    "title": "Luksusbutikker er lukket i Københavns Lufthavn",
+    "desc": ""
+   },
+   "en": {
+    "title": "Luxury stores are closed at Copenhagen Airport",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/medarbejder-sat-til-vogte-over-koebenhavns-zoo-nytaarsaften",
+   "date": "2026-12-30T06:50:06+00:00",
+   "da": {
+    "title": "Medarbejder sat til at vogte over Københavns Zoo nytårsaften",
+    "desc": ""
+   },
+   "en": {
+    "title": "Employee assigned to watch over Copenhagen Zoo on New Year's Eve",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/astronauter-faerdige-med-reparation-paa-rumstation",
+   "date": "2026-12-30T06:06:29+00:00",
+   "da": {
+    "title": "Astronauter færdige med reparation på rumstation",
+    "desc": ""
+   },
+   "en": {
+    "title": "Astronauts complete repairs on space station",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/apoteker-og-matas-stopper-salg-af-oejendraaber-med-pfas-stof",
+   "date": "2026-12-29T19:31:31+00:00",
+   "da": {
+    "title": "Apoteker og Matas stopper salg af øjendråber med PFAS-stof",
+    "desc": ""
+   },
+   "en": {
+    "title": "Pharmacies and Matas stop selling eye drops containing PFAS substances",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/anholdt-opbevare-over-1-000-kanonslag-og-krysantemumbomber-i-varebil",
+   "date": "2026-12-29T17:34:26+00:00",
+   "da": {
+    "title": "Anholdt for at opbevare over 1.000 kanonslag og krysantemumbomber i varebil",
+    "desc": ""
+   },
+   "en": {
+    "title": "Arrested for possessing over 1,000 firecrackers and chrysanthemum bombs in a van",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/stoerre-tyveri-af-ladekabler-i-nordjylland",
+   "date": "2026-12-29T16:36:57+00:00",
+   "da": {
+    "title": "Større tyveri af ladekabler i Nordjylland",
+    "desc": ""
+   },
+   "en": {
+    "title": "Major theft of charging cables in North Jutland",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/trump-1-400-krigsfanger-bliver-udvekslet-inden-nytaar",
+   "date": "2026-12-29T14:59:31+00:00",
+   "da": {
+    "title": "Trump: 1.400 krigsfanger bliver udvekslet inden nytår",
+    "desc": ""
+   },
+   "en": {
+    "title": "Trump: 1,400 prisoners of war will be exchanged before New Year's",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/systemkritiker-meldes-tilbageholdt-i-cuba-efter-usa-s-angreb",
+   "date": "2026-12-29T14:58:31+00:00",
+   "da": {
+    "title": "Systemkritiker meldes tilbageholdt i Cuba efter USA's angreb",
+    "desc": ""
+   },
+   "en": {
+    "title": "System critic reported detained in Cuba following U.S. attack",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/spaniens-konge-udpeger-formelt-feijoo-som-premierministerkandidat",
+   "date": "2026-12-29T14:34:34+00:00",
+   "da": {
+    "title": "Spaniens konge udpeger formelt Feijóo som premierministerkandidat",
+    "desc": ""
+   },
+   "en": {
+    "title": "Spain's King formally appoints Feijóo as Prime Minister candidate",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/dsb-lukker-billetautomater-over-nytaar",
@@ -9,7 +139,10 @@
     "title": "DSB lukker billetautomater over nytår",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "DSB to close ticket machines over New Year's",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -19,7 +152,10 @@
     "title": "Kosmetiktyv rev vagt i skægget",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Cosmetics thief pulled a guard's beard",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -29,7 +165,10 @@
     "title": "Finland anskaffer nyt radarsystem",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Finland acquires new radar system",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -39,7 +178,10 @@
     "title": "Politi overvåger igen torv i Aarhus til nytår",
     "desc": ""
    },
-   "en": null
+   "en": {
+    "title": "Police to monitor Aarhus squares again on New Year's Eve",
+    "desc": ""
+   }
   },
   {
    "source": "DR",
@@ -49,135 +191,8 @@
     "title": "Mand er fløjet til hospital efter knivstikkeri i park i Skive",
     "desc": ""
    },
-   "en": null
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/svinevalg-kom-bag-paa-mette-frederiksen",
-   "date": "2026-12-28T20:15:58+00:00",
-   "da": {
-    "title": "'Svinevalg' kom bag på Mette Frederiksen",
-    "desc": ""
-   },
    "en": {
-    "title": "'Pig election' took Mette Frederiksen by surprise",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/arbejder-natten-igennem-i-kollapset-bygning-i-tyskland",
-   "date": "2026-12-28T18:48:36+00:00",
-   "da": {
-    "title": "Arbejder natten igennem i kollapset bygning i Tyskland",
-    "desc": ""
-   },
-   "en": {
-    "title": "Working through the night in the collapsed building in Germany",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/slovakiets-premierminister-opfordrer-putin-til-flere-vaabenhviler",
-   "date": "2026-12-28T17:33:54+00:00",
-   "da": {
-    "title": "Slovakiets premierminister opfordrer Putin til flere våbenhviler",
-    "desc": ""
-   },
-   "en": {
-    "title": "Slovakia's Prime Minister calls on Putin for more ceasefires",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/sporten/seneste-sport/magnus-carlsen-misser-guldet-ved-vm-i-hurtigskak",
-   "date": "2026-12-28T17:31:41+00:00",
-   "da": {
-    "title": "Magnus Carlsen misser guldet ved VM i hurtigskak",
-    "desc": ""
-   },
-   "en": {
-    "title": "Magnus Carlsen misses out on gold at the Rapid Chess World Championship",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/kaelderbrand-i-broenshoej-er-muligvis-paasat",
-   "date": "2026-12-28T16:40:41+00:00",
-   "da": {
-    "title": "Kælderbrand i Brønshøj er muligvis påsat",
-    "desc": ""
-   },
-   "en": {
-    "title": "Basement fire in Brønshøj may have been arson",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/fem-maend-varetaegtsfaengslet-stor-maengde-opioid-piller",
-   "date": "2026-12-28T16:15:13+00:00",
-   "da": {
-    "title": "Fem mænd varetægtsfængslet for stor mængde opioid-piller",
-    "desc": ""
-   },
-   "en": {
-    "title": "Five men remanded in custody for a large quantity of opioid pills",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/25-aarig-varetaegtsfaengslet-efter-trusler",
-   "date": "2026-12-28T14:39:11+00:00",
-   "da": {
-    "title": "25-årig varetægtsfængslet efter trusler",
-    "desc": ""
-   },
-   "en": {
-    "title": "25-year-old remanded in custody following threats",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/rema-1000-og-netto-tilbagekalder-groenne-boenner",
-   "date": "2026-12-28T14:11:21+00:00",
-   "da": {
-    "title": "Rema 1000 og Netto tilbagekalder grønne bønner",
-    "desc": ""
-   },
-   "en": {
-    "title": "Rema 1000 and Netto recall green beans",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/31-aarig-mand-tiltalt-drab-paa-77-aarig",
-   "date": "2026-12-28T12:43:12+00:00",
-   "da": {
-    "title": "31-årig mand tiltalt for drab på 77-årig",
-    "desc": ""
-   },
-   "en": {
-    "title": "31-year-old man charged with the murder of a 77-year-old",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/fem-mister-koerekortet-i-op-til-ti-aar-efter-kap-og-vaeddekoersel",
-   "date": "2026-12-28T12:23:10+00:00",
-   "da": {
-    "title": "Fem mister kørekortet i op til ti år efter kap- og væddekørsel",
-    "desc": ""
-   },
-   "en": {
-    "title": "Five people lose their driver's licenses for up to ten years following a drag race and reckless driving incident.",
+    "title": "Man flown to hospital after stabbing in Skive park",
     "desc": ""
    }
   }
