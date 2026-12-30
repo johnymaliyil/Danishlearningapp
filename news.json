@@ -1,6 +1,97 @@
 {
- "updated": "2026-12-30T11:54+00:00",
+ "updated": "2026-12-30T21:25+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/mindst-4-400-migranter-er-doede-eller-forsvundet-til-soes-i-aar",
+   "date": "2026-12-30T19:34:39+00:00",
+   "da": {
+    "title": "Mindst 4.400 migranter er døde eller forsvundet til søs i år",
+    "desc": ""
+   },
+   "en": {
+    "title": "At least 4,400 migrants have died or disappeared at sea this year",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/faerdselsuheld-forstyrrer-togtrafikken-mellem-varde-og-nr-nebel",
+   "date": "2026-12-30T18:12:12+00:00",
+   "da": {
+    "title": "Nu kører der igen tog mellem Varde og Nr. Nebel",
+    "desc": ""
+   },
+   "en": {
+    "title": "Trains are now running again between Varde and Nr. Nebel",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/seneste-sport/magnus-carlsen-vinder-vm-i-lynskak-tiende-gang",
+   "date": "2026-12-30T17:52:41+00:00",
+   "da": {
+    "title": "Magnus Carlsen vinder VM i lynskak for tiende gang",
+    "desc": ""
+   },
+   "en": {
+    "title": "Magnus Carlsen wins the Blitz Chess World Championship for the tenth time",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/stoerre-maengde-ulovligt-fyrvaerkeri-beslaglagt-i-toender",
+   "date": "2026-12-30T16:45:08+00:00",
+   "da": {
+    "title": "Større mængde ulovligt fyrværkeri beslaglagt i Tønder",
+    "desc": ""
+   },
+   "en": {
+    "title": "Large quantity of illegal fireworks seized in Tønder",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/houthi-ministerium-melder-om-12-draebte-i-saudisk-angreb",
+   "date": "2026-12-30T15:40:25+00:00",
+   "da": {
+    "title": "Houthi-ministerium melder om 12 dræbte i saudisk angreb",
+    "desc": ""
+   },
+   "en": {
+    "title": "Houthi ministry reports 12 killed in Saudi attack",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/mand-idoemt-retspsykiatrisk-behandling-trusler-ved-svensk-kongeslot",
+   "date": "2026-12-30T14:53:40+00:00",
+   "da": {
+    "title": "Mand idømt retspsykiatrisk behandling for trusler ved svensk kongeslot",
+    "desc": ""
+   },
+   "en": {
+    "title": "Man sentenced to forensic psychiatric treatment for threats at Swedish royal palace",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/lavalamper-tilbagekaldes",
+   "date": "2026-12-30T13:42:41+00:00",
+   "da": {
+    "title": "Lavalamper tilbagekaldes",
+    "desc": ""
+   },
+   "en": {
+    "title": "Lava lamps recalled",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/emiraterne-stiller-pilot-retten-i-sag-om-flykapring",
@@ -102,97 +193,6 @@
    },
    "en": {
     "title": "Trump: 1,400 prisoners of war will be exchanged before New Year's",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/systemkritiker-meldes-tilbageholdt-i-cuba-efter-usa-s-angreb",
-   "date": "2026-12-29T14:58:31+00:00",
-   "da": {
-    "title": "Systemkritiker meldes tilbageholdt i Cuba efter USA's angreb",
-    "desc": ""
-   },
-   "en": {
-    "title": "System critic reported detained in Cuba following U.S. attack",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/spaniens-konge-udpeger-formelt-feijoo-som-premierministerkandidat",
-   "date": "2026-12-29T14:34:34+00:00",
-   "da": {
-    "title": "Spaniens konge udpeger formelt Feijóo som premierministerkandidat",
-    "desc": ""
-   },
-   "en": {
-    "title": "Spain's King formally appoints Feijóo as Prime Minister candidate",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/dsb-lukker-billetautomater-over-nytaar",
-   "date": "2026-12-29T10:19:41+00:00",
-   "da": {
-    "title": "DSB lukker billetautomater over nytår",
-    "desc": ""
-   },
-   "en": {
-    "title": "DSB to close ticket machines over New Year's",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/kosmetiktyv-rev-vagt-i-skaegget",
-   "date": "2026-12-29T08:58:53+00:00",
-   "da": {
-    "title": "Kosmetiktyv rev vagt i skægget",
-    "desc": ""
-   },
-   "en": {
-    "title": "Cosmetics thief pulled a guard's beard",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/finland-anskaffer-nyt-radarsystem",
-   "date": "2026-12-29T08:23:30+00:00",
-   "da": {
-    "title": "Finland anskaffer nyt radarsystem",
-    "desc": ""
-   },
-   "en": {
-    "title": "Finland acquires new radar system",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/politi-overvaager-igen-torv-i-aarhus-til-nytaar",
-   "date": "2026-12-29T08:03:08+00:00",
-   "da": {
-    "title": "Politi overvåger igen torv i Aarhus til nytår",
-    "desc": ""
-   },
-   "en": {
-    "title": "Police to monitor Aarhus squares again on New Year's Eve",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/mand-er-floejet-til-hospital-efter-knivstikkeri-i-park-i-skive",
-   "date": "2026-12-29T00:46:04+00:00",
-   "da": {
-    "title": "Mand er fløjet til hospital efter knivstikkeri i park i Skive",
-    "desc": ""
-   },
-   "en": {
-    "title": "Man flown to hospital after stabbing in Skive park",
     "desc": ""
    }
   }
