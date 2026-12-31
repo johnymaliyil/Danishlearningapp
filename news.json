@@ -1,6 +1,71 @@
 {
- "updated": "2026-12-31T12:22+00:00",
+ "updated": "2026-12-31T21:24+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/kvinde-i-80-erne-doed-i-lejlighedsbrand-i-risskov",
+   "date": "2026-12-31T21:10:33+00:00",
+   "da": {
+    "title": "Kvinde i 80'erne død i lejlighedsbrand i Risskov",
+    "desc": ""
+   },
+   "en": {
+    "title": "Woman in her 80s dies in apartment fire in Risskov",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/mette-frederiksen-reagerer-paa-krudtkrig-i-odense",
+   "date": "2026-12-31T17:10:20+00:00",
+   "da": {
+    "title": "Mette Frederiksen reagerer på 'krudtkrig' i Odense",
+    "desc": ""
+   },
+   "en": {
+    "title": "Mette Frederiksen responds to the 'fireworks war' in Odense",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/mindst-65-menes-vaere-doede-efter-lavine-i-indisk-landsby",
+   "date": "2026-12-31T16:09:56+00:00",
+   "da": {
+    "title": "Mindst 65 menes at være døde efter lavine i indisk landsby",
+    "desc": ""
+   },
+   "en": {
+    "title": "At least 65 people are believed to have died following an avalanche in an Indian village",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/usa-forbyder-salg-af-kinesiske-biler",
+   "date": "2026-12-31T13:52:58+00:00",
+   "da": {
+    "title": "USA forbyder salg af kinesiske biler",
+    "desc": ""
+   },
+   "en": {
+    "title": "The United States bans the sale of Chinese cars",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/guccis-moderselskab-smed-157-000-luksustasker-og-sko-ud-paa-et-aar",
+   "date": "2026-12-31T13:31:27+00:00",
+   "da": {
+    "title": "Guccis moderselskab smed 157.000 luksustasker og sko ud på ét år",
+    "desc": ""
+   },
+   "en": {
+    "title": "Gucci's parent company threw away 157,000 luxury bags and shoes in one year",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/870-krysantemumbomber-beslaglagt",
@@ -128,71 +193,6 @@
    },
    "en": {
     "title": "At least 4,400 migrants have died or disappeared at sea this year",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/faerdselsuheld-forstyrrer-togtrafikken-mellem-varde-og-nr-nebel",
-   "date": "2026-12-30T18:12:12+00:00",
-   "da": {
-    "title": "Nu kører der igen tog mellem Varde og Nr. Nebel",
-    "desc": ""
-   },
-   "en": {
-    "title": "Trains are now running again between Varde and Nr. Nebel",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/sporten/seneste-sport/magnus-carlsen-vinder-vm-i-lynskak-tiende-gang",
-   "date": "2026-12-30T17:52:41+00:00",
-   "da": {
-    "title": "Magnus Carlsen vinder VM i lynskak for tiende gang",
-    "desc": ""
-   },
-   "en": {
-    "title": "Magnus Carlsen wins the Blitz Chess World Championship for the tenth time",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/stoerre-maengde-ulovligt-fyrvaerkeri-beslaglagt-i-toender",
-   "date": "2026-12-30T16:45:08+00:00",
-   "da": {
-    "title": "Større mængde ulovligt fyrværkeri beslaglagt i Tønder",
-    "desc": ""
-   },
-   "en": {
-    "title": "Large quantity of illegal fireworks seized in Tønder",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/houthi-ministerium-melder-om-12-draebte-i-saudisk-angreb",
-   "date": "2026-12-30T15:40:25+00:00",
-   "da": {
-    "title": "Houthi-ministerium melder om 12 dræbte i saudisk angreb",
-    "desc": ""
-   },
-   "en": {
-    "title": "Houthi ministry reports 12 killed in Saudi attack",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/mand-idoemt-retspsykiatrisk-behandling-trusler-ved-svensk-kongeslot",
-   "date": "2026-12-30T14:53:40+00:00",
-   "da": {
-    "title": "Mand idømt retspsykiatrisk behandling for trusler ved svensk kongeslot",
-    "desc": ""
-   },
-   "en": {
-    "title": "Man sentenced to forensic psychiatric treatment for threats at Swedish royal palace",
     "desc": ""
    }
   }
