@@ -1,6 +1,123 @@
 {
- "updated": "2026-12-30T21:25+00:00",
+ "updated": "2026-12-31T12:22+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/870-krysantemumbomber-beslaglagt",
+   "date": "2026-12-31T11:14:00+00:00",
+   "da": {
+    "title": "870 krysantemumbomber beslaglagt",
+    "desc": ""
+   },
+   "en": {
+    "title": "870 chrysanthemum bombs seized",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/omfattende-bilbrand-flere-biler-udbraendt",
+   "date": "2026-12-31T09:18:27+00:00",
+   "da": {
+    "title": "Omfattende brand: Flere biler udbrændt",
+    "desc": ""
+   },
+   "en": {
+    "title": "Major fire: Several cars burned out",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/mindst-23-er-draebt-i-busulykke-i-tyrkiet",
+   "date": "2026-12-31T06:00:39+00:00",
+   "da": {
+    "title": "Mindst 23 er dræbt i busulykke i Tyrkiet",
+    "desc": ""
+   },
+   "en": {
+    "title": "At least 23 people killed in bus accident in Turkey",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/politiet-kommer-med-opfordring-det-er-ikke-fyrvaerkeri",
+   "date": "2026-12-31T05:17:46+00:00",
+   "da": {
+    "title": "Politiet kommer med opfordring: Det er IKKE fyrværkeri",
+    "desc": ""
+   },
+   "en": {
+    "title": "Police issue a warning: These are NOT fireworks",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/putin-og-xi-oensker-hinanden-godt-nytaar-og-vil-styrke-forholdet-i-2027",
+   "date": "2026-12-31T03:17:56+00:00",
+   "da": {
+    "title": "Putin og Xi ønsker hinanden godt nytår og vil styrke forholdet i 2027",
+    "desc": ""
+   },
+   "en": {
+    "title": "Putin and Xi wish each other a Happy New Year and plan to strengthen their relationship in 2027",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/mindst-37-doede-under-ekstrem-hedeboelge-med-op-til-55-grader-i-argentina",
+   "date": "2026-12-31T00:56:59+00:00",
+   "da": {
+    "title": "Mindst 37 døde under ekstrem hedebølge med op til 55 grader i Argentina",
+    "desc": ""
+   },
+   "en": {
+    "title": "At least 37 people died during an extreme heatwave with temperatures reaching 55 degrees Celsius in Argentina",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/techgiganter-lider-nederlag-i-kamp-mod-lov-om-boerns-brug-af-sociale-medier",
+   "date": "2026-12-30T22:56:14+00:00",
+   "da": {
+    "title": "Techgiganter lider nederlag i kamp mod lov om børns brug af sociale medier",
+    "desc": ""
+   },
+   "en": {
+    "title": "Tech giants defeated in the fight against the law on children's use of social media",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13130018#liveblog-embed",
+   "date": "2026-12-30T22:18:12+00:00",
+   "da": {
+    "title": "Rødt kort kickstarter Liverpool-comeback, der ender i stor sejr",
+    "desc": ""
+   },
+   "en": {
+    "title": "Red card kickstarts Liverpool's comeback, which ends in a resounding victory",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13129790#liveblog-embed",
+   "date": "2026-12-30T21:35:48+00:00",
+   "da": {
+    "title": "Crystal Palace skuffer på hjemmebane",
+    "desc": ""
+   },
+   "en": {
+    "title": "Crystal Palace disappoints at home",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/mindst-4-400-migranter-er-doede-eller-forsvundet-til-soes-i-aar",
@@ -76,123 +193,6 @@
    },
    "en": {
     "title": "Man sentenced to forensic psychiatric treatment for threats at Swedish royal palace",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/lavalamper-tilbagekaldes",
-   "date": "2026-12-30T13:42:41+00:00",
-   "da": {
-    "title": "Lavalamper tilbagekaldes",
-    "desc": ""
-   },
-   "en": {
-    "title": "Lava lamps recalled",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/emiraterne-stiller-pilot-retten-i-sag-om-flykapring",
-   "date": "2026-12-30T10:40:19+00:00",
-   "da": {
-    "title": "Emiraterne stiller pilot for retten i sag om flykapring",
-    "desc": ""
-   },
-   "en": {
-    "title": "The Emirates is prosecuting a pilot in a hijacking case.",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/luksusbutikker-er-lukket-i-koebenhavns-lufthavn",
-   "date": "2026-12-30T07:53:15+00:00",
-   "da": {
-    "title": "Luksusbutikker er lukket i Københavns Lufthavn",
-    "desc": ""
-   },
-   "en": {
-    "title": "Luxury stores are closed at Copenhagen Airport",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/medarbejder-sat-til-vogte-over-koebenhavns-zoo-nytaarsaften",
-   "date": "2026-12-30T06:50:06+00:00",
-   "da": {
-    "title": "Medarbejder sat til at vogte over Københavns Zoo nytårsaften",
-    "desc": ""
-   },
-   "en": {
-    "title": "Employee assigned to watch over Copenhagen Zoo on New Year's Eve",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/astronauter-faerdige-med-reparation-paa-rumstation",
-   "date": "2026-12-30T06:06:29+00:00",
-   "da": {
-    "title": "Astronauter færdige med reparation på rumstation",
-    "desc": ""
-   },
-   "en": {
-    "title": "Astronauts complete repairs on space station",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/apoteker-og-matas-stopper-salg-af-oejendraaber-med-pfas-stof",
-   "date": "2026-12-29T19:31:31+00:00",
-   "da": {
-    "title": "Apoteker og Matas stopper salg af øjendråber med PFAS-stof",
-    "desc": ""
-   },
-   "en": {
-    "title": "Pharmacies and Matas stop selling eye drops containing PFAS substances",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/anholdt-opbevare-over-1-000-kanonslag-og-krysantemumbomber-i-varebil",
-   "date": "2026-12-29T17:34:26+00:00",
-   "da": {
-    "title": "Anholdt for at opbevare over 1.000 kanonslag og krysantemumbomber i varebil",
-    "desc": ""
-   },
-   "en": {
-    "title": "Arrested for possessing over 1,000 firecrackers and chrysanthemum bombs in a van",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/stoerre-tyveri-af-ladekabler-i-nordjylland",
-   "date": "2026-12-29T16:36:57+00:00",
-   "da": {
-    "title": "Større tyveri af ladekabler i Nordjylland",
-    "desc": ""
-   },
-   "en": {
-    "title": "Major theft of charging cables in North Jutland",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/trump-1-400-krigsfanger-bliver-udvekslet-inden-nytaar",
-   "date": "2026-12-29T14:59:31+00:00",
-   "da": {
-    "title": "Trump: 1.400 krigsfanger bliver udvekslet inden nytår",
-    "desc": ""
-   },
-   "en": {
-    "title": "Trump: 1,400 prisoners of war will be exchanged before New Year's",
     "desc": ""
    }
   }
