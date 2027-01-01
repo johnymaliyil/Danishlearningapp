@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-31T21:24+00:00",
+ "updated": "2027-01-01T12:51+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/uheld-spaerrer-straekning-paa-motorvej-mod-esbjerg",
+   "date": "2027-01-01T11:43:48+00:00",
+   "da": {
+    "title": "Uheld spærrer strækning på motorvej mod Esbjerg - pas på, det er glat",
+    "desc": ""
+   },
+   "en": {
+    "title": "Accident blocks section of highway to Esbjerg – beware, it's slippery",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/ung-pige-i-kritisk-tilstand-efter-paakoersel-i-nat",
+   "date": "2027-01-01T07:53:00+00:00",
+   "da": {
+    "title": "Ung pige i kritisk tilstand efter påkørsel i nat",
+    "desc": ""
+   },
+   "en": {
+    "title": "Young girl in critical condition after being hit by a car last night",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/trump-udpeger-miljoechef-til-fungerende-fn-ambassadoer",
+   "date": "2026-12-31T21:47:34+00:00",
+   "da": {
+    "title": "Trump udpeger miljøchef til fungerende FN-ambassadør",
+    "desc": ""
+   },
+   "en": {
+    "title": "Trump appoints Environmental Protection Agency Administrator as Acting U.N. Ambassador",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/kvinde-i-80-erne-doed-i-lejlighedsbrand-i-risskov",
@@ -154,45 +193,6 @@
    },
    "en": {
     "title": "Tech giants defeated in the fight against the law on children's use of social media",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13130018#liveblog-embed",
-   "date": "2026-12-30T22:18:12+00:00",
-   "da": {
-    "title": "Rødt kort kickstarter Liverpool-comeback, der ender i stor sejr",
-    "desc": ""
-   },
-   "en": {
-    "title": "Red card kickstarts Liverpool's comeback, which ends in a resounding victory",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13129790#liveblog-embed",
-   "date": "2026-12-30T21:35:48+00:00",
-   "da": {
-    "title": "Crystal Palace skuffer på hjemmebane",
-    "desc": ""
-   },
-   "en": {
-    "title": "Crystal Palace disappoints at home",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/mindst-4-400-migranter-er-doede-eller-forsvundet-til-soes-i-aar",
-   "date": "2026-12-30T19:34:39+00:00",
-   "da": {
-    "title": "Mindst 4.400 migranter er døde eller forsvundet til søs i år",
-    "desc": ""
-   },
-   "en": {
-    "title": "At least 4,400 migrants have died or disappeared at sea this year",
     "desc": ""
    }
   }
