@@ -1,6 +1,32 @@
 {
- "updated": "2027-01-01T21:41+00:00",
+ "updated": "2027-01-02T11:30+00:00",
  "items": [
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/sporten/seneste-sport/dartstjernen-luke-littler-stormer-videre-mod-vm-hattrick",
+   "date": "2027-01-02T05:15:15+00:00",
+   "da": {
+    "title": "Dartstjernen Luke Littler stormer videre mod VM-hattrick",
+    "desc": ""
+   },
+   "en": {
+    "title": "Darts star Luke Littler continues his charge toward a World Championship hat trick",
+    "desc": ""
+   }
+  },
+  {
+   "source": "DR",
+   "link": "https://www.dr.dk/nyheder/seneste/iranske-statsmedier-melder-om-eksplosioner-i-teheran",
+   "date": "2027-01-01T22:45:28+00:00",
+   "da": {
+    "title": "Iranske statsmedier melder om eksplosioner i Teheran",
+    "desc": ""
+   },
+   "en": {
+    "title": "Iranian state media report explosions in Tehran",
+    "desc": ""
+   }
+  },
   {
    "source": "DR",
    "link": "https://www.dr.dk/nyheder/seneste/uheld-spaerrer-straekning-paa-motorvej-mod-esbjerg",
@@ -167,32 +193,6 @@
    },
    "en": {
     "title": "Putin and Xi wish each other a Happy New Year and plan to strengthen their relationship in 2027",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/mindst-37-doede-under-ekstrem-hedeboelge-med-op-til-55-grader-i-argentina",
-   "date": "2026-12-31T00:56:59+00:00",
-   "da": {
-    "title": "Mindst 37 døde under ekstrem hedebølge med op til 55 grader i Argentina",
-    "desc": ""
-   },
-   "en": {
-    "title": "At least 37 people died during an extreme heatwave with temperatures reaching 55 degrees Celsius in Argentina",
-    "desc": ""
-   }
-  },
-  {
-   "source": "DR",
-   "link": "https://www.dr.dk/nyheder/seneste/techgiganter-lider-nederlag-i-kamp-mod-lov-om-boerns-brug-af-sociale-medier",
-   "date": "2026-12-30T22:56:14+00:00",
-   "da": {
-    "title": "Techgiganter lider nederlag i kamp mod lov om børns brug af sociale medier",
-    "desc": ""
-   },
-   "en": {
-    "title": "Tech giants defeated in the fight against the law on children's use of social media",
     "desc": ""
    }
   }
